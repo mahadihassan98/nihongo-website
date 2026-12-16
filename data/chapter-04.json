@@ -1,0 +1,436 @@
+{
+ "level": "n5",
+ "chapter": "04",
+ "label": "অধ্যায় ৪",
+ "title": "পরিচয় — です、ではありません、ですか、は、も、の",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৪",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "はじめまして。やまだです。にほんごの せんせいです。どうぞ よろしく おねがいします。",
+     "romaji": "Hajimemashite. Yamada desu. Nihongo no sensei desu. Douzo yoroshiku onegaishimasu.",
+     "bn": "প্রথম পরিচয়ে শুভেচ্ছা, আমি ইয়ামাদা। জাপানি ভাষার শিক্ষক। আপনাদের সাথে পরিচিত হয়ে খুশি হলাম।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "はじめまして。わたしは マイムナです。バングラデシュじんです。どうぞ よろしく おねがいします。",
+     "romaji": "Hajimemashite. Watashi wa Maimuna desu. Banguradeshujin desu. Douzo yoroshiku onegaishimasu.",
+     "bn": "প্রথম পরিচয়। আমি মাইমুনা। বাংলাদেশি। আমাকে একটু দেখে রাখবেন।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "こちらこそ、よろしく おねがいします。ファイサルさんも バングラデシュじんですか。",
+     "romaji": "Kochirakoso, yoroshiku onegaishimasu. Faisaru-san mo Banguradeshujin desu ka.",
+     "bn": "আমার দিক থেকেও। ফয়সাল সাহেবও কি বাংলাদেশি?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "はい、そうです。わたしも バングラデシュじんです。",
+     "romaji": "Hai, sou desu. Watashi mo Banguradeshujin desu.",
+     "bn": "জি, ঠিক। আমিও বাংলাদেশি।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "ファイサルさんも がくせいですか。",
+     "romaji": "Faisaru-san mo gakusei desu ka.",
+     "bn": "ফয়সাল সাহেবও কি ছাত্র?"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "いいえ、がくせいではありません。かいしゃいんです。マイムナさんの ともだちです。",
+     "romaji": "Iie, gakusei dewa arimasen. Kaishain desu. Maimuna-san no tomodachi desu.",
+     "bn": "না, ছাত্র নই। চাকরি করি। মাইমুনার বন্ধু।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "きょうは なんようびですか。",
+     "romaji": "Kyou wa nan'youbi desu ka.",
+     "bn": "আজ কী বার?"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "コーヒーは いくらですか。",
+     "romaji": "Koohii wa ikura desu ka.",
+     "bn": "কফির দাম কত?"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "わたしは がくせいです。",
+     "romaji": "Watashi wa gakusei desu.",
+     "bn": "আমি ছাত্র।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "やまださんは せんせいです。",
+     "romaji": "Yamada-san wa sensei desu.",
+     "bn": "ইয়ামাদা সাহেব শিক্ষক।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "マイムナさんは バングラデシュじんです。",
+     "romaji": "Maimuna-san wa Banguradeshujin desu.",
+     "bn": "মাইমুনা বাংলাদেশি।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "きょうは すいようびです。",
+     "romaji": "Kyou wa suiyoubi desu.",
+     "bn": "আজ বুধবার।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "わたしは せんせいではありません。",
+     "romaji": "Watashi wa sensei dewa arimasen.",
+     "bn": "আমি শিক্ষক নই।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "ファイサルさんは がくせいではありません。",
+     "romaji": "Faisaru-san wa gakusei dewa arimasen.",
+     "bn": "ফয়সাল সাহেব ছাত্র নন।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "わたしは にほんじんではありません。",
+     "romaji": "Watashi wa Nihonjin dewa arimasen.",
+     "bn": "আমি জাপানি নই।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "きょうは どようびではありません。",
+     "romaji": "Kyou wa doyoubi dewa arimasen.",
+     "bn": "আজ শনিবার নয়।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "やまださんは せんせいですか。",
+     "romaji": "Yamada-san wa sensei desu ka.",
+     "bn": "ইয়ামাদা সাহেব কি শিক্ষক?"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "はい、そうです。",
+     "romaji": "Hai, sou desu.",
+     "bn": "জি, ঠিক।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "はい、せんせいです。",
+     "romaji": "Hai, sensei desu.",
+     "bn": "জি, শিক্ষক।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "いいえ、せんせいではありません。",
+     "romaji": "Iie, sensei dewa arimasen.",
+     "bn": "না, শিক্ষক নন।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "いいえ、いしゃです。",
+     "romaji": "Iie, isha desu.",
+     "bn": "না, ডাক্তার।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "おなまえは なんですか。",
+     "romaji": "Onamae wa nan desu ka.",
+     "bn": "আপনার নাম কী?"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "なんさいですか。",
+     "romaji": "Nansai desu ka.",
+     "bn": "বয়স কত?"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "マイムナさんは がくせいですか。",
+     "romaji": "Maimuna-san wa gakusei desu ka.",
+     "bn": "মাইমুনা কি ছাত্রী?"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "ファイサルさんは にほんじんですか。",
+     "romaji": "Faisaru-san wa Nihonjin desu ka.",
+     "bn": "ফয়সাল সাহেব কি জাপানি?"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "いいえ、バングラデシュじんです。",
+     "romaji": "Iie, Banguradeshujin desu.",
+     "bn": "না, বাংলাদেশি।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "あなたは いしゃですか。",
+     "romaji": "Anata wa isha desu ka.",
+     "bn": "আপনি কি ডাক্তার?"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "いいえ、いしゃではありません。",
+     "romaji": "Iie, isha dewa arimasen.",
+     "bn": "না, ডাক্তার নই।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "イムランです。",
+     "romaji": "Imuran desu.",
+     "bn": "ইমরান।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "やまださんは せんせいです。すずきさんも せんせいです。",
+     "romaji": "Yamada-san wa sensei desu. Suzuki-san mo sensei desu.",
+     "bn": "ইয়ামাদা সাহেব শিক্ষক। সুজুকি সাহেবও শিক্ষক।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "わたしは かいしゃいんです。ともだちも かいしゃいんです。",
+     "romaji": "Watashi wa kaishain desu. Tomodachi mo kaishain desu.",
+     "bn": "আমি চাকরি করি। বন্ধুও চাকরি করে।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "イムランさんは にほんじんではありません。わたしも にほんじんではありません。",
+     "romaji": "Imuran-san wa Nihonjin dewa arimasen. Watashi mo Nihonjin dewa arimasen.",
+     "bn": "ইমরান জাপানি নয়। আমিও জাপানি নই।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "あなたも がくせいですか。",
+     "romaji": "Anata mo gakusei desu ka.",
+     "bn": "আপনিও কি ছাত্র?"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "はい、わたしも がくせいです。",
+     "romaji": "Hai, watashi mo gakusei desu.",
+     "bn": "জি, আমিও ছাত্র।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "わたしの なまえは マイムナです。",
+     "romaji": "Watashi no namae wa Maimuna desu.",
+     "bn": "আমার নাম মাইমুনা।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "やまださんは にほんごの せんせいです。",
+     "romaji": "Yamada-san wa Nihongo no sensei desu.",
+     "bn": "ইয়ামাদা সাহেব জাপানি ভাষার শিক্ষক।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "ファイサルさんは わたしの ともだちです。",
+     "romaji": "Faisaru-san wa watashi no tomodachi desu.",
+     "bn": "ফয়সাল সাহেব আমার বন্ধু।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "イムランさんは バングラデシュの だいがくの がくせいです。",
+     "romaji": "Imuran-san wa Banguradeshu no daigaku no gakusei desu.",
+     "bn": "ইমরান বাংলাদেশের বিশ্ববিদ্যালয়ের ছাত্র।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "ファイサルさんは かいしゃいんです。",
+     "romaji": "Faisaru-san wa kaishain desu.",
+     "bn": "ফয়সাল সাহেব চাকরি করেন।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "やまだせんせいは にほんじんです。",
+     "romaji": "Yamada-sensei wa Nihonjin desu.",
+     "bn": "ইয়ামাদা স্যার জাপানি।"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "わたしは イムランです。",
+     "romaji": "Watashi wa Imuran desu.",
+     "bn": "আমি ইমরান।"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "わたしは バングラデシュじんです。",
+     "romaji": "Watashi wa Banguradeshujin desu.",
+     "bn": "আমি বাংলাদেশি।"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "ともだちは ネパールじんです。",
+     "romaji": "Tomodachi wa Nepaarujin desu.",
+     "bn": "বন্ধু নেপালি।"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "じゅうきゅうさいです。",
+     "romaji": "Juukyuusai desu.",
+     "bn": "১৯ বছর।"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "わたしは はたちです。",
+     "romaji": "Watashi wa hatachi desu.",
+     "bn": "আমার বয়স ২০।"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "イムランさんは にじゅういっさいです。",
+     "romaji": "Imuran-san wa nijuuissai desu.",
+     "bn": "ইমরানের বয়স ২১।"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "はじめまして。わたしは イムランです。バングラデシュじんです。にほんごがっこうの がくせいです。はたちです。どうぞ よろしく おねがいします。",
+     "romaji": "Hajimemashite. Watashi wa Imuran desu. Banguradeshujin desu. Nihongogakkou no gakusei desu. Hatachi desu. Douzo yoroshiku onegaishimasu.",
+     "bn": "প্রথম পরিচয়। আমি ইমরান। বাংলাদেশি। ভাষা স্কুলের ছাত্র। বয়স ২০। আমাকে একটু দেখে রাখবেন।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "インドじん、ネパールじん、ベトナムじん、アメリカじん、ちゅうごくじん、かんこくじん、にほんじん、バングラデシュじん",
+     "romaji": "Indojin, Nepaarujin, Betonamujin, Amerikajin, Chuugokujin, Kankokujin, Nihonjin, Banguradeshujin",
+     "bn": "ভারতের, নেপালের, ভিয়েতনামের, আমেরিকার, চীনের, কোরিয়ার, জাপানের আর বাংলাদেশের মানুষ"
+    },
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "いっさい、ごさい、はっさい、じゅっさい、じゅうろくさい、じゅうななさい、じゅうはっさい、じゅうきゅうさい、はたち、にじゅういっさい、にじゅうごさい、さんじゅっさい",
+     "romaji": "issai, gosai, hassai, jussai, juurokusai, juunanasai, juuhassai, juukyuusai, hatachi, nijuuissai, nijuugosai, sanjussai",
+     "bn": "বয়স ১, ৫, ৮, ১০, ১৬, ১৭, ১৮, ১৯, ২০, ২১, ২৫ আর ৩০ বছর"
+    },
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "がくせいではありません、がくせいじゃありません",
+     "romaji": "gakusei dewa arimasen, gakusei ja arimasen",
+     "bn": "ছাত্র নই (লেখার রূপ; কথ্য রূপ)"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "わたし（　）なまえは イムランです。 ফাঁকা জায়গায় কী বসবে?",
+   "options": [
+    "さん",
+    "の",
+    "じん",
+    "か"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 2,
+   "question": "\"২০ বছর বয়স\" জাপানিতে কোনটা?",
+   "options": [
+    "はつか",
+    "ふつか",
+    "はたち",
+    "はっさい"
+   ],
+   "answer": 2,
+   "explain": "はつか আর ふつか তারিখ, はっさい ৮ বছর"
+  },
+  {
+   "no": 3,
+   "question": "\"আমি জাপানি নই\" জাপানিতে কোনটা?",
+   "options": [
+    "わたしは にほんじんです。",
+    "わたしは にほんじんではありません。",
+    "わたしは にほんごではありません。",
+    "わたしも にほんじんです。"
+   ],
+   "answer": 1,
+   "explain": "(গ)-তে にほんご মানে ভাষা"
+  },
+  {
+   "no": 4,
+   "question": "নিজের পরিচয় দেওয়ার সঠিক বাক্য কোনটা?",
+   "options": [
+    "わたしは イムランさんです。",
+    "わたしは イムランです。",
+    "わたしの イムランです。",
+    "わたしも イムランさんです。"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 5,
+   "question": "「わたしは がくせいです」 বাক্যে 「は」 কীভাবে পড়বে?",
+   "options": [
+    "হা",
+    "ওয়া",
+    "ও",
+    "বা"
+   ],
+   "answer": 1,
+   "explain": ""
+  }
+ ]
+}

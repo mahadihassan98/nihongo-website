@@ -1,0 +1,158 @@
+nihongo.dorzas.com: সব ফাইলের তালিকা
+মোট ফাইল: ১৫৪টা
+অডিও (.mp3) এখনো নেই; README.md-এর ৩ নম্বর অংশে নাম আর জায়গা দেওয়া আছে।
+
+FILES.txt                                                            এই তালিকা
+README.md                                               13,569 বাইট  নির্দেশিকা
+assets/css/fonts.css                                    41,259 বাইট  ফন্টের তালিকা
+assets/css/style.css                                     9,786 বাইট  ডিজাইন
+assets/fonts/LICENSE-HindSiliguri-OFL.txt                4,743 বাইট  ফন্টের লাইসেন্স
+assets/fonts/LICENSE-NotoSansJP-OFL.txt                  4,314 বাইট  ফন্টের লাইসেন্স
+assets/fonts/hind-siliguri-bengali-400-normal.woff2     71,076 বাইট  বাংলা ফন্ট (Hind Siliguri)
+assets/fonts/hind-siliguri-bengali-600-normal.woff2     74,784 বাইট  বাংলা ফন্ট (Hind Siliguri)
+assets/fonts/hind-siliguri-bengali-700-normal.woff2     72,956 বাইট  বাংলা ফন্ট (Hind Siliguri)
+assets/fonts/hind-siliguri-latin-400-normal.woff2       14,472 বাইট  বাংলা ফন্ট (Hind Siliguri)
+assets/fonts/hind-siliguri-latin-600-normal.woff2       14,724 বাইট  বাংলা ফন্ট (Hind Siliguri)
+assets/fonts/hind-siliguri-latin-700-normal.woff2       14,480 বাইট  বাংলা ফন্ট (Hind Siliguri)
+assets/fonts/noto-sans-jp-101-400-normal.woff2          10,188 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-101-700-normal.woff2          10,280 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-102-400-normal.woff2          11,484 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-102-700-normal.woff2          11,684 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-103-400-normal.woff2          10,360 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-103-700-normal.woff2          10,372 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-104-400-normal.woff2          11,008 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-104-700-normal.woff2          11,260 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-105-400-normal.woff2          10,488 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-105-700-normal.woff2          10,736 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-106-400-normal.woff2          12,964 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-106-700-normal.woff2          13,280 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-107-400-normal.woff2          10,336 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-107-700-normal.woff2          10,412 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-108-400-normal.woff2          11,872 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-108-700-normal.woff2          11,992 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-109-400-normal.woff2           9,236 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-109-700-normal.woff2           9,376 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-110-400-normal.woff2           9,924 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-110-700-normal.woff2          10,040 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-111-400-normal.woff2          10,572 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-111-700-normal.woff2          10,688 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-112-400-normal.woff2           9,656 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-112-700-normal.woff2           9,740 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-113-400-normal.woff2           9,152 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-113-700-normal.woff2           9,272 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-114-400-normal.woff2           9,240 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-114-700-normal.woff2           9,364 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-115-400-normal.woff2          10,840 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-115-700-normal.woff2          10,992 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-116-400-normal.woff2           9,764 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-116-700-normal.woff2           9,912 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-117-400-normal.woff2           7,452 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-117-700-normal.woff2           7,528 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-118-400-normal.woff2           9,860 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-118-700-normal.woff2           9,812 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-119-400-normal.woff2          42,684 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-119-700-normal.woff2          44,424 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-54-400-normal.woff2           16,772 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-54-700-normal.woff2           16,948 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-55-400-normal.woff2           22,984 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-55-700-normal.woff2           23,264 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-60-400-normal.woff2           13,800 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-60-700-normal.woff2           14,040 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-61-400-normal.woff2           12,108 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-61-700-normal.woff2           12,360 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-62-400-normal.woff2           11,908 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-62-700-normal.woff2           12,172 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-65-400-normal.woff2           12,220 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-65-700-normal.woff2           12,460 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-66-400-normal.woff2           11,628 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-66-700-normal.woff2           11,740 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-70-400-normal.woff2           11,936 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-70-700-normal.woff2           12,108 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-76-400-normal.woff2           11,368 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-76-700-normal.woff2           11,584 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-77-400-normal.woff2           10,932 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-77-700-normal.woff2           11,100 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-79-400-normal.woff2           12,204 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-79-700-normal.woff2           12,440 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-83-400-normal.woff2           11,748 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-83-700-normal.woff2           11,972 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-84-400-normal.woff2           11,684 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-84-700-normal.woff2           11,876 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-85-400-normal.woff2           10,656 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-85-700-normal.woff2           10,800 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-92-400-normal.woff2           11,548 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-92-700-normal.woff2           11,700 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-93-400-normal.woff2           10,852 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-93-700-normal.woff2           11,036 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-95-400-normal.woff2           11,316 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-95-700-normal.woff2           11,484 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-96-400-normal.woff2           12,116 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-96-700-normal.woff2           12,276 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-98-400-normal.woff2           11,536 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-98-700-normal.woff2           11,796 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-99-400-normal.woff2           11,820 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/fonts/noto-sans-jp-99-700-normal.woff2           12,044 বাইট  জাপানি ফন্ট (Noto Sans JP, একটা অংশ)
+assets/img/dorza-logo.png                               13,444 বাইট  DORZA লোগো
+assets/js/chapter.js                                    10,404 বাইট  অধ্যায়ের পেজের স্ক্রিপ্ট
+audio/n5/chapter-01/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-02/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-03/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-04/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-05/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-06/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-07/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-08/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-09/README.txt                             498 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-10/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-11/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-12/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-13/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-14/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-15/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-16/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-17/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-18/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-19/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+audio/n5/chapter-20/README.txt                             501 বাইট  অডিও ফোল্ডারের নির্দেশিকা
+data/chapter-01.json                                    11,553 বাইট  অধ্যায় 1-এর ডেটা
+data/chapter-02.json                                     9,883 বাইট  অধ্যায় 2-এর ডেটা
+data/chapter-03.json                                    12,699 বাইট  অধ্যায় 3-এর ডেটা
+data/chapter-04.json                                    15,687 বাইট  অধ্যায় 4-এর ডেটা
+data/chapter-05.json                                    13,360 বাইট  অধ্যায় 5-এর ডেটা
+data/chapter-06.json                                    11,785 বাইট  অধ্যায় 6-এর ডেটা
+data/chapter-07.json                                    11,596 বাইট  অধ্যায় 7-এর ডেটা
+data/chapter-08.json                                    12,197 বাইট  অধ্যায় 8-এর ডেটা
+data/chapter-09.json                                    12,210 বাইট  অধ্যায় 9-এর ডেটা
+data/chapter-10.json                                    13,999 বাইট  অধ্যায় 10-এর ডেটা
+data/chapter-11.json                                    12,132 বাইট  অধ্যায় 11-এর ডেটা
+data/chapter-12.json                                    14,451 বাইট  অধ্যায় 12-এর ডেটা
+data/chapter-13.json                                    13,054 বাইট  অধ্যায় 13-এর ডেটা
+data/chapter-14.json                                    14,804 বাইট  অধ্যায় 14-এর ডেটা
+data/chapter-15.json                                    14,270 বাইট  অধ্যায় 15-এর ডেটা
+data/chapter-16.json                                    16,663 বাইট  অধ্যায় 16-এর ডেটা
+data/chapter-17.json                                    16,081 বাইট  অধ্যায় 17-এর ডেটা
+data/chapter-18.json                                    17,664 বাইট  অধ্যায় 18-এর ডেটা
+data/chapter-19.json                                    16,778 বাইট  অধ্যায় 19-এর ডেটা
+data/chapter-20.json                                    17,793 বাইট  অধ্যায় 20-এর ডেটা
+index.html                                               3,791 বাইট  হোম পেজ (পাঁচটা দরজা)
+n5/chapter-01/index.html                                 2,647 বাইট  অধ্যায় 1-এর পেজ
+n5/chapter-02/index.html                                 2,555 বাইট  অধ্যায় 2-এর পেজ
+n5/chapter-03/index.html                                 2,543 বাইট  অধ্যায় 3-এর পেজ
+n5/chapter-04/index.html                                 2,595 বাইট  অধ্যায় 4-এর পেজ
+n5/chapter-05/index.html                                 2,605 বাইট  অধ্যায় 5-এর পেজ
+n5/chapter-06/index.html                                 2,653 বাইট  অধ্যায় 6-এর পেজ
+n5/chapter-07/index.html                                 2,697 বাইট  অধ্যায় 7-এর পেজ
+n5/chapter-08/index.html                                 2,683 বাইট  অধ্যায় 8-এর পেজ
+n5/chapter-09/index.html                                 2,569 বাইট  অধ্যায় 9-এর পেজ
+n5/chapter-10/index.html                                 2,607 বাইট  অধ্যায় 10-এর পেজ
+n5/chapter-11/index.html                                 2,663 বাইট  অধ্যায় 11-এর পেজ
+n5/chapter-12/index.html                                 2,727 বাইট  অধ্যায় 12-এর পেজ
+n5/chapter-13/index.html                                 2,635 বাইট  অধ্যায় 13-এর পেজ
+n5/chapter-14/index.html                                 2,649 বাইট  অধ্যায় 14-এর পেজ
+n5/chapter-15/index.html                                 2,607 বাইট  অধ্যায় 15-এর পেজ
+n5/chapter-16/index.html                                 2,655 বাইট  অধ্যায় 16-এর পেজ
+n5/chapter-17/index.html                                 2,641 বাইট  অধ্যায় 17-এর পেজ
+n5/chapter-18/index.html                                 2,677 বাইট  অধ্যায় 18-এর পেজ
+n5/chapter-19/index.html                                 2,587 বাইট  অধ্যায় 19-এর পেজ
+n5/chapter-20/index.html                                 2,585 বাইট  অধ্যায় 20-এর পেজ
+n5/index.html                                            5,238 বাইট  N5-এর অধ্যায়ের তালিকা

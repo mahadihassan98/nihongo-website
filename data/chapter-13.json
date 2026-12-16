@@ -1,0 +1,372 @@
+{
+ "level": "n5",
+ "chapter": "13",
+ "label": "অধ্যায় ১৩",
+ "title": "\"না করা\" — ない形, 〜ないでください, 〜なければなりません",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৩",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "七時に おきます。",
+     "romaji": "Shichiji ni okimasu.",
+     "bn": "সাতটায় উঠি।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "九時から 五時まで べんきょうします。",
+     "romaji": "Kuji kara goji made benkyou shimasu.",
+     "bn": "নটা থেকে পাঁচটা পর্যন্ত পড়াশোনা করি।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "六時に うちへ かえります。",
+     "romaji": "Rokuji ni uchi e kaerimasu.",
+     "bn": "ছটায় বাসায় ফিরি।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "十一時に ねます。",
+     "romaji": "Juuichiji ni nemasu.",
+     "bn": "এগারোটায় ঘুমাই।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "この ペンは 八十円です。",
+     "romaji": "Kono pen wa hachijuuen desu.",
+     "bn": "এই কলমটার দাম ৮০ ইয়েন।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "マイムナさん、だいじょうぶですか。くすりを のみましたか。",
+     "romaji": "Maimuna-san, daijoubu desu ka. Kusuri o nomimashita ka.",
+     "bn": "মাইমুনা, ঠিক আছ? ওষুধ খেয়েছ?"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "いいえ、まだです。",
+     "romaji": "Iie, mada desu.",
+     "bn": "না, এখনো না।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "じゃ、ごはんを 食べてから、くすりを のんでください。",
+     "romaji": "Ja, gohan o tabete kara, kusuri o nonde kudasai.",
+     "bn": "তাহলে খাবার খেয়ে তারপর ওষুধ খাও।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "はい。あした じゅぎょうに 行かなければなりませんか。",
+     "romaji": "Hai. Ashita jugyou ni ikanakereba narimasen ka.",
+     "bn": "আচ্ছা। কাল কি ক্লাসে যেতেই হবে?"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "いいえ、行かなくても いいです。しんぱいしないでください。",
+     "romaji": "Iie, ikanakute mo ii desu. Shinpai shinaide kudasai.",
+     "bn": "না, না গেলেও চলবে। চিন্তা কোরো না।"
+    }
+   ]
+  },
+  {
+   "group": "১৩.৩ 〜ないでください",
+   "items": [
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "しんぱいしないでください。",
+     "romaji": "Shinpai shinaide kudasai.",
+     "bn": "চিন্তা করবেন না।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "パスポートを わすれないでください。",
+     "romaji": "Pasupooto o wasurenaide kudasai.",
+     "bn": "পাসপোর্ট ভুলবেন না।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "ここに ごみを すてないでください。",
+     "romaji": "Koko ni gomi o sutenaide kudasai.",
+     "bn": "এখানে ময়লা ফেলবেন না।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "へやで たばこを すわないでください。",
+     "romaji": "Heya de tabako o suwanaide kudasai.",
+     "bn": "রুমে ধূমপান করবেন না।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "これに さわらないでください。",
+     "romaji": "Kore ni sawaranaide kudasai.",
+     "bn": "এটায় হাত দেবেন না।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "くすりを わすれないでください。",
+     "romaji": "Kusuri o wasurenaide kudasai.",
+     "bn": "ওষুধের কথা ভুলবেন না।"
+    }
+   ]
+  },
+  {
+   "group": "১৩.৪ 〜なければなりません",
+   "items": [
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "くすりを のまなければなりません。",
+     "romaji": "Kusuri o nomanakereba narimasen.",
+     "bn": "ওষুধ খেতেই হবে।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "あした おかねを はらわなければなりません。",
+     "romaji": "Ashita okane o harawanakereba narimasen.",
+     "bn": "কাল টাকা দিতেই হবে।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "きょう しゅくだいを しなければなりません。",
+     "romaji": "Kyou shukudai o shinakereba narimasen.",
+     "bn": "আজ বাড়ির কাজ করতেই হবে।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "9時に にほんごがっこうに 来なければなりません。",
+     "romaji": "Kuji ni Nihongogakkou ni konakereba narimasen.",
+     "bn": "নটায় ভাষা স্কুলে আসতেই হবে।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "ほんを としょかんに かえさなければなりません。",
+     "romaji": "Hon o toshokan ni kaesanakereba narimasen.",
+     "bn": "বইটা লাইব্রেরিতে ফেরত দিতেই হবে।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "あした 来なければなりませんか。",
+     "romaji": "Ashita konakereba narimasen ka.",
+     "bn": "কাল আসতেই হবে কি?"
+    }
+   ]
+  },
+  {
+   "group": "১৩.৬ まだ・あとで・はやく・ぜんぶ",
+   "items": [
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "しゅくだいは まだです。",
+     "romaji": "Shukudai wa mada desu.",
+     "bn": "বাড়ির কাজ এখনো হয়নি।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "まだ くすりを のんでいません。",
+     "romaji": "Mada kusuri o nonde imasen.",
+     "bn": "এখনো ওষুধ খাইনি।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "あとで でんわを します。",
+     "romaji": "Ato de denwa o shimasu.",
+     "bn": "পরে ফোন করব।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "はやく ねてください。",
+     "romaji": "Hayaku nete kudasai.",
+     "bn": "তাড়াতাড়ি ঘুমিয়ে পড়ো।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "ごはんを ぜんぶ 食べました。",
+     "romaji": "Gohan o zenbu tabemashita.",
+     "bn": "ভাত সবটা খেয়েছি।"
+    }
+   ]
+  },
+  {
+   "group": "১৩.৮ ইমরানের নতুন বাসা",
+   "items": [
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "ごみは もくようびに すてなければなりません。",
+     "romaji": "Gomi wa mokuyoubi ni sutenakereba narimasen.",
+     "bn": "ময়লা বৃহস্পতিবারে ফেলতে হবে।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "にちようびに ごみを すてないでください。",
+     "romaji": "Nichiyoubi ni gomi o sutenaide kudasai.",
+     "bn": "রবিবারে ময়লা ফেলবেন না।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "おかねは きんようびに はらわなければなりません。",
+     "romaji": "Okane wa kin'youbi ni harawanakereba narimasen.",
+     "bn": "টাকা (ভাড়া) শুক্রবারে দিতে হবে।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "かぎを わすれないでください。",
+     "romaji": "Kagi o wasurenaide kudasai.",
+     "bn": "চাবি ভুলবেন না।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "でんきを けしてから、うちを でてください。",
+     "romaji": "Denki o keshite kara, uchi o dete kudasai.",
+     "bn": "বাতি নিভিয়ে তারপর বাসা থেকে বের হবেন।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "ぜんぶ おぼえてください。",
+     "romaji": "Zenbu oboete kudasai.",
+     "bn": "সব মনে রাখবেন।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "のみます、のまない。書きます、書かない。話します、話さない。まちます、またない。",
+     "romaji": "Nomimasu, nomanai. Kakimasu, kakanai. Hanashimasu, hanasanai. Machimasu, matanai.",
+     "bn": "পান করি; লিখি; কথা বলি; অপেক্ষা করি (প্রতিটার ます-রূপ আর ない-রূপ)"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "かいます、かわない。すいます、すわない。はらいます、はらわない。",
+     "romaji": "Kaimasu, kawanai. Suimasu, suwanai. Haraimasu, harawanai.",
+     "bn": "কিনি; (সিগারেট) টানি; (টাকা) দিই (প্রতিটার ます-রূপ আর ない-রূপ)"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "食べます、食べない。見ます、見ない。あびます、あびない。",
+     "romaji": "Tabemasu, tabenai. Mimasu, minai. Abimasu, abinai.",
+     "bn": "খাই; দেখি; (শাওয়ার) নিই (প্রতিটার ます-রূপ আর ない-রূপ)"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "します、しない。来ます、来ない。あります、ない。",
+     "romaji": "Shimasu, shinai. Kimasu, konai. Arimasu, nai.",
+     "bn": "করি; আসি; আছে (প্রতিটার ます-রূপ আর ない-রূপ)"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "一、二、三、四、五、六、七、八、九、十。",
+     "romaji": "Ichi, ni, san, yon, go, roku, nana, hachi, kyuu, juu.",
+     "bn": "এক; দুই; তিন; চার; পাঁচ; ছয়; সাত; আট; নয়; দশ"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "かいます-এর ない-রূপ কোনটা?",
+   "options": [
+    "かあない",
+    "かいない",
+    "かわない",
+    "かかない"
+   ],
+   "answer": 2,
+   "explain": "い → わ"
+  },
+  {
+   "no": 2,
+   "question": "来ない-এর সঠিক পড়া কোনটা?",
+   "options": [
+    "きない",
+    "こない",
+    "くない",
+    "きらない"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "দোকানের কর্মী ক্রেতাকে ভদ্রভাবে বলবে \"এটায় হাত দেবেন না\"। কোনটা?",
+   "options": [
+    "これに さわっては いけません。",
+    "これに さわらないでください。",
+    "これに さわってください。",
+    "これに さわっても いいです。"
+   ],
+   "answer": 1,
+   "explain": "(ক) নিয়মের কড়া রূপ; (গ) \"হাত দিন\"; (ঘ) \"হাত দিতে পারেন\""
+  },
+  {
+   "no": 4,
+   "question": "「あした 来なければなりませんか。」 প্রশ্নের \"না, আসতে হবে না\" উত্তর কোনটা?",
+   "options": [
+    "いいえ、来ては いけません。",
+    "いいえ、来なくても いいです。",
+    "いいえ、来ないでください。",
+    "はい、来なければなりません。"
+   ],
+   "answer": 1,
+   "explain": "(ক) \"আসা যাবে না\"; (গ) \"আসবেন না\"; (ঘ) \"হ্যাঁ, আসতেই হবে\""
+  },
+  {
+   "no": 5,
+   "question": "\"এখনো ওষুধ খাইনি\" কোনটা?",
+   "options": [
+    "まだ くすりを のみませんでした。",
+    "まだ くすりを のんでいません。",
+    "まだ くすりを 食べていません。",
+    "くすりを のまないでください。"
+   ],
+   "answer": 1,
+   "explain": "(ক) \"এখনো না\"-র সাথে অতীত রূপ ভুল; (গ) ওষুধের সাথে のみます; (ঘ) \"ওষুধ খাবেন না\""
+  }
+ ]
+}

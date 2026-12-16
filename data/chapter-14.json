@@ -1,0 +1,400 @@
+{
+ "level": "n5",
+ "chapter": "14",
+ "label": "অধ্যায় ১৪",
+ "title": "\"কখনো করেছ?\" — た形, 〜たことがあります, 〜たり〜たりします",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৪",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "月よう日に にほんごがっこうへ 行きます。",
+     "romaji": "Getsuyoubi ni Nihongogakkou e ikimasu.",
+     "bn": "সোমবারে ভাষা স্কুলে যাই।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "火よう日と 木よう日に じゅぎょうが あります。",
+     "romaji": "Kayoubi to mokuyoubi ni jugyou ga arimasu.",
+     "bn": "মঙ্গল আর বৃহস্পতিবারে ক্লাস আছে।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "土よう日と 日よう日は 休みです。",
+     "romaji": "Doyoubi to nichiyoubi wa yasumi desu.",
+     "bn": "শনি আর রবিবার ছুটি।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "金よう日に お金を はらいます。",
+     "romaji": "Kin'youbi ni okane o haraimasu.",
+     "bn": "শুক্রবারে টাকা দিই।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "木の 下に ねこが います。",
+     "romaji": "Ki no shita ni neko ga imasu.",
+     "bn": "গাছের নিচে একটা বিড়াল আছে।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "つくえの 上に 本が あります。",
+     "romaji": "Tsukue no ue ni hon ga arimasu.",
+     "bn": "টেবিলের ওপরে একটা বই আছে।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "12月に 山へ 行きます。",
+     "romaji": "Juunigatsu ni yama e ikimasu.",
+     "bn": "ডিসেম্বরে পাহাড়ে যাব।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "まい日 本を 読みます。",
+     "romaji": "Mainichi hon o yomimasu.",
+     "bn": "প্রতিদিন বই পড়ি।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "イムランさん、日よう日は 何を しましたか。",
+     "romaji": "Imuran-san, nichiyoubi wa nani o shimashita ka.",
+     "bn": "ইমরান, রবিবারে কী করলে?"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "へやを そうじしたり、せんたくしたり しました。",
+     "romaji": "Heya o soujishitari, sentakushitari shimashita.",
+     "bn": "ঘর পরিষ্কার করা, কাপড় ধোয়া, এসব করেছি।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "わたしは ふじさんに のぼりました。イムランさんは ふじさんに のぼったことが ありますか。",
+     "romaji": "Watashi wa fuji-san ni noborimashita. Imuran-san wa fuji-san ni nobotta koto ga arimasu ka.",
+     "bn": "আমি ফুজি পাহাড়ে উঠেছিলাম। তুমি কি কখনো ফুজি পাহাড়ে উঠেছ?"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "いいえ、まだ ありません。のぼりたいです。",
+     "romaji": "Iie, mada arimasen. Noboritai desu.",
+     "bn": "না, এখনো না। উঠতে চাই।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "じゃ、こんど いっしょに のぼりませんか。",
+     "romaji": "Ja, kondo issho ni noborimasen ka.",
+     "bn": "তাহলে পরের বার একসাথে উঠবে?"
+    }
+   ]
+  },
+  {
+   "group": "১৪.২ 〜たことがあります",
+   "items": [
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "日本の さかなを 食べたことが あります。",
+     "romaji": "Nihon no sakana o tabeta koto ga arimasu.",
+     "bn": "জাপানের মাছ খেয়েছি (খাওয়ার অভিজ্ঞতা আছে)।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "ギターを ひいたことが あります。",
+     "romaji": "Gitaa o hiita koto ga arimasu.",
+     "bn": "গিটার বাজিয়েছি কখনো।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "ホテルに とまったことが ありません。",
+     "romaji": "Hoteru ni tomatta koto ga arimasen.",
+     "bn": "কখনো হোটেলে থাকিনি।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "おんせんに はいったことが ありますか。",
+     "romaji": "Onsen ni haitta koto ga arimasu ka.",
+     "bn": "কখনো উনসেনে নেমেছ?"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "はい、あります。",
+     "romaji": "Hai, arimasu.",
+     "bn": "হ্যাঁ, নেমেছি।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "いいえ、まだ ありません。",
+     "romaji": "Iie, mada arimasen.",
+     "bn": "না, এখনো না (তবে ইচ্ছা আছে)।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "ほんとうですか。",
+     "romaji": "Hontou desu ka.",
+     "bn": "সত্যি?"
+    }
+   ]
+  },
+  {
+   "group": "১৪.৩ 〜たり〜たりします",
+   "items": [
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "日よう日は 本を 読んだり、えいがを 見たり します。",
+     "romaji": "Nichiyoubi wa hon o yondari, eiga o mitari shimasu.",
+     "bn": "রবিবারে বই পড়া, সিনেমা দেখা, এসব করি।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "きのう へやを そうじしたり、せんたくしたり しました。",
+     "romaji": "Kinou heya o soujishitari, sentakushitari shimashita.",
+     "bn": "গতকাল ঘর পরিষ্কার করা, কাপড় ধোয়া, এসব করেছি।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "うみで およいだり、しゃしんを とったり しました。",
+     "romaji": "Umi de oyoidari, shashin o tottari shimashita.",
+     "bn": "সমুদ্রে সাঁতার কাটা, ছবি তোলা, এসব করেছি।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "ギターを ひいたり、うたを うたったり します。",
+     "romaji": "Gitaa o hiitari, uta o utattari shimasu.",
+     "bn": "গিটার বাজানো, গান গাওয়া, এসব করি।"
+    }
+   ]
+  },
+  {
+   "group": "১৪.৪ নতুন ক্রিয়া",
+   "items": [
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "12月に ホテルに とまりました。",
+     "romaji": "Juunigatsu ni hoteru ni tomarimashita.",
+     "bn": "ডিসেম্বরে হোটেলে ছিলাম।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "土よう日に 友だちに あいます。",
+     "romaji": "Doyoubi ni tomodachi ni aimasu.",
+     "bn": "শনিবারে বন্ধুর সাথে দেখা করব।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "先生に ギターを ならいます。",
+     "romaji": "Sensei ni gitaa o naraimasu.",
+     "bn": "শিক্ষকের কাছে গিটার শিখি।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "にくを たくさん 食べました。",
+     "romaji": "Niku o takusan tabemashita.",
+     "bn": "অনেক মাংস খেয়েছি।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "いろいろな 山に のぼりました。",
+     "romaji": "Iroirona yama ni noborimashita.",
+     "bn": "নানা পাহাড়ে উঠেছি।"
+    }
+   ]
+  },
+  {
+   "group": "১৪.৭ ইমরানের ডায়েরি",
+   "items": [
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "土よう日に 友だちに あいました。",
+     "romaji": "Doyoubi ni tomodachi ni aimashita.",
+     "bn": "শনিবারে বন্ধুর সাথে দেখা করলাম।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "いっしょに えいがを 見たり、かいものを したり しました。",
+     "romaji": "Issho ni eiga o mitari, kaimono o shitari shimashita.",
+     "bn": "একসাথে সিনেমা দেখা, কেনাকাটা, এসব করলাম।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "よる、友だちの うちで ギターを ひいたり、うたを うたったり しました。",
+     "romaji": "Yoru, tomodachi no uchi de gitaa o hiitari, uta o utattari shimashita.",
+     "bn": "রাতে বন্ধুর বাসায় গিটার বাজানো, গান গাওয়া, এসব করলাম।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "日よう日は へやを そうじしたり、せんたくしたり しました。",
+     "romaji": "Nichiyoubi wa heya o soujishitari, sentakushitari shimashita.",
+     "bn": "রবিবারে ঘর পরিষ্কার করা, কাপড় ধোয়া, এসব করলাম।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "わたしは まだ おんせんに はいったことが ありません。",
+     "romaji": "Watashi wa mada onsen ni haitta koto ga arimasen.",
+     "bn": "আমি এখনো কখনো উনসেনে নামিনি।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "ふじさんにも のぼったことが ありません。",
+     "romaji": "Fuji-san ni mo nobotta koto ga arimasen.",
+     "bn": "ফুজি পাহাড়েও কখনো উঠিনি।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "こんど たなかさんと ふじさんに のぼりたいです。",
+     "romaji": "Kondo tanaka-san to fuji-san ni noboritai desu.",
+     "bn": "পরের বার তানাকার সাথে ফুজি পাহাড়ে উঠতে চাই।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "山の 上で しゃしんを とりたいです。",
+     "romaji": "Yama no ue de shashin o toritai desu.",
+     "bn": "পাহাড়ের চূড়ায় ছবি তুলতে চাই।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "かって、かった。まって、まった。のぼって、のぼった。",
+     "romaji": "Katte, katta. Matte, matta. Nobotte, nobotta.",
+     "bn": "কিনি; অপেক্ষা করি; (পাহাড়ে) উঠি (প্রতিটার て-রূপ আর た-রূপ)"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "のんで、のんだ。あそんで、あそんだ。",
+     "romaji": "Nonde, nonda. Asonde, asonda.",
+     "bn": "পান করি; খেলি (প্রতিটার て-রূপ আর た-রূপ)"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "書いて、書いた。およいで、およいだ。話して、話した。行って、行った。",
+     "romaji": "Kaite, kaita. Oyoide, oyoida. Hanashite, hanashita. Itte, itta.",
+     "bn": "লিখি; সাঁতার কাটি; কথা বলি; যাই (প্রতিটার て-রূপ আর た-রূপ)"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "食べて、食べた。見て、見た。して、した。来て、来た。",
+     "romaji": "Tabete, tabeta. Mite, mita. Shite, shita. Kite, kita.",
+     "bn": "খাই; দেখি; করি; আসি (প্রতিটার て-রূপ আর た-রূপ)"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "月よう日、火よう日、水よう日、木よう日、金よう日、土よう日、日よう日。",
+     "romaji": "Getsuyoubi, kayoubi, suiyoubi, mokuyoubi, kin'youbi, doyoubi, nichiyoubi.",
+     "bn": "সোমবার; মঙ্গলবার; বুধবার; বৃহস্পতিবার; শুক্রবার; শনিবার; রবিবার"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "のみます-এর た-রূপ কোনটা?",
+   "options": [
+    "のみた",
+    "のんだ",
+    "のった",
+    "のいた"
+   ],
+   "answer": 1,
+   "explain": "み → んで → んだ"
+  },
+  {
+   "no": 2,
+   "question": "かいます (কেনা)-এর た-রূপ কোনটা?",
+   "options": [
+    "かいた",
+    "かった",
+    "かんだ",
+    "かわた"
+   ],
+   "answer": 1,
+   "explain": "(ক) かいた হলো 書いた, মানে \"লিখেছি\""
+  },
+  {
+   "no": 3,
+   "question": "\"গতকাল মাংস খেয়েছি\" কোনটা?",
+   "options": [
+    "きのう にくを 食べたことが あります。",
+    "きのう にくを 食べました。",
+    "きのう にくを 食べたり。",
+    "きのう にくを 食べます。"
+   ],
+   "answer": 1,
+   "explain": "(ক) নির্দিষ্ট সময়ে অভিজ্ঞতার গঠন ভুল; (গ) শেষে します নেই; (ঘ) বর্তমান/ভবিষ্যৎ"
+  },
+  {
+   "no": 4,
+   "question": "「おんせんに はいったことが ありますか。」 প্রশ্নের \"না, এখনো না\" উত্তর কোনটা?",
+   "options": [
+    "いいえ、まだ ありません。",
+    "いいえ、はいりません。",
+    "はい、まだです。",
+    "はい、あります。"
+   ],
+   "answer": 0,
+   "explain": "(খ) \"না, নামি না\"; (গ) \"হ্যাঁ\" দিয়ে \"না\" বোঝানো ভুল; (ঘ) \"হ্যাঁ, নেমেছি\""
+  },
+  {
+   "no": 5,
+   "question": "「友だち（　）あいます。」 ফাঁকা জায়গায় কোনটা বসবে?",
+   "options": [
+    "を",
+    "に",
+    "で",
+    "から"
+   ],
+   "answer": 1,
+   "explain": ""
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+/* nihongo.dorzas.com — মূল স্টাইল (মোবাইল আগে) */
+:root {
+  --bg-1: #08182a;      /* গাঢ় নীল */
+  --bg-2: #0b3236;      /* গাঢ় সবুজ-নীল */
+  --panel: rgba(255, 255, 255, 0.05);
+  --panel-line: rgba(232, 199, 102, 0.22);
+  --gold: #e3b94f;
+  --gold-soft: #f1d58a;
+  --text: #f4efe2;
+  --muted: #b8c4c9;
+  --sun: #d6443a;       /* লাল সূর্য */
+  --ok: #3fbf7f;
+  --bad: #e2574c;
+  --radius: 14px;
+  --font-bn: 'Hind Siliguri', 'Noto Sans JP', 'Noto Sans Bengali', 'Kohinoor Bangla', sans-serif;
+  --font-jp: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-bn);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: linear-gradient(170deg, var(--bg-1) 0%, #0a2433 45%, var(--bg-2) 100%) fixed;
+}
+a { color: var(--gold-soft); }
+.jp { font-family: var(--font-jp); }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+/* ---------- উপরের অংশ ---------- */
+.site-head { padding: 18px 0 6px; }
+.brand {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--gold); text-decoration: none;
+  font-weight: 700; letter-spacing: 0.12em; font-size: 15px;
+}
+.brand img { width: 29px; height: 32px; flex: none; display: block; }
+.brand small { display: block; font-weight: 400; letter-spacing: 0.02em; color: var(--muted); font-size: 12px; }
+
+.hero { text-align: center; padding: 18px 0 8px; }
+.hero .sky { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto 4px; }
+.hero h1 { margin: 6px 0 4px; font-size: 32px; line-height: 1.25; color: var(--gold-soft); font-weight: 700; }
+.hero h1 .lv { font-family: var(--font-jp); color: var(--gold); }
+.hero .by { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+.hero p.intro { margin: 0 auto; max-width: 34em; font-size: 16px; }
+
+/* ---------- দরজা ---------- */
+.doors-title { text-align: center; color: var(--gold); font-size: 18px; margin: 28px 0 12px; font-weight: 600; }
+.doors {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  align-items: end;
+  padding-bottom: 8px;
+}
+.door {
+  position: relative; display: block; text-decoration: none; color: var(--text);
+  aspect-ratio: 9 / 17;
+  border-radius: 999px 999px 6px 6px;
+  border: 2px solid var(--panel-line);
+  background: linear-gradient(180deg, #13283a, #0d1d2b);
+  overflow: hidden;
+}
+.door .panel {
+  position: absolute; inset: 10% 14% 8% 14%;
+  border-radius: 999px 999px 4px 4px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.door .knob {
+  position: absolute; right: 18%; top: 58%;
+  width: 7px; height: 7px; border-radius: 50%; background: #6c7a83;
+}
+.door .lv {
+  position: absolute; left: 0; right: 0; top: 30%;
+  text-align: center; font-weight: 700; font-size: 20px; letter-spacing: 0.04em;
+  color: #8b99a2;
+}
+.door .tag {
+  position: absolute; left: 0; right: 0; bottom: 14%;
+  text-align: center; font-size: 11px; line-height: 1.3; color: #8b99a2; padding: 0 4px;
+}
+.door.open {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, #f6dc8e 0%, #e3b94f 55%, #b88a2a 100%);
+  box-shadow: 0 0 0 4px rgba(227, 185, 79, 0.16), 0 10px 30px rgba(227, 185, 79, 0.25);
+  color: #1a1407;
+}
+.door.open .panel { border-color: rgba(26, 20, 7, 0.25); }
+.door.open .knob { background: #1a1407; }
+.door.open .lv { color: #1a1407; font-size: 24px; }
+.door.open .tag { color: #1a1407; font-weight: 600; font-size: 12px; }
+.door.open:active { transform: translateY(1px); }
+.door.closed { opacity: 0.75; cursor: default; }
+
+.doors-note { text-align: center; color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+
+/* ---------- কার্ড/প্যানেল ---------- */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--panel-line);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin: 16px 0;
+}
+.card h2 { margin: 0 0 8px; color: var(--gold-soft); font-size: 20px; }
+
+/* ---------- অধ্যায় তালিকা ---------- */
+.ch-list { list-style: none; margin: 0; padding: 0; }
+.ch-list li + li { border-top: 1px solid rgba(255, 255, 255, 0.07); }
+.ch-list a, .ch-list span.soon {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 56px; padding: 10px 4px; text-decoration: none; color: var(--text);
+}
+.ch-list .no {
+  flex: none; width: 40px; height: 40px; border-radius: 10px;
+  display: grid; place-items: center; font-weight: 700;
+  background: var(--gold); color: #1a1407;
+}
+.ch-list .soon .no { background: rgba(255, 255, 255, 0.1); color: var(--muted); }
+.ch-list .t { flex: 1; line-height: 1.35; }
+.ch-list .soon .t { color: var(--muted); }
+.ch-list .soon em { display: block; font-style: normal; font-size: 13px; color: var(--gold); }
+
+/* ---------- অধ্যায়ের পেজ ---------- */
+.crumbs { font-size: 14px; margin: 4px 0 0; }
+.crumbs a { text-decoration: none; }
+.ch-head { padding: 8px 0 0; }
+.ch-head .label { color: var(--gold); font-weight: 600; margin: 0; }
+.ch-head h1 { margin: 2px 0 6px; font-size: 25px; line-height: 1.3; }
+.jump { display: flex; gap: 10px; margin: 12px 0 0; }
+.jump a {
+  flex: 1; text-align: center; text-decoration: none; font-weight: 600;
+  padding: 12px; min-height: 48px; border-radius: 12px;
+  border: 1px solid var(--gold); color: var(--gold-soft);
+}
+
+.sec-title { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 26px 0 4px; }
+.sec-title h2 { margin: 0; font-size: 22px; color: var(--gold-soft); }
+.sec-title .count { color: var(--muted); font-size: 14px; }
+.help { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
+
+.group-title {
+  margin: 20px 0 8px; font-size: 16px; font-weight: 600; color: var(--gold);
+  border-left: 3px solid var(--sun); padding-left: 10px;
+}
+
+.line {
+  display: flex; gap: 12px; align-items: flex-start;
+  background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px; padding: 12px; margin: 8px 0;
+}
+.line .n { flex: none; min-width: 26px; color: var(--muted); font-size: 14px; padding-top: 4px; }
+.line .body { flex: 1; min-width: 0; }
+.line .ja { font-family: var(--font-jp); font-size: 21px; line-height: 1.5; word-break: break-word; }
+.line .ro { color: var(--muted); font-size: 14px; margin-top: 2px; }
+.line .bn { font-size: 16px; margin-top: 2px; }
+
+.play {
+  flex: none; width: 56px; min-height: 56px; border-radius: 14px;
+  border: 0; background: var(--gold); color: #1a1407;
+  font: inherit; font-weight: 700; cursor: pointer;
+  display: grid; place-items: center; padding: 4px;
+}
+.play svg { width: 22px; height: 22px; }
+.play:focus-visible, .opt:focus-visible, .jump a:focus-visible, .door:focus-visible, .btn:focus-visible {
+  outline: 3px solid #ffffff; outline-offset: 2px;
+}
+.play.playing { background: var(--sun); color: #fff; }
+.play.checking { background: rgba(255, 255, 255, 0.12); color: var(--muted); }
+.play.soon {
+  background: transparent; border: 1px dashed rgba(232, 199, 102, 0.5); color: var(--gold);
+  font-size: 12px; line-height: 1.25; cursor: default; width: 64px;
+}
+
+/* ---------- MCQ ---------- */
+.q { background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 12px; padding: 14px; margin: 10px 0; }
+.q .qt { margin: 0 0 10px; font-size: 18px; }
+.q .qt b { color: var(--gold); margin-right: 4px; }
+.opts { display: grid; gap: 8px; }
+.opt {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  min-height: 52px; padding: 10px 12px; text-align: left;
+  font: inherit; font-size: 17px; color: var(--text);
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px; cursor: pointer;
+}
+.opt .k {
+  flex: none; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700;
+  background: rgba(227, 185, 79, 0.18); color: var(--gold-soft);
+}
+.opt .ot { font-family: var(--font-bn); }
+.opt.right { background: rgba(63, 191, 127, 0.18); border-color: var(--ok); }
+.opt.right .k { background: var(--ok); color: #06210f; }
+.opt.wrong { background: rgba(226, 87, 76, 0.18); border-color: var(--bad); }
+.opt.wrong .k { background: var(--bad); color: #fff; }
+.opt[disabled] { cursor: default; }
+.verdict { margin: 10px 0 0; font-weight: 600; }
+.verdict.ok { color: var(--ok); }
+.verdict.no { color: #ff8a80; }
+.verdict span { font-weight: 400; color: var(--muted); }
+
+.score {
+  text-align: center; padding: 20px 16px; margin: 16px 0;
+  border-radius: var(--radius); border: 2px solid var(--gold);
+  background: rgba(227, 185, 79, 0.08);
+}
+.score .big { font-size: 38px; font-weight: 700; color: var(--gold-soft); line-height: 1.2; }
+.score p { margin: 6px 0 12px; }
+.btn {
+  display: inline-block; min-height: 48px; padding: 10px 22px; border-radius: 12px;
+  border: 0; background: var(--gold); color: #1a1407; font: inherit; font-weight: 700; cursor: pointer;
+}
+.progress { color: var(--muted); font-size: 14px; text-align: center; margin: 8px 0 0; }
+
+.notice {
+  border: 1px solid var(--bad); background: rgba(226, 87, 76, 0.12);
+  border-radius: 12px; padding: 14px; margin: 16px 0;
+}
+
+/* ---------- নিচের অংশ ---------- */
+.site-foot {
+  margin-top: 36px; padding: 20px 0 28px; text-align: center;
+  color: var(--muted); font-size: 14px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.site-foot strong { color: var(--gold); letter-spacing: 0.08em; }
+
+@media (min-width: 560px) {
+  .hero h1 { font-size: 40px; }
+  .doors { gap: 14px; }
+  .door .lv { font-size: 24px; }
+  .door.open .lv { font-size: 28px; }
+  .door .tag { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

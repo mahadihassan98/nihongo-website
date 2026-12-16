@@ -1,0 +1,361 @@
+{
+ "level": "n5",
+ "chapter": "08",
+ "label": "অধ্যায় ৮",
+ "title": "কোথায় যাও, কীসে যাও, কার সাথে যাও — へ／に, で, と, から〜まで",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৮",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "マイムナさん、にちようびに どこへ いきますか。",
+     "romaji": "Maimuna-san, nichiyoubi ni doko e ikimasu ka.",
+     "bn": "মাইমুনা, রবিবারে কোথায় যাবেন?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "ともだちと こうえんへ いきます。",
+     "romaji": "Tomodachi to kouen e ikimasu.",
+     "bn": "বন্ধুর সাথে পার্কে যাব।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "なんで いきますか。",
+     "romaji": "Nan de ikimasu ka.",
+     "bn": "কীসে করে যাবেন?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "でんしゃで いきます。こうえんの となりの レストランで ひるごはんを たべます。",
+     "romaji": "Densha de ikimasu. Kouen no tonari no resutoran de hirugohan o tabemasu.",
+     "bn": "ট্রেনে যাব। পার্কের পাশের রেস্তোরাঁয় দুপুরের খাবার খাব।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "なんじに うちへ かえりますか。",
+     "romaji": "Nanji ni uchi e kaerimasu ka.",
+     "bn": "কটায় বাসায় ফিরবেন?"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "よる しちじに かえります。",
+     "romaji": "Yoru shichiji ni kaerimasu.",
+     "bn": "রাত সাতটায় ফিরব।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "あした びょういんへ いきます。",
+     "romaji": "Ashita byouin e ikimasu.",
+     "bn": "কাল হাসপাতালে যাব।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "イムランさんは まいにち にほんごがっこうへ きます。",
+     "romaji": "Imuran-san wa mainichi Nihongogakkou e kimasu.",
+     "bn": "ইমরান প্রতিদিন জাপানি ভাষা স্কুলে আসে। (কথাটা স্কুলে বসে বলা হচ্ছে)"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "じゅうじに うちへ かえります。",
+     "romaji": "Juuji ni uchi e kaerimasu.",
+     "bn": "দশটায় বাসায় ফিরব।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "らいしゅう バングラデシュへ かえります。",
+     "romaji": "Raishuu Banguradeshu e kaerimasu.",
+     "bn": "আগামী সপ্তাহে বাংলাদেশে ফিরব।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "えきへ いきます。",
+     "romaji": "Eki e ikimasu.",
+     "bn": "স্টেশনে যাই।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "としょかんに いきます。",
+     "romaji": "Toshokan ni ikimasu.",
+     "bn": "লাইব্রেরিতে যাই।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "きのう スーパーへ いきました。",
+     "romaji": "Kinou suupaa e ikimashita.",
+     "bn": "গতকাল সুপারমার্কেটে গিয়েছিলাম।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "せんしゅう にほんへ きました。",
+     "romaji": "Senshuu Nihon e kimashita.",
+     "bn": "গত সপ্তাহে জাপানে এসেছি।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "どこへ いきますか。",
+     "romaji": "Doko e ikimasu ka.",
+     "bn": "কোথায় যাবেন?"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "まいばん くじに うちへ かえります。",
+     "romaji": "Maiban kuji ni uchi e kaerimasu.",
+     "bn": "প্রতি রাতে নটায় বাসায় ফিরি।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "マイムナさんの うちへ いきました。",
+     "romaji": "Maimuna-san no uchi e ikimashita.",
+     "bn": "মাইমুনার বাসায় গিয়েছিলাম।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "としょかんで ほんを よみます。",
+     "romaji": "Toshokan de hon o yomimasu.",
+     "bn": "লাইব্রেরিতে বই পড়ি।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "スーパーで パンを かいました。",
+     "romaji": "Suupaa de pan o kaimashita.",
+     "bn": "সুপারমার্কেটে পাউরুটি কিনেছি।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "うちで ばんごはんを たべます。",
+     "romaji": "Uchi de bangohan o tabemasu.",
+     "bn": "বাসায় রাতের খাবার খাই।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "どこで たべますか。",
+     "romaji": "Doko de tabemasu ka.",
+     "bn": "কোথায় খাবেন?"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "でんしゃで にほんごがっこうへ いきます。",
+     "romaji": "Densha de Nihongogakkou e ikimasu.",
+     "bn": "ট্রেনে জাপানি ভাষা স্কুলে যাই।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "バスで びょういんへ いきました。",
+     "romaji": "Basu de byouin e ikimashita.",
+     "bn": "বাসে হাসপাতালে গিয়েছিলাম।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "ひこうきで バングラデシュへ かえります。",
+     "romaji": "Hikouki de Banguradeshu e kaerimasu.",
+     "bn": "উড়োজাহাজে বাংলাদেশে ফিরব।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "あるいて えきへ いきます。",
+     "romaji": "Aruite eki e ikimasu.",
+     "bn": "হেঁটে স্টেশনে যাই।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "なんで いきますか。",
+     "romaji": "Nan de ikimasu ka.",
+     "bn": "কীসে করে যাবেন?"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "じてんしゃで いきます。",
+     "romaji": "Jitensha de ikimasu.",
+     "bn": "সাইকেলে যাই।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "ともだちと こうえんへ いきます。",
+     "romaji": "Tomodachi to kouen e ikimasu.",
+     "bn": "বন্ধুর সাথে পার্কে যাই।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "かぞくと ばんごはんを たべます。",
+     "romaji": "Kazoku to bangohan o tabemasu.",
+     "bn": "পরিবারের সাথে রাতের খাবার খাই।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "ひとりで いきます。",
+     "romaji": "Hitori de ikimasu.",
+     "bn": "একা যাই।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "だれと いきますか。",
+     "romaji": "Dare to ikimasu ka.",
+     "bn": "কার সাথে যাবেন?"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "パンと みずを かいました。",
+     "romaji": "Pan to mizu o kaimashita.",
+     "bn": "পাউরুটি আর পানি কিনেছি।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "つくえの うえに ほんと かぎが あります。",
+     "romaji": "Tsukue no ue ni hon to kagi ga arimasu.",
+     "bn": "টেবিলের ওপর বই আর চাবি আছে।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "くじから ごじまで べんきょうします。",
+     "romaji": "Kuji kara goji made benkyou shimasu.",
+     "bn": "নটা থেকে পাঁচটা পর্যন্ত পড়াশোনা করি।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "げつようびから きんようびまで にほんごがっこうへ いきます。",
+     "romaji": "Getsuyoubi kara kin'youbi made Nihongogakkou e ikimasu.",
+     "bn": "সোমবার থেকে শুক্রবার পর্যন্ত জাপানি ভাষা স্কুলে যাই।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "うちから えきまで あるいて いきます。",
+     "romaji": "Uchi kara eki made aruite ikimasu.",
+     "bn": "বাসা থেকে স্টেশন পর্যন্ত হেঁটে যাই।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "えきから びょういんまで バスで いきます。",
+     "romaji": "Eki kara byouin made basu de ikimasu.",
+     "bn": "স্টেশন থেকে হাসপাতাল পর্যন্ত বাসে যাই।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "なんじから なんじまで べんきょうしますか。",
+     "romaji": "Nanji kara nanji made benkyou shimasu ka.",
+     "bn": "কটা থেকে কটা পর্যন্ত পড়াশোনা করেন?"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "わたしは あした ともだちと バスで こうえんへ いきます。",
+     "romaji": "Watashi wa ashita tomodachi to basu de kouen e ikimasu.",
+     "bn": "আমি কাল বন্ধুর সাথে বাসে পার্কে যাব।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "どようびに ひとりで としょかんへ いきます。",
+     "romaji": "Doyoubi ni hitori de toshokan e ikimasu.",
+     "bn": "শনিবারে একা লাইব্রেরিতে যাই।"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "としょかん（　）ほんを よみます。 (লাইব্রেরিতে বই পড়ি।)",
+   "options": [
+    "に",
+    "で",
+    "を",
+    "へ"
+   ],
+   "answer": 1,
+   "explain": "লাইব্রেরিতে কাজ হচ্ছে: পড়া"
+  },
+  {
+   "no": 2,
+   "question": "\"হেঁটে যাই\" জাপানিতে কোনটা?",
+   "options": [
+    "あるいてで いきます。",
+    "あるいて いきます。",
+    "あるいてに いきます。",
+    "あるいてと いきます。"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "\"(কাজ শেষে) নিজের বাসায় ফিরি\" জাপানিতে কোনটা?",
+   "options": [
+    "うちへ いきます。",
+    "うちへ きます。",
+    "うちへ かえります。",
+    "うちで かえります。"
+   ],
+   "answer": 2,
+   "explain": "(ঘ)-তে で ভুল, (ক) আর (খ) নিজের বাসায় ফেরার জন্য স্বাভাবিক নয়"
+  },
+  {
+   "no": 4,
+   "question": "এই অধ্যায়ের খণ্ড 「へ」 কীভাবে উচ্চারণ করবে?",
+   "options": [
+    "he",
+    "e",
+    "wa",
+    "o"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 5,
+   "question": "\"একা যাই\" জাপানিতে কোনটা?",
+   "options": [
+    "ひとりと いきます。",
+    "ひとりで いきます。",
+    "ひとりに いきます。",
+    "ひとりを いきます。"
+   ],
+   "answer": 1,
+   "explain": ""
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "level": "n5",
+ "chapter": "03",
+ "label": "অধ্যায় ৩",
+ "title": "তারিখ, বার, সময় আর দাম",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৩",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "すみません。いま なんじですか。",
+     "romaji": "Sumimasen. Ima nanji desu ka.",
+     "bn": "শুনছেন, এখন কয়টা বাজে?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "ごご さんじはんです。",
+     "romaji": "Gogo sanjihan desu.",
+     "bn": "বিকেল সাড়ে তিনটা।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "ありがとうございます。コーヒー、いくらですか。",
+     "romaji": "Arigatou gozaimasu. Koohii, ikura desu ka.",
+     "bn": "ধন্যবাদ। কফির দাম কত?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "ひゃくごじゅうえんです。",
+     "romaji": "Hyakugojuuen desu.",
+     "bn": "১৫০ ইয়েন।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "はい、おねがいします。",
+     "romaji": "Hai, onegaishimasu.",
+     "bn": "ঠিক আছে, একটা দিন।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "じゅうごえんです。",
+     "romaji": "Juugoen desu.",
+     "bn": "১৫ ইয়েন।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "さんじゅうえんです。",
+     "romaji": "Sanjuuen desu.",
+     "bn": "৩০ ইয়েন।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "よんじゅうななえんです。",
+     "romaji": "Yonjuunanaen desu.",
+     "bn": "৪৭ ইয়েন।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "きゅうじゅうきゅうえんです。",
+     "romaji": "Kyuujuukyuuen desu.",
+     "bn": "৯৯ ইয়েন।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "ひゃくごじゅうえんです。",
+     "romaji": "Hyakugojuuen desu.",
+     "bn": "১৫০ ইয়েন।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "さんびゃくえんです。",
+     "romaji": "Sanbyakuen desu.",
+     "bn": "৩০০ ইয়েন।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "ろっぴゃくはちじゅうえんです。",
+     "romaji": "Roppyakuhachijuuen desu.",
+     "bn": "৬৮০ ইয়েন।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "はっぴゃくきゅうじゅうえんです。",
+     "romaji": "Happyakukyuujuuen desu.",
+     "bn": "৮৯০ ইয়েন।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "せんえんです。",
+     "romaji": "Sen'en desu.",
+     "bn": "১,০০০ ইয়েন।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "さんぜんごひゃくえんです。",
+     "romaji": "Sanzengohyakuen desu.",
+     "bn": "৩,৫০০ ইয়েন।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "はっせんえんです。",
+     "romaji": "Hassen'en desu.",
+     "bn": "৮,০০০ ইয়েন।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "にせんさんびゃくよんじゅうえんです。",
+     "romaji": "Nisensanbyakuyonjuuen desu.",
+     "bn": "২,৩৪০ ইয়েন।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "いちまんえんです。",
+     "romaji": "Ichiman'en desu.",
+     "bn": "১০,০০০ ইয়েন।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "いちまんごせんえんです。",
+     "romaji": "Ichimangosen'en desu.",
+     "bn": "১৫,০০০ ইয়েন।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "さんまんはっせんえんです。",
+     "romaji": "Sanmanhassen'en desu.",
+     "bn": "৩৮,০০০ ইয়েন।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "コーヒー、いくらですか。",
+     "romaji": "Koohii, ikura desu ka.",
+     "bn": "কফির দাম কত?"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "にひゃくえんです。",
+     "romaji": "Nihyakuen desu.",
+     "bn": "২০০ ইয়েন।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "すみません、いくらですか。",
+     "romaji": "Sumimasen, ikura desu ka.",
+     "bn": "মাফ করবেন, দাম কত?"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "よんせんろっぴゃくえんです。",
+     "romaji": "Yonsenroppyakuen desu.",
+     "bn": "৪,৬০০ ইয়েন।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "いま なんじですか。",
+     "romaji": "Ima nanji desu ka.",
+     "bn": "এখন কয়টা বাজে?"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "ごぜん くじです。",
+     "romaji": "Gozen kuji desu.",
+     "bn": "সকাল ৯টা।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "ごご よじはんです。",
+     "romaji": "Gogo yojihan desu.",
+     "bn": "বিকেল সাড়ে ৪টা।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "ごご しちじです。",
+     "romaji": "Gogo shichiji desu.",
+     "bn": "সন্ধ্যা ৭টা।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "ごぜん しちじ じゅっぷんです。",
+     "romaji": "Gozen shichiji juppun desu.",
+     "bn": "সকাল ৭টা ১০ মিনিট।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "ごご にじ よんじゅうごふんです。",
+     "romaji": "Gogo niji yonjuugofun desu.",
+     "bn": "দুপুর ২টা ৪৫ মিনিট।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "ごぜん はちじ さんぷんです。",
+     "romaji": "Gozen hachiji sanpun desu.",
+     "bn": "সকাল ৮টা ৩ মিনিট।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "ごご じゅうじ にじゅっぷんです。",
+     "romaji": "Gogo juuji nijuppun desu.",
+     "bn": "রাত ১০টা ২০ মিনিট।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "きょう、なんようびですか。",
+     "romaji": "Kyou, nan'youbi desu ka.",
+     "bn": "আজ কী বার?"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "すいようびです。",
+     "romaji": "Suiyoubi desu.",
+     "bn": "বুধবার।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "あした、きんようびです。",
+     "romaji": "Ashita, kin'youbi desu.",
+     "bn": "আগামীকাল শুক্রবার।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "きょう、げつようびです。",
+     "romaji": "Kyou, getsuyoubi desu.",
+     "bn": "আজ সোমবার।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "きょう、なんがつ なんにちですか。",
+     "romaji": "Kyou, nangatsu nannichi desu ka.",
+     "bn": "আজ কোন মাসের কত তারিখ?"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "さんがつ ついたちです。",
+     "romaji": "Sangatsu tsuitachi desu.",
+     "bn": "১ মার্চ।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "たんじょうび、しがつ ようかです。",
+     "romaji": "Tanjoubi, shigatsu youka desu.",
+     "bn": "জন্মদিন ৮ এপ্রিল।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "あした、じゅうにがつ はつか、どようびです。",
+     "romaji": "Ashita, juunigatsu hatsuka, doyoubi desu.",
+     "bn": "আগামীকাল ২০ ডিসেম্বর, শনিবার।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "げつようび、かようび、すいようび、もくようび、きんようび、どようび、にちようび",
+     "romaji": "getsuyoubi, kayoubi, suiyoubi, mokuyoubi, kin'youbi, doyoubi, nichiyoubi",
+     "bn": "সোমবার, মঙ্গলবার, বুধবার, বৃহস্পতিবার, শুক্রবার, শনিবার, রবিবার"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "ついたち、ふつか、みっか、よっか、いつか、むいか、なのか、ようか、ここのか、とおか",
+     "romaji": "tsuitachi, futsuka, mikka, yokka, itsuka, muika, nanoka, youka, kokonoka, tooka",
+     "bn": "মাসের ১ থেকে ১০ তারিখ"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "じゅうよっか、はつか、にじゅうよっか",
+     "romaji": "juuyokka, hatsuka, nijuuyokka",
+     "bn": "১৪, ২০ আর ২৪ তারিখ"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "いちじ、にじ、さんじ、よじ、ごじ、ろくじ、しちじ、はちじ、くじ、じゅうじ、じゅういちじ、じゅうにじ",
+     "romaji": "ichiji, niji, sanji, yoji, goji, rokuji, shichiji, hachiji, kuji, juuji, juuichiji, juuniji",
+     "bn": "১টা থেকে ১২টা"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "いっぷん、にふん、さんぷん、よんぷん、ごふん、ろっぷん、ななふん、はっぷん、きゅうふん、じゅっぷん",
+     "romaji": "ippun, nifun, sanpun, yonpun, gofun, roppun, nanafun, happun, kyuufun, juppun",
+     "bn": "১ থেকে ১০ মিনিট"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "ひゃく、にひゃく、さんびゃく、よんひゃく、ごひゃく、ろっぴゃく、ななひゃく、はっぴゃく、きゅうひゃく",
+     "romaji": "hyaku, nihyaku, sanbyaku, yonhyaku, gohyaku, roppyaku, nanahyaku, happyaku, kyuuhyaku",
+     "bn": "১০০, ২০০, ৩০০ … ৯০০"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "せん、にせん、さんぜん、よんせん、ごせん、ろくせん、ななせん、はっせん、きゅうせん、いちまん",
+     "romaji": "sen, nisen, sanzen, yonsen, gosen, rokusen, nanasen, hassen, kyuusen, ichiman",
+     "bn": "১,০০০ থেকে ৯,০০০, তারপর ১০,০০০"
+    },
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "いちがつ、にがつ、さんがつ、しがつ、ごがつ、ろくがつ、しちがつ、はちがつ、くがつ、じゅうがつ、じゅういちがつ、じゅうにがつ",
+     "romaji": "ichigatsu, nigatsu, sangatsu, shigatsu, gogatsu, rokugatsu, shichigatsu, hachigatsu, kugatsu, juugatsu, juuichigatsu, juunigatsu",
+     "bn": "জানুয়ারি থেকে ডিসেম্বর"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "\"৪টা\" জাপানিতে কোনটা?",
+   "options": [
+    "よんじ",
+    "よじ",
+    "しじ",
+    "よっじ"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 2,
+   "question": "\"৬০০\" জাপানিতে কোনটা?",
+   "options": [
+    "ろくひゃく",
+    "ろくびゃく",
+    "ろっぴゃく",
+    "ろっひゃく"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "মাসের \"১ তারিখ\" জাপানিতে কোনটা?",
+   "options": [
+    "いちにち",
+    "ついたち",
+    "いっか",
+    "ひとか"
+   ],
+   "answer": 1,
+   "explain": "いちにち মানে \"এক দিন\""
+  },
+  {
+   "no": 4,
+   "question": "\"১০,০০০ ইয়েন\" জাপানিতে কোনটা?",
+   "options": [
+    "じゅうせんえん",
+    "ひゃくせんえん",
+    "いちまんえん",
+    "せんまんえん"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 5,
+   "question": "「もくようび」 কোন বার?",
+   "options": [
+    "সোমবার",
+    "বুধবার",
+    "বৃহস্পতিবার",
+    "শনিবার"
+   ],
+   "answer": 2,
+   "explain": ""
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "level": "n5",
+ "chapter": "06",
+ "label": "অধ্যায় ৬",
+ "title": "কোথায় কী আছে — あります／います আর অবস্থানের শব্দ",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৬",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "ファイサルさん、かぎは どこに ありますか。",
+     "romaji": "Faisaru-san, kagi wa doko ni arimasu ka.",
+     "bn": "ফয়সাল ভাই, চাবিটা কোথায় আছে?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "つくえの うえに あります。",
+     "romaji": "Tsukue no ue ni arimasu.",
+     "bn": "টেবিলের ওপর আছে।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "これですか。",
+     "romaji": "Kore desu ka.",
+     "bn": "এটা?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "はい、それです。",
+     "romaji": "Hai, sore desu.",
+     "bn": "হ্যাঁ, ওটাই।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "ファイサルさん、つくえの したに ねこが います。",
+     "romaji": "Faisaru-san, tsukue no shita ni neko ga imasu.",
+     "bn": "ফয়সাল ভাই, টেবিলের নিচে একটা বিড়াল আছে!"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "ああ、となりの へやの ねこです。",
+     "romaji": "Aa, tonari no heya no neko desu.",
+     "bn": "ও আচ্ছা, পাশের ঘরের বিড়াল।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "ほんが あります。",
+     "romaji": "Hon ga arimasu.",
+     "bn": "একটা বই আছে।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "ねこが います。",
+     "romaji": "Neko ga imasu.",
+     "bn": "একটা বিড়াল আছে।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "きが あります。",
+     "romaji": "Ki ga arimasu.",
+     "bn": "একটা গাছ আছে।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "こどもが います。",
+     "romaji": "Kodomo ga imasu.",
+     "bn": "একটা বাচ্চা আছে।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "テレビが ありますか。",
+     "romaji": "Terebi ga arimasu ka.",
+     "bn": "টিভি আছে কি?"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "はい、あります。",
+     "romaji": "Hai, arimasu.",
+     "bn": "জি, আছে।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "いぬが いますか。",
+     "romaji": "Inu ga imasu ka.",
+     "bn": "কুকুর আছে কি?"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "いいえ、いません。",
+     "romaji": "Iie, imasen.",
+     "bn": "না, নেই।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "へやに テレビが あります。",
+     "romaji": "Heya ni terebi ga arimasu.",
+     "bn": "ঘরে একটা টিভি আছে।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "こうえんに こどもが います。",
+     "romaji": "Kouen ni kodomo ga imasu.",
+     "bn": "পার্কে বাচ্চারা আছে।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "あそこに ぎんこうが あります。",
+     "romaji": "Asoko ni ginkou ga arimasu.",
+     "bn": "ওখানে একটা ব্যাংক আছে।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "ここに ねこが います。",
+     "romaji": "Koko ni neko ga imasu.",
+     "bn": "এখানে একটা বিড়াল আছে।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "つくえの うえに かぎが あります。",
+     "romaji": "Tsukue no ue ni kagi ga arimasu.",
+     "bn": "টেবিলের ওপরে চাবি আছে।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "いすの したに いぬが います。",
+     "romaji": "Isu no shita ni inu ga imasu.",
+     "bn": "চেয়ারের নিচে একটা কুকুর আছে।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "れいぞうこの なかに コーヒーが あります。",
+     "romaji": "Reizouko no naka ni koohii ga arimasu.",
+     "bn": "ফ্রিজের ভেতরে কফি আছে।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "ぎんこうの まえに おとこの ひとが います。",
+     "romaji": "Ginkou no mae ni otoko no hito ga imasu.",
+     "bn": "ব্যাংকের সামনে একজন পুরুষ আছেন।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "ドアの うしろに こどもが います。",
+     "romaji": "Doa no ushiro ni kodomo ga imasu.",
+     "bn": "দরজার পেছনে একটা বাচ্চা আছে।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "スーパーの となりに ゆうびんきょくが あります。",
+     "romaji": "Suupaa no tonari ni yuubinkyoku ga arimasu.",
+     "bn": "সুপারমার্কেটের পাশে পোস্ট অফিস আছে।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "ぎんこうの みぎに スーパーが あります。",
+     "romaji": "Ginkou no migi ni suupaa ga arimasu.",
+     "bn": "ব্যাংকের ডানে সুপারমার্কেট আছে।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "かぎは どこに ありますか。",
+     "romaji": "Kagi wa doko ni arimasu ka.",
+     "bn": "চাবি কোথায় আছে?"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "ねこは どこに いますか。",
+     "romaji": "Neko wa doko ni imasu ka.",
+     "bn": "বিড়ালটা কোথায়?"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "ベッドの したに います。",
+     "romaji": "Beddo no shita ni imasu.",
+     "bn": "খাটের নিচে আছে।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "こうえんに いぬが います。",
+     "romaji": "Kouen ni inu ga imasu.",
+     "bn": "পার্কে একটা কুকুর আছে।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "いぬは こうえんに います。",
+     "romaji": "Inu wa kouen ni imasu.",
+     "bn": "কুকুরটা পার্কে আছে।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "へやに れいぞうこが あります。",
+     "romaji": "Heya ni reizouko ga arimasu.",
+     "bn": "ঘরে একটা ফ্রিজ আছে।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "れいぞうこは へやの なかに あります。",
+     "romaji": "Reizouko wa heya no naka ni arimasu.",
+     "bn": "ফ্রিজটা ঘরের ভেতরে আছে।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "へやに なにが ありますか。",
+     "romaji": "Heya ni nani ga arimasu ka.",
+     "bn": "ঘরে কী আছে?"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "ベッドが あります。",
+     "romaji": "Beddo ga arimasu.",
+     "bn": "খাট আছে।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "こうえんに だれが いますか。",
+     "romaji": "Kouen ni dare ga imasu ka.",
+     "bn": "পার্কে কে আছে?"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "おんなの ひとが います。",
+     "romaji": "Onna no hito ga imasu.",
+     "bn": "একজন মহিলা আছেন।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "えきの まえに こうえんが あります。",
+     "romaji": "Eki no mae ni kouen ga arimasu.",
+     "bn": "স্টেশনের সামনে একটা পার্ক আছে।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "こうえんの となりに ぎんこうが あります。",
+     "romaji": "Kouen no tonari ni ginkou ga arimasu.",
+     "bn": "পার্কের পাশে একটা ব্যাংক আছে।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "ぎんこうの となりに ゆうびんきょくが あります。",
+     "romaji": "Ginkou no tonari ni yuubinkyoku ga arimasu.",
+     "bn": "ব্যাংকের পাশে পোস্ট অফিস আছে।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "スーパーは えきの うしろに あります。",
+     "romaji": "Suupaa wa eki no ushiro ni arimasu.",
+     "bn": "সুপারমার্কেটটা স্টেশনের পেছনে।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "うえ、した、なか、まえ、うしろ、となり、みぎ、ひだり",
+     "romaji": "ue, shita, naka, mae, ushiro, tonari, migi, hidari",
+     "bn": "ওপর; নিচ; ভেতর; সামনে; পেছনে; পাশে; ডান; বাম"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "あります、ありません、います、いません",
+     "romaji": "arimasu, arimasen, imasu, imasen",
+     "bn": "আছে, নেই (জিনিস); আছে, নেই (মানুষ, প্রাণী)"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "こうえんに いぬが（　）। (পার্কে একটা কুকুর আছে।)",
+   "options": [
+    "あります",
+    "います",
+    "ありません",
+    "いません"
+   ],
+   "answer": 1,
+   "explain": "কুকুর জীবন্ত, আর বাক্যটা হ্যাঁ-বোধক"
+  },
+  {
+   "no": 2,
+   "question": "\"টেবিলের নিচে\" জাপানিতে কোনটা?",
+   "options": [
+    "したの つくえ",
+    "つくえの した",
+    "つくえ した",
+    "つくえは した"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "「へやに テレビが ありますか」 প্রশ্নের উত্তরে \"জি, আছে\" কোনটা?",
+   "options": [
+    "はい、そうです。",
+    "はい、あります。",
+    "はい、います。",
+    "はい、テレビです。"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 4,
+   "question": "こうえんに きが（　）। (পার্কে একটা গাছ আছে।)",
+   "options": [
+    "あります",
+    "います",
+    "いません",
+    "ですか"
+   ],
+   "answer": 0,
+   "explain": "গাছ নিজে নড়ে না"
+  },
+  {
+   "no": 5,
+   "question": "れいぞうこの なかに（　）が ありますか。 ফাঁকা জায়গায় কী বসবে?",
+   "options": [
+    "なん",
+    "なに",
+    "だれ",
+    "どこ"
+   ],
+   "answer": 1,
+   "explain": "が-এর আগে なに; だれ মানুষের জন্য, তার সাথে います লাগত"
+  }
+ ]
+}

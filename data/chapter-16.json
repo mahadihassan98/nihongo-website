@@ -1,0 +1,490 @@
+{
+ "level": "n5",
+ "chapter": "16",
+ "label": "অধ্যায় ১৬",
+ "title": "\"কেন?\" আর \"কিন্তু\" — 〜から, 〜が／けど, でも, 〜ので",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৬",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "わたしの 名前は ファイサルです。",
+     "romaji": "Watashi no namae wa Faisaru desu.",
+     "bn": "আমার নাম ফয়সাল।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "日本語を べんきょうしています。",
+     "romaji": "Nihongo o benkyou shite imasu.",
+     "bn": "জাপানি পড়ছি।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "毎日 日本語学校へ 行きます。",
+     "romaji": "Mainichi Nihongogakkou e ikimasu.",
+     "bn": "প্রতিদিন জাপানি ভাষা স্কুলে যাই।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "電車で 来ました。",
+     "romaji": "Densha de kimashita.",
+     "bn": "ট্রেনে এসেছি।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "あの 車は 高いです。",
+     "romaji": "Ano kuruma wa takai desu.",
+     "bn": "ওই গাড়িটা দামি।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "きょうは 天気が いいです。",
+     "romaji": "Kyou wa tenki ga ii desu.",
+     "bn": "আজ আবহাওয়া ভালো।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "やまだ先生は 電話で 話しています。",
+     "romaji": "Yamada-sensei wa denwa de hanashite imasu.",
+     "bn": "ইয়ামাদা স্যার ফোনে কথা বলছেন।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "電気を つけてください。",
+     "romaji": "Denki o tsukete kudasai.",
+     "bn": "বাতিটা জ্বালান।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "9時半に 学校へ 行きます。",
+     "romaji": "Kujihan ni gakkou e ikimasu.",
+     "bn": "সাড়ে নয়টায় স্কুলে যাই।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "えきまで 10分です。",
+     "romaji": "Eki made juppun desu.",
+     "bn": "স্টেশন পর্যন্ত দশ মিনিট।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "ファイサルさん、どうして おくれましたか。",
+     "romaji": "Faisaru-san, doushite okuremashita ka.",
+     "bn": "ফয়সাল, কেন দেরি হলো?"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "すみません。あめが ふりましたから、電車が おくれました。",
+     "romaji": "Sumimasen. Ame ga furimashita kara, densha ga okuremashita.",
+     "bn": "দুঃখিত। বৃষ্টি হয়েছে, তাই ট্রেন দেরি করেছে।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "たいへんでしたね。じゃ、すわってください。",
+     "romaji": "Taihen deshita ne. Ja, suwatte kudasai.",
+     "bn": "ঝামেলা গেল তাহলে। ঠিক আছে, বসো।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "ファイサルさん、ひるごはんを いっしょに 食べませんか。",
+     "romaji": "Faisaru-san, hirugohan o issho ni tabemasen ka.",
+     "bn": "ফয়সাল, একসাথে দুপুরের খাবার খাবে?"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "いいですね。でも、あたまが いたいので、きょうは ちょっと…。",
+     "romaji": "Ii desu ne. Demo, atama ga itai node, kyou wa chotto…",
+     "bn": "ভালো প্রস্তাব। কিন্তু মাথা ব্যথা করছে, তাই আজ একটু…।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.০ どうして",
+   "items": [
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "どうして 日本語を べんきょうしますか。",
+     "romaji": "Doushite Nihongo o benkyou shimasu ka.",
+     "bn": "কেন জাপানি পড়ো?"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "日本の 大学へ 行きたいですから。",
+     "romaji": "Nihon no daigaku e ikitai desu kara.",
+     "bn": "জাপানের বিশ্ববিদ্যালয়ে যেতে চাই, তাই।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "どうして きのう 学校を 休みましたか。",
+     "romaji": "Doushite kinou gakkou o yasumimashita ka.",
+     "bn": "গতকাল কেন স্কুলে আসোনি?"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "かぜを ひきましたから。",
+     "romaji": "Kaze o hikimashita kara.",
+     "bn": "সর্দি লেগেছিল, তাই।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.১ から",
+   "items": [
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "あした しけんが ありますから、きょう べんきょうします。",
+     "romaji": "Ashita shiken ga arimasu kara, kyou benkyou shimasu.",
+     "bn": "কাল পরীক্ষা আছে, তাই আজ পড়ব।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "あめですから、タクシーで 行きます。",
+     "romaji": "Ame desu kara, takushii de ikimasu.",
+     "bn": "বৃষ্টি, তাই ট্যাক্সিতে যাব।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "つかれましたから、休みましょう。",
+     "romaji": "Tsukaremashita kara, yasumimashou.",
+     "bn": "ক্লান্ত হয়ে গেছি, চলো বিশ্রাম নিই।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "ひまですから、いっしょに えいがを 見ませんか。",
+     "romaji": "Hima desu kara, issho ni eiga o mimasen ka.",
+     "bn": "হাতে সময় আছে, চলো একসাথে সিনেমা দেখি।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.২ だから",
+   "items": [
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "あしたは しけんです。だから、きょうは べんきょうします。",
+     "romaji": "Ashita wa shiken desu. Dakara, kyou wa benkyou shimasu.",
+     "bn": "কাল পরীক্ষা। তাই আজ পড়ব।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "あめが ふっています。だから、うちに います。",
+     "romaji": "Ame ga futte imasu. Dakara, uchi ni imasu.",
+     "bn": "বৃষ্টি হচ্ছে। তাই বাসায় আছি।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.৩ が・けど・でも",
+   "items": [
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "日本語は むずかしいですが、すきです。",
+     "romaji": "Nihongo wa muzukashii desu ga, suki desu.",
+     "bn": "জাপানি কঠিন, কিন্তু ভালো লাগে।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "日本語は むずかしいですけど、すきです。",
+     "romaji": "Nihongo wa muzukashii desu kedo, suki desu.",
+     "bn": "জাপানি কঠিন, কিন্তু ভালো লাগে। (কথ্য)"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "日本語は むずかしいです。でも、すきです。",
+     "romaji": "Nihongo wa muzukashii desu. Demo, suki desu.",
+     "bn": "জাপানি কঠিন। কিন্তু ভালো লাগে।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "バングラデシュは あめが たくさん ふりますが、ゆきは ふりません。",
+     "romaji": "Banguradeshu wa ame ga takusan furimasu ga, yuki wa furimasen.",
+     "bn": "বাংলাদেশে অনেক বৃষ্টি হয়, কিন্তু তুষার পড়ে না।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "すみませんが、ゆっくり 話してください。",
+     "romaji": "Sumimasen ga, yukkuri hanashite kudasai.",
+     "bn": "মাফ করবেন, একটু আস্তে বলবেন।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.৪ ので",
+   "items": [
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "あしたは 休みなので、ゆっくり ねます。",
+     "romaji": "Ashita wa yasumi na node, yukkuri nemasu.",
+     "bn": "কাল ছুটি, তাই আরাম করে ঘুমাব।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "しごとが いそがしいので、毎日 おそく かえります。",
+     "romaji": "Shigoto ga isogashii node, mainichi osoku kaerimasu.",
+     "bn": "কাজের চাপ, তাই প্রতিদিন দেরিতে বাসায় ফিরি।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "きょうは ひまなので、いっしょに こうえんへ 行きませんか。",
+     "romaji": "Kyou wa hima na node, issho ni kouen e ikimasen ka.",
+     "bn": "আজ হাতে সময় আছে, চলো একসাথে পার্কে যাই।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.৫ শরীর খারাপ",
+   "items": [
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "あたまが いたいです。",
+     "romaji": "Atama ga itai desu.",
+     "bn": "মাথা ব্যথা করছে।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "おなかが いたいです。",
+     "romaji": "Onaka ga itai desu.",
+     "bn": "পেট ব্যথা করছে।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "ねつが あります。",
+     "romaji": "Netsu ga arimasu.",
+     "bn": "জ্বর আছে।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "かぜを ひきました。",
+     "romaji": "Kaze o hikimashita.",
+     "bn": "সর্দি লেগেছে।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "つかれました。",
+     "romaji": "Tsukaremashita.",
+     "bn": "ক্লান্ত লাগছে।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "ねつが 高いので、びょういんへ 行きます。",
+     "romaji": "Netsu ga takai node, byouin e ikimasu.",
+     "bn": "জ্বর বেশি, তাই হাসপাতালে যাচ্ছি।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.৬ আবহাওয়া",
+   "items": [
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "あめが ふっています。",
+     "romaji": "Ame ga futte imasu.",
+     "bn": "বৃষ্টি হচ্ছে।"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "ゆきが ふりました。",
+     "romaji": "Yuki ga furimashita.",
+     "bn": "তুষার পড়েছে।"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "きのうは あめでした。",
+     "romaji": "Kinou wa ame deshita.",
+     "bn": "গতকাল বৃষ্টি ছিল।"
+    }
+   ]
+  },
+  {
+   "group": "১৬.৯ ফয়সালের মেসেজ",
+   "items": [
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "やまだ先生、ファイサルです。",
+     "romaji": "Yamada-sensei, Faisaru desu.",
+     "bn": "ইয়ামাদা স্যার, আমি ফয়সাল।"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "すみませんが、きょうは 学校を 休みます。",
+     "romaji": "Sumimasen ga, kyou wa gakkou o yasumimasu.",
+     "bn": "দুঃখিত, আজ স্কুলে আসতে পারছি না।"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "きのうの ばんから ねつが あります。",
+     "romaji": "Kinou no ban kara netsu ga arimasu.",
+     "bn": "গতকাল রাত থেকে জ্বর।"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "あたまも いたいです。",
+     "romaji": "Atama mo itai desu.",
+     "bn": "মাথাও ব্যথা করছে।"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "かぜなので、きょうは びょういんへ 行きます。",
+     "romaji": "Kaze na node, kyou wa byouin e ikimasu.",
+     "bn": "সর্দি লেগেছে, তাই আজ হাসপাতালে যাচ্ছি।"
+    },
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "あしたは 学校へ 行きたいです。でも、まだ ねつが 高いので、また 書きます。",
+     "romaji": "Ashita wa gakkou e ikitai desu. Demo, mada netsu ga takai node, mata kakimasu.",
+     "bn": "কাল স্কুলে যেতে চাই। কিন্তু এখনো জ্বর বেশি, তাই পরে আবার লিখে জানাব।"
+    },
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "よろしく おねがいします。",
+     "romaji": "Yoroshiku onegaishimasu.",
+     "bn": "অনুগ্রহ করে বিষয়টা দেখবেন।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "あたま、おなか、ねつ、かぜ。",
+     "romaji": "Atama, onaka, netsu, kaze.",
+     "bn": "মাথা; পেট; জ্বর; সর্দি"
+    },
+    {
+     "no": 51,
+     "file": "051.mp3",
+     "jp": "あめ、ゆき、天気。",
+     "romaji": "Ame, yuki, tenki.",
+     "bn": "বৃষ্টি; তুষার; আবহাওয়া"
+    },
+    {
+     "no": 52,
+     "file": "052.mp3",
+     "jp": "名前、日本語、学校、電車、電話、電気、車、毎日、10分、9時半。",
+     "romaji": "Namae, Nihongo, gakkou, densha, denwa, denki, kuruma, mainichi, juppun, kujihan.",
+     "bn": "নাম; জাপানি ভাষা; স্কুল; ট্রেন; ফোন; বাতি; গাড়ি; প্রতিদিন; দশ মিনিট; সাড়ে নয়টা"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "「あめですから、タクシーで 行きます。」 এখানে から-র মানে কী?",
+   "options": [
+    "থেকে",
+    "করার পরে",
+    "কারণে, তাই",
+    "পর্যন্ত"
+   ],
+   "answer": 2,
+   "explain": "から-র আগে です আছে"
+  },
+  {
+   "no": 2,
+   "question": "「きょうは ひま（　）ので、こうえんへ 行きます。」",
+   "options": [
+    "な",
+    "の",
+    "が",
+    "কিছুই বসবে না"
+   ],
+   "answer": 0,
+   "explain": "な-বিশেষণ + な + ので"
+  },
+  {
+   "no": 3,
+   "question": "「おなか（　） いたいです。」",
+   "options": [
+    "を",
+    "が",
+    "に",
+    "で"
+   ],
+   "answer": 1,
+   "explain": "ব্যথার অঙ্গের পরে が"
+  },
+  {
+   "no": 4,
+   "question": "ইমরান তোমাকে বলল 「いっしょに 食べませんか。」 আজ তুমি ব্যস্ত। সবচেয়ে ভদ্র উত্তর কোনটা?",
+   "options": [
+    "いいえ、食べません。",
+    "いいですね。でも、きょうは いそがしいので、ちょっと…。",
+    "いそがしいから、だめです。",
+    "食べましょう。"
+   ],
+   "answer": 1,
+   "explain": "(ক) আর (গ) খুব সরাসরি, রূঢ় শোনায়; (ঘ) মানে \"চলো খাই\", তুমি তো ব্যস্ত"
+  },
+  {
+   "no": 5,
+   "question": "「日本語は むずかしいです。（　）、すきです。」",
+   "options": [
+    "だから",
+    "でも",
+    "ので",
+    "から"
+   ],
+   "answer": 1,
+   "explain": "দুটো উল্টো কথা, দ্বিতীয় বাক্যের শুরুতে"
+  }
+ ]
+}

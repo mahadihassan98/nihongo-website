@@ -1,0 +1,450 @@
+{
+ "level": "n5",
+ "chapter": "05",
+ "label": "অধ্যায় ৫",
+ "title": "এটা, ওটা, কোথায় — これ・この・ここ পরিবার",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৫",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "すみません。トイレは どこですか。",
+     "romaji": "Sumimasen. Toire wa doko desu ka.",
+     "bn": "শুনছেন, টয়লেট কোথায়?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "あそこです。",
+     "romaji": "Asoko desu.",
+     "bn": "ওই যে ওখানে।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "ありがとうございます。この かさは いくらですか。",
+     "romaji": "Arigatou gozaimasu. Kono kasa wa ikura desu ka.",
+     "bn": "ধন্যবাদ। এই ছাতাটার দাম কত?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "その かさですか。ろっぴゃくえんです。",
+     "romaji": "Sono kasa desu ka. Roppyakuen desu.",
+     "bn": "ওই (আপনার হাতের) ছাতাটা? ৬০০ ইয়েন।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "じゃ、これ、おねがいします。",
+     "romaji": "Ja, kore, onegaishimasu.",
+     "bn": "তাহলে এটা দিন।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "はい、ありがとうございます。",
+     "romaji": "Hai, arigatou gozaimasu.",
+     "bn": "জি, ধন্যবাদ।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "これは なんですか。",
+     "romaji": "Kore wa nan desu ka.",
+     "bn": "এটা কী?"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "それは じしょです。",
+     "romaji": "Sore wa jisho desu.",
+     "bn": "সেটা অভিধান।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "それは なんですか。",
+     "romaji": "Sore wa nan desu ka.",
+     "bn": "সেটা কী?"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "これは けいたいです。",
+     "romaji": "Kore wa keitai desu.",
+     "bn": "এটা মোবাইল।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "あれは なんですか。",
+     "romaji": "Are wa nan desu ka.",
+     "bn": "ওটা কী?"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "あれは えきです。",
+     "romaji": "Are wa eki desu.",
+     "bn": "ওটা স্টেশন।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "それは にほんごの じしょです。",
+     "romaji": "Sore wa Nihongo no jisho desu.",
+     "bn": "ওটা জাপানি ভাষার অভিধান।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "あれは コンビニです。",
+     "romaji": "Are wa konbini desu.",
+     "bn": "ওইটা কনভিনিয়েন্স স্টোর।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "これは わたしの かぎです。",
+     "romaji": "Kore wa watashi no kagi desu.",
+     "bn": "এটা আমার চাবি।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "イムランさんの かばんは どれですか。",
+     "romaji": "Imuran-san no kaban wa dore desu ka.",
+     "bn": "ইমরানের ব্যাগ কোনটা?"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "あれです。",
+     "romaji": "Are desu.",
+     "bn": "ওইটা।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "やまだせんせいの ほんは どれですか。",
+     "romaji": "Yamada-sensei no hon wa dore desu ka.",
+     "bn": "ইয়ামাদা স্যারের বই কোনটা?"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "それです。",
+     "romaji": "Sore desu.",
+     "bn": "ওটা (তোমার কাছেরটা)।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "この かさは いくらですか。",
+     "romaji": "Kono kasa wa ikura desu ka.",
+     "bn": "এই ছাতাটার দাম কত?"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "その とけいは にせんえんです。",
+     "romaji": "Sono tokei wa nisen'en desu.",
+     "bn": "ওই (তোমার কাছের) ঘড়িটা ২,০০০ ইয়েন।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "あの ひとは やまだせんせいです。",
+     "romaji": "Ano hito wa Yamada-sensei desu.",
+     "bn": "ওই লোকটি ইয়ামাদা স্যার।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "この ノートは わたしの ノートです。",
+     "romaji": "Kono nooto wa watashi no nooto desu.",
+     "bn": "এই খাতাটা আমার খাতা।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "やまだせんせいは どの ひとですか。",
+     "romaji": "Yamada-sensei wa dono hito desu ka.",
+     "bn": "ইয়ামাদা স্যার কোন লোকটি?"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "あの ひとです。",
+     "romaji": "Ano hito desu.",
+     "bn": "ওই লোকটি।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "マイムナさんの かさは どの かさですか。",
+     "romaji": "Maimuna-san no kasa wa dono kasa desu ka.",
+     "bn": "মাইমুনার ছাতা কোন ছাতাটা?"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "その かさです。",
+     "romaji": "Sono kasa desu.",
+     "bn": "ওই (তোমার কাছের) ছাতাটা।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "ここは きょうしつです。",
+     "romaji": "Koko wa kyoushitsu desu.",
+     "bn": "এই জায়গাটা ক্লাসরুম।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "そこは うけつけです。",
+     "romaji": "Soko wa uketsuke desu.",
+     "bn": "ওখানে (তোমার দিকে) রিসেপশন।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "しょくどうは あそこです。",
+     "romaji": "Shokudou wa asoko desu.",
+     "bn": "ক্যান্টিন ওখানে।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "エレベーターは そこです。",
+     "romaji": "Erebeetaa wa soko desu.",
+     "bn": "লিফট ওখানে (তোমার পাশে)।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "えきは どこですか。",
+     "romaji": "Eki wa doko desu ka.",
+     "bn": "স্টেশন কোথায়?"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "うけつけは あそこです。",
+     "romaji": "Uketsuke wa asoko desu.",
+     "bn": "রিসেপশন ওখানে।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "ここは どこですか。",
+     "romaji": "Koko wa doko desu ka.",
+     "bn": "এটা কোন জায়গা?"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "あの ひとは だれですか。",
+     "romaji": "Ano hito wa dare desu ka.",
+     "bn": "ওই লোকটি কে?"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "ファイサルさんです。わたしの ともだちです。",
+     "romaji": "Faisaru-san desu. Watashi no tomodachi desu.",
+     "bn": "ফয়সাল। আমার বন্ধু।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "これは だれの けいたいですか。",
+     "romaji": "Kore wa dare no keitai desu ka.",
+     "bn": "এটা কার মোবাইল?"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "それは わたしのです。",
+     "romaji": "Sore wa watashi no desu.",
+     "bn": "ওটা আমার।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "こちらは やまだせんせいです。",
+     "romaji": "Kochira wa Yamada-sensei desu.",
+     "bn": "ইনি ইয়ামাদা স্যার।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "おくには どちらですか。",
+     "romaji": "Okuni wa dochira desu ka.",
+     "bn": "আপনার দেশ কোথায়?"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "バングラデシュです。",
+     "romaji": "Banguradeshu desu.",
+     "bn": "বাংলাদেশ।"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "ここは きょうしつです。",
+     "romaji": "Koko wa kyoushitsu desu.",
+     "bn": "এই জায়গাটা ক্লাসরুম।"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "あそこは しょくどうです。",
+     "romaji": "Asoko wa shokudou desu.",
+     "bn": "ওখানে ক্যান্টিন।"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "すみません、エレベーターは どこですか。",
+     "romaji": "Sumimasen, erebeetaa wa doko desu ka.",
+     "bn": "মাফ করবেন, লিফট কোথায়?"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "エレベーターは ここです。",
+     "romaji": "Erebeetaa wa koko desu.",
+     "bn": "লিফট এখানে।"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "この つくえは だれの つくえですか。",
+     "romaji": "Kono tsukue wa dare no tsukue desu ka.",
+     "bn": "এই টেবিলটা কার টেবিল?"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "それは マイムナさんのです。",
+     "romaji": "Sore wa Maimuna-san no desu.",
+     "bn": "ওটা মাইমুনার, মানে তোমার।"
+    },
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "あちらです。",
+     "romaji": "Achira desu.",
+     "bn": "ওই দিকে।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "これ、それ、あれ、どれ",
+     "romaji": "kore, sore, are, dore",
+     "bn": "এটা; সেটা; ওটা; কোনটা"
+    },
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "この、その、あの、どの",
+     "romaji": "kono, sono, ano, dono",
+     "bn": "এই …; সেই …; ওই …; কোন …"
+    },
+    {
+     "no": 51,
+     "file": "051.mp3",
+     "jp": "ここ、そこ、あそこ、どこ",
+     "romaji": "koko, soko, asoko, doko",
+     "bn": "এখানে; সেখানে; ওখানে; কোথায়"
+    },
+    {
+     "no": 52,
+     "file": "052.mp3",
+     "jp": "こちら、そちら、あちら、どちら",
+     "romaji": "kochira, sochira, achira, dochira",
+     "bn": "ここ・そこ・あそこ・どこ-র ভদ্র রূপ"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "বন্ধুর হাতে একটা বই। তুমি জিজ্ঞেস করবে \"এটা কী?\" কোনটা সঠিক?",
+   "options": [
+    "これは なんですか。",
+    "それは なんですか。",
+    "あれは なんですか。",
+    "どれは なんですか。"
+   ],
+   "answer": 1,
+   "explain": "বই শ্রোতার হাতে"
+  },
+  {
+   "no": 2,
+   "question": "\"এই ব্যাগ\" জাপানিতে কোনটা?",
+   "options": [
+    "これ かばん",
+    "この かばん",
+    "ここ かばん",
+    "このは かばん"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "দুজনের থেকেই দূরের জায়গা দেখিয়ে \"ওখানে\" বলতে কোনটা?",
+   "options": [
+    "あこ",
+    "そこ",
+    "あそこ",
+    "どこ"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 4,
+   "question": "あの ひとは（　）ですか。 ফাঁকা জায়গায় কী বসবে?",
+   "options": [
+    "なん",
+    "だれ",
+    "どこ",
+    "どれ"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 5,
+   "question": "বন্ধু তোমার পাশের কলমটা দেখিয়ে জিজ্ঞেস করল 「それは だれの ペンですか」। কলমটা তোমার। সঠিক উত্তর কোনটা?",
+   "options": [
+    "はい、わたしです。",
+    "わたしの ペンです。",
+    "わたし ペンです。",
+    "わたしは ペンです。"
+   ],
+   "answer": 1,
+   "explain": "わたしのです-ও সঠিক হতো, কিন্তু অপশনে নেই"
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "level": "n5",
+ "chapter": "11",
+ "label": "অধ্যায় ১১",
+ "title": "অনুরোধ আর চলমান কাজ — て形（てけい）, 〜てください, 〜ています",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১১",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "ファイサルさん、今 なにを していますか。",
+     "romaji": "Faisaru-san, ima nani o shite imasu ka.",
+     "bn": "ফয়সাল ভাই, এখন কী করছেন?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "うちで テレビを 見ています。",
+     "romaji": "Uchi de terebi o mite imasu.",
+     "bn": "বাসায় টিভি দেখছি।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "わたしは えきで ファイサルさんを まっています。",
+     "romaji": "Watashi wa eki de Faisaru-san o matte imasu.",
+     "bn": "আমি স্টেশনে আপনার জন্য অপেক্ষা করছি।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "すみません。ちょっと まってください。すぐ 行きます。",
+     "romaji": "Sumimasen. Chotto matte kudasai. Sugu ikimasu.",
+     "bn": "দুঃখিত। একটু অপেক্ষা করুন। এক্ষুনি আসছি।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "はい。じゃ、えきの まえで まっています。",
+     "romaji": "Hai. Ja, eki no mae de matte imasu.",
+     "bn": "আচ্ছা। তাহলে স্টেশনের সামনে অপেক্ষা করছি।"
+    }
+   ]
+  },
+  {
+   "group": "১১.৪ 〜てください",
+   "items": [
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "ちょっと まってください。",
+     "romaji": "Chotto matte kudasai.",
+     "bn": "একটু অপেক্ষা করুন।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "まどを あけてください。",
+     "romaji": "Mado o akete kudasai.",
+     "bn": "জানালাটা খুলুন।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "ドアを しめてください。",
+     "romaji": "Doa o shimete kudasai.",
+     "bn": "দরজাটা বন্ধ করুন।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "でんきを つけてください。",
+     "romaji": "Denki o tsukete kudasai.",
+     "bn": "বাতিটা জ্বালান।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "テレビを けしてください。",
+     "romaji": "Terebi o keshite kudasai.",
+     "bn": "টিভিটা বন্ধ করুন।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "ここに すわってください。",
+     "romaji": "Koko ni suwatte kudasai.",
+     "bn": "এখানে বসুন।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "ゆっくり はなしてください。",
+     "romaji": "Yukkuri hanashite kudasai.",
+     "bn": "ধীরে ধীরে বলুন।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "もういちど はなしてください。",
+     "romaji": "Mouichido hanashite kudasai.",
+     "bn": "আরেকবার বলুন।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "なまえを おしえてください。",
+     "romaji": "Namae o oshiete kudasai.",
+     "bn": "আপনার নামটা বলুন / জানান।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "その かばんを みせてください。",
+     "romaji": "Sono kaban o misete kudasai.",
+     "bn": "ওই ব্যাগটা দেখান।"
+    }
+   ]
+  },
+  {
+   "group": "১১.৫ 〜ています (চলছে)",
+   "items": [
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "今 テレビを 見ています。",
+     "romaji": "Ima terebi o mite imasu.",
+     "bn": "এখন টিভি দেখছি।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "マイムナさんは へやで ほんを よんでいます。",
+     "romaji": "Maimuna-san wa heya de hon o yonde imasu.",
+     "bn": "মাইমুনা রুমে বই পড়ছে।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "やまだ先生は でんわで はなしています。",
+     "romaji": "Yamada-sensei wa denwa de hanashite imasu.",
+     "bn": "ইয়ামাদা স্যার ফোনে কথা বলছেন।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "こどもが こうえんで あそんでいます。",
+     "romaji": "Kodomo ga kouen de asonde imasu.",
+     "bn": "একটা বাচ্চা পার্কে খেলছে।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "今 なにを していますか。",
+     "romaji": "Ima nani o shite imasu ka.",
+     "bn": "এখন কী করছেন?"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "いいえ、テレビは 見ていません。",
+     "romaji": "Iie, terebi wa mite imasen.",
+     "bn": "না, টিভি দেখছি না।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "きのう 9じに なにを していましたか。",
+     "romaji": "Kinou kuji ni nani o shite imashita ka.",
+     "bn": "গতকাল নয়টায় কী করছিলেন?"
+    }
+   ]
+  },
+  {
+   "group": "১১.৬ すんでいます",
+   "items": [
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "わたしは 日本に すんでいます。",
+     "romaji": "Watashi wa Nihon ni sunde imasu.",
+     "bn": "আমি জাপানে থাকি।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "ファイサルさんの かぞくは バングラデシュに すんでいます。",
+     "romaji": "Faisaru-san no kazoku wa Banguradeshu ni sunde imasu.",
+     "bn": "ফয়সালের পরিবার বাংলাদেশে থাকে।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "どこに すんでいますか。",
+     "romaji": "Doko ni sunde imasu ka.",
+     "bn": "কোথায় থাকেন?"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "えきの まえに すんでいます。",
+     "romaji": "Eki no mae ni sunde imasu.",
+     "bn": "স্টেশনের সামনে থাকি।"
+    }
+   ]
+  },
+  {
+   "group": "১১.৮ মাইমুনার রবিবার",
+   "items": [
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "わたしは 今 日本に すんでいます。",
+     "romaji": "Watashi wa ima Nihon ni sunde imasu.",
+     "bn": "আমি এখন জাপানে থাকি।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "今 へやで にほんごの ほんを よんでいます。",
+     "romaji": "Ima heya de Nihongo no hon o yonde imasu.",
+     "bn": "এখন রুমে জাপানি বই পড়ছি।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "わたしは にほんごがっこうの 学生です。",
+     "romaji": "Watashi wa Nihongogakkou no gakusei desu.",
+     "bn": "আমি ভাষা স্কুলের ছাত্রী।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "ともだちは となりの へやで ねています。",
+     "romaji": "Tomodachi wa tonari no heya de nete imasu.",
+     "bn": "বান্ধবী পাশের রুমে ঘুমাচ্ছে।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "こんど でんわで はなしましょう。",
+     "romaji": "Kondo denwa de hanashimashou.",
+     "bn": "পরের বার ফোনে কথা বলি চলো।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "かいます、かって。まちます、まって。かえります、かえって。",
+     "romaji": "Kaimasu, katte. Machimasu, matte. Kaerimasu, kaette.",
+     "bn": "কিনি; অপেক্ষা করি; ফিরি (প্রতিটার ます-রূপ আর て-রূপ)"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "のみます、のんで。あそびます、あそんで。すみます、すんで。",
+     "romaji": "Nomimasu, nonde. Asobimasu, asonde. Sumimasu, sunde.",
+     "bn": "পান করি; খেলি; থাকি (প্রতিটার ます-রূপ আর て-রূপ)"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "かきます、かいて。およぎます、およいで。はなします、はなして。",
+     "romaji": "Kakimasu, kaite. Oyogimasu, oyoide. Hanashimasu, hanashite.",
+     "bn": "লিখি; সাঁতার কাটি; কথা বলি (প্রতিটার ます-রূপ আর て-রূপ)"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "行きます、行って。",
+     "romaji": "Ikimasu, itte.",
+     "bn": "যাই (ます-রূপ আর て-রূপ)"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "食べます、食べて。見ます、見て。します、して。来ます、来て。",
+     "romaji": "Tabemasu, tabete. Mimasu, mite. Shimasu, shite. Kimasu, kite.",
+     "bn": "খাই; দেখি; করি; আসি (প্রতিটার ます-রূপ আর て-রূপ)"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "日本、人、先生、学生、今、水、行きます、来ます、見ます、食べます。",
+     "romaji": "Nihon, hito, sensei, gakusei, ima, mizu, ikimasu, kimasu, mimasu, tabemasu.",
+     "bn": "জাপান; মানুষ; শিক্ষক; ছাত্র/ছাত্রী; এখন; পানি; যাই; আসি; দেখি; খাই"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "行きます-এর て-রূপ কোনটা?",
+   "options": [
+    "行いて",
+    "行って",
+    "行んで",
+    "行して"
+   ],
+   "answer": 1,
+   "explain": "行きます একমাত্র ব্যতিক্রম"
+  },
+  {
+   "no": 2,
+   "question": "およぎます-এর て-রূপ কোনটা?",
+   "options": [
+    "およいで",
+    "およいて",
+    "およって",
+    "およんで"
+   ],
+   "answer": 0,
+   "explain": "ぎ → いで"
+  },
+  {
+   "no": 3,
+   "question": "\"টিভিটা বন্ধ করুন\" কোনটা?",
+   "options": [
+    "テレビを けしてください。",
+    "テレビを けしています。",
+    "テレビを けしましょう。",
+    "テレビを しめてください。"
+   ],
+   "answer": 0,
+   "explain": "(খ) \"বন্ধ করছে\", (গ) \"চলো বন্ধ করি\", (ঘ) しめます দরজা-জানালার জন্য"
+  },
+  {
+   "no": 4,
+   "question": "\"কোথায় থাকেন?\" সবচেয়ে স্বাভাবিক প্রশ্ন কোনটা?",
+   "options": [
+    "どこに すみますか。",
+    "どこに すんでいますか。",
+    "どこで すんでいますか。",
+    "どこへ すんでいますか。"
+   ],
+   "answer": 1,
+   "explain": "(ক) শুনতে \"কোথায় থাকবেন?\"-এর মতো; (গ) আর (ঘ)-তে কণা ভুল"
+  },
+  {
+   "no": 5,
+   "question": "見ます কোন দলের, আর তার て-রূপ কী?",
+   "options": [
+    "দল ১, 見って",
+    "দল ২, 見て",
+    "দল ১, 見んで",
+    "দল ৩, 見して"
+   ],
+   "answer": 1,
+   "explain": ""
+  }
+ ]
+}

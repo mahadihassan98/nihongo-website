@@ -1,0 +1,529 @@
+{
+ "level": "n5",
+ "chapter": "18",
+ "label": "অধ্যায় ১৮",
+ "title": "মত, শোনা কথা আর অনুমান — 〜と おもいます, 〜と いいます, 〜でしょう",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৮",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "父は 先生です。",
+     "romaji": "Chichi wa sensei desu.",
+     "bn": "আমার বাবা শিক্ষক।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "母は 毎あさ コーヒーを 飲みます。",
+     "romaji": "Haha wa maiasa koohii o nomimasu.",
+     "bn": "আমার মা প্রতিদিন সকালে কফি খান।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "イムランさんの お父さんは 会社いんです。",
+     "romaji": "Imuran-san no otousan wa kaishain desu.",
+     "bn": "ইমরানের বাবা চাকরিজীবী।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "マイムナさんの お母さんは バングラデシュに います。",
+     "romaji": "Maimuna-san no okaasan wa Banguradeshu ni imasu.",
+     "bn": "মাইমুনার মা বাংলাদেশে আছেন।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "駅は あそこです。",
+     "romaji": "Eki wa asoko desu.",
+     "bn": "স্টেশন ওই দিকে।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "駅の 右に 店が あります。",
+     "romaji": "Eki no migi ni mise ga arimasu.",
+     "bn": "স্টেশনের ডানে একটা দোকান আছে।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "学校の 左に こうえんが あります。",
+     "romaji": "Gakkou no hidari ni kouen ga arimasu.",
+     "bn": "স্কুলের বামে একটা পার্ক আছে।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "こうえんで 子どもが あそんでいます。",
+     "romaji": "Kouen de kodomo ga asonde imasu.",
+     "bn": "পার্কে বাচ্চারা খেলছে।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "7時に うちを 出ます。",
+     "romaji": "Shichiji ni uchi o demasu.",
+     "bn": "সাতটায় বাসা থেকে বের হই।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "店に 入りました。",
+     "romaji": "Mise ni hairimashita.",
+     "bn": "দোকানে ঢুকলাম।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "一人で 駅へ 行きました。",
+     "romaji": "Hitori de eki e ikimashita.",
+     "bn": "একা স্টেশনে গেলাম।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "先生、あしたは 雨でしょうか。",
+     "romaji": "Sensei, ashita wa ame deshou ka.",
+     "bn": "স্যার, কাল কি বৃষ্টি হবে?"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "天気よほうで、雨だと いっていました。",
+     "romaji": "Tenki yohou de, ame da to itte imashita.",
+     "bn": "আবহাওয়ার পূর্বাভাসে বলছিল, বৃষ্টি হবে।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "じゃ、あさって 行きましょう。あさっては たぶん はれでしょう。",
+     "romaji": "Ja, asatte ikimashou. Asatte wa tabun hare deshou.",
+     "bn": "তাহলে পরশু যাই। পরশু সম্ভবত রোদ থাকবে।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "わたしも それが いいと おもいます。",
+     "romaji": "Watashi mo sore ga ii to omoimasu.",
+     "bn": "আমারও মনে হয় সেটাই ভালো।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "よかった。じゃ、あさって こうえんで 会いましょう。",
+     "romaji": "Yokatta. Ja, asatte kouen de aimashou.",
+     "bn": "যাক, ভালো হলো। তাহলে পরশু পার্কে দেখা হবে।"
+    }
+   ]
+  },
+  {
+   "group": "১৮.০–১৮.১ 〜と おもいます",
+   "items": [
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "あしたは 雨が ふると おもいます。",
+     "romaji": "Ashita wa ame ga furu to omoimasu.",
+     "bn": "কাল বৃষ্টি হবে বলে মনে হয়।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "ファイサルさんは きょう 来ないと おもいます。",
+     "romaji": "Faisaru-san wa kyou konai to omoimasu.",
+     "bn": "মনে হয় ফয়সাল আজ আসবে না।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "この 本は おもしろいと おもいます。",
+     "romaji": "Kono hon wa omoshiroi to omoimasu.",
+     "bn": "আমার মনে হয় বইটা মজার।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "あしたは 雨だと おもいます。",
+     "romaji": "Ashita wa ame da to omoimasu.",
+     "bn": "মনে হয় কাল বৃষ্টি।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "そう おもいます。",
+     "romaji": "Sou omoimasu.",
+     "bn": "আমিও তাই মনে করি।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "どう おもいますか。",
+     "romaji": "Dou omoimasu ka.",
+     "bn": "তোমার কী মনে হয়?"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "あしたは 雨が ふらないと おもいます。",
+     "romaji": "Ashita wa ame ga furanai to omoimasu.",
+     "bn": "মনে হয় কাল বৃষ্টি হবে না।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "イムランさんは いま 駅に いると おもいます。",
+     "romaji": "Imuran-san wa ima eki ni iru to omoimasu.",
+     "bn": "মনে হয় ইমরান এখন স্টেশনে আছে।"
+    }
+   ]
+  },
+  {
+   "group": "১৮.২ 〜と いいます",
+   "items": [
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "先生は 「すわってください」と いいました。",
+     "romaji": "Sensei wa \"suwatte kudasai\" to iimashita.",
+     "bn": "স্যার বললেন, \"বসো।\""
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "イムランさんは あした 来ないと いいました。",
+     "romaji": "Imuran-san wa ashita konai to iimashita.",
+     "bn": "ইমরান বলেছে, কাল আসবে না।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "天気よほうで、あしたは さむいと いっていました。",
+     "romaji": "Tenki yohou de, ashita wa samui to itte imashita.",
+     "bn": "পূর্বাভাসে বলছিল, কাল ঠান্ডা পড়বে।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "はじめまして。イムランと いいます。",
+     "romaji": "Hajimemashite. Imuran to iimasu.",
+     "bn": "প্রথম দেখায় ভালো লাগল। আমার নাম ইমরান।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "これは 日本語で 何と いいますか。",
+     "romaji": "Kore wa Nihongo de nan to iimasu ka.",
+     "bn": "এটা জাপানিতে কী বলে?"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "この ことばの いみは 何ですか。",
+     "romaji": "Kono kotoba no imi wa nani desu ka.",
+     "bn": "এই শব্দটার মানে কী?"
+    }
+   ]
+  },
+  {
+   "group": "১৮.৩ 〜でしょう",
+   "items": [
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "午後は 雨が ふるでしょう。",
+     "romaji": "Gogo wa ame ga furu deshou.",
+     "bn": "বিকেলে বৃষ্টি হবে।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "あさっては すずしいでしょう。",
+     "romaji": "Asatte wa suzushii deshou.",
+     "bn": "পরশু শীতল থাকবে।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "あしたは はれでしょう。",
+     "romaji": "Ashita wa hare deshou.",
+     "bn": "কাল রোদ থাকবে।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "たぶん あしたは くもりでしょう。",
+     "romaji": "Tabun ashita wa kumori deshou.",
+     "bn": "সম্ভবত কাল মেঘলা থাকবে।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "駅は どちらでしょうか。",
+     "romaji": "Eki wa dochira deshou ka.",
+     "bn": "স্টেশনটা কোন দিকে হবে?"
+    }
+   ]
+  },
+  {
+   "group": "১৮.৪ わかります・しっています",
+   "items": [
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "日本語が すこし わかります。",
+     "romaji": "Nihongo ga sukoshi wakarimasu.",
+     "bn": "জাপানি একটু বুঝি।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "この ことばの いみが わかりません。",
+     "romaji": "Kono kotoba no imi ga wakarimasen.",
+     "bn": "এই শব্দের মানে বুঝি না।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "はい、わかりました。",
+     "romaji": "Hai, wakarimashita.",
+     "bn": "জি, বুঝলাম।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "やまだ先生の うちを しっていますか。",
+     "romaji": "Yamada-sensei no uchi o shitte imasu ka.",
+     "bn": "ইয়ামাদা স্যারের বাসা চেনো?"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "いいえ、しりません。",
+     "romaji": "Iie, shirimasen.",
+     "bn": "না, চিনি না।"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "ファイサルさんですか。",
+     "romaji": "Faisaru-san desu ka.",
+     "bn": "আপনি কি ফয়সাল?"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "いいえ、ちがいます。イムランです。",
+     "romaji": "Iie, chigaimasu. Imuran desu.",
+     "bn": "না, তা নয়। আমি ইমরান।"
+    }
+   ]
+  },
+  {
+   "group": "১৮.৫ মানুষ গোনা",
+   "items": [
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "こうえんに 子どもが 三人 います。",
+     "romaji": "Kouen ni kodomo ga sannin imasu.",
+     "bn": "পার্কে তিনটা বাচ্চা আছে।"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "わたしの かぞくは 五人です。",
+     "romaji": "Watashi no kazoku wa gonin desu.",
+     "bn": "আমার পরিবারে পাঁচজন।"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "何人 行きますか。",
+     "romaji": "Nannin ikimasu ka.",
+     "bn": "কতজন যাবে?"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "四人 行きます。",
+     "romaji": "Yonin ikimasu.",
+     "bn": "চারজন যাবে।"
+    }
+   ]
+  },
+  {
+   "group": "১৮.৮ মাইমুনার পরিচয়",
+   "items": [
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "はじめまして。マイムナと いいます。",
+     "romaji": "Hajimemashite. Maimuna to iimasu.",
+     "bn": "প্রথম দেখায় ভালো লাগল। আমার নাম মাইমুনা।"
+    },
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "わたしの かぞくは 五人です。",
+     "romaji": "Watashi no kazoku wa gonin desu.",
+     "bn": "আমার পরিবারে পাঁচজন।"
+    },
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "父と 母と あにと いもうとと わたしです。",
+     "romaji": "Chichi to haha to ani to imouto to watashi desu.",
+     "bn": "বাবা, মা, বড় ভাই, ছোট বোন আর আমি।"
+    },
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "父は 会社いんです。",
+     "romaji": "Chichi wa kaishain desu.",
+     "bn": "বাবা চাকরিজীবী।"
+    },
+    {
+     "no": 51,
+     "file": "051.mp3",
+     "jp": "きのう 母と 電話で 話しました。",
+     "romaji": "Kinou haha to denwa de hanashimashita.",
+     "bn": "গতকাল মায়ের সাথে ফোনে কথা বললাম।"
+    },
+    {
+     "no": 52,
+     "file": "052.mp3",
+     "jp": "母は 「日本は さむいでしょう。」と いいました。",
+     "romaji": "Haha wa \"Nihon wa samui deshou.\" to iimashita.",
+     "bn": "মা বললেন, \"জাপানে তো ঠান্ডা, না?\""
+    },
+    {
+     "no": 53,
+     "file": "053.mp3",
+     "jp": "わたしは 「すこし さむいですが、だいじょうぶです。」と いいました。",
+     "romaji": "Watashi wa \"sukoshi samui desu ga, daijoubu desu.\" to iimashita.",
+     "bn": "আমি বললাম, \"একটু ঠান্ডা, তবে সমস্যা নেই।\""
+    },
+    {
+     "no": 54,
+     "file": "054.mp3",
+     "jp": "日本語は むずかしいですが、おもしろいと おもいます。",
+     "romaji": "Nihongo wa muzukashii desu ga, omoshiroi to omoimasu.",
+     "bn": "জাপানি কঠিন, কিন্তু আমার মনে হয় মজার।"
+    },
+    {
+     "no": 55,
+     "file": "055.mp3",
+     "jp": "ことばの いみが わかりませんでしたから、先生に 聞きました。",
+     "romaji": "Kotoba no imi ga wakarimasen deshita kara, sensei ni kikimashita.",
+     "bn": "শব্দের মানে বুঝিনি, তাই স্যারকে জিজ্ঞেস করলাম।"
+    },
+    {
+     "no": 56,
+     "file": "056.mp3",
+     "jp": "どうぞ よろしく おねがいします。",
+     "romaji": "Douzo yoroshiku onegaishimasu.",
+     "bn": "সবার সাথে পরিচিত হয়ে ভালো লাগল।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 57,
+     "file": "057.mp3",
+     "jp": "一人、二人、三人、四人、五人、六人、七人、八人、九人、十人、何人。",
+     "romaji": "Hitori, futari, sannin, yonin, gonin, rokunin, nananin, hachinin, kyuunin, juunin, nannin.",
+     "bn": "একজন, দুজন, তিনজন, চারজন, পাঁচজন, ছয়জন, সাতজন, আটজন, নয়জন, দশজন, কতজন"
+    },
+    {
+     "no": 58,
+     "file": "058.mp3",
+     "jp": "はれ、くもり、雨、ゆき。",
+     "romaji": "Hare, kumori, ame, yuki.",
+     "bn": "রোদেলা; মেঘলা; বৃষ্টি; তুষার"
+    },
+    {
+     "no": 59,
+     "file": "059.mp3",
+     "jp": "きのう、きょう、あした、あさって。",
+     "romaji": "Kinou, kyou, ashita, asatte.",
+     "bn": "গতকাল; আজ; কাল; পরশু"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "\"আমার মনে হয় কাল বৃষ্টি হবে\": 「あしたは 雨が （　） おもいます。」",
+   "options": [
+    "ふるだと",
+    "ふると",
+    "ふりますと",
+    "ふって"
+   ],
+   "answer": 1,
+   "explain": "(ক) ক্রিয়ার পরে だ নয়; (গ) と-র আগে সাধারণ রূপ; (ঘ) て-রূপ এখানে বসে না"
+  },
+  {
+   "no": 2,
+   "question": "四人 কীভাবে পড়বে?",
+   "options": [
+    "しにん",
+    "よんにん",
+    "よにん",
+    "よっにん"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "শিক্ষক প্রশ্ন করলেন, তুমি উত্তরটা জানো না। সবচেয়ে ভালো উত্তর কোনটা?",
+   "options": [
+    "しりません。",
+    "わかりません。",
+    "わかりました。",
+    "ちがいます。"
+   ],
+   "answer": 1,
+   "explain": "(ক) রুক্ষ শোনায়; (গ) মানে \"বুঝলাম\"; (ঘ) মানে \"ঠিক নয়\""
+  },
+  {
+   "no": 4,
+   "question": "আবহাওয়ার খবর: 「あしたは （　）。」",
+   "options": [
+    "くもりだでしょう",
+    "くもりでしょう",
+    "くもりだと おもいでしょう",
+    "くもりいでしょう"
+   ],
+   "answer": 1,
+   "explain": "নামবাচকের পরে でしょう, মাঝে だ নয়"
+  },
+  {
+   "no": 5,
+   "question": "「「thank you」は 日本語で 何（　） いいますか。」",
+   "options": [
+    "を",
+    "に",
+    "と",
+    "が"
+   ],
+   "answer": 2,
+   "explain": ""
+  }
+ ]
+}

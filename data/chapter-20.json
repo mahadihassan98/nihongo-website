@@ -1,0 +1,535 @@
+{
+ "level": "n5",
+ "chapter": "20",
+ "label": "অধ্যায় ২০",
+ "title": "N5 সারসংক্ষেপ ও পরীক্ষার কৌশল",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ২০",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "この かばんは 1万円です。",
+     "romaji": "Kono kaban wa ichiman'en desu.",
+     "bn": "এই ব্যাগটার দাম ১০,০০০ ইয়েন।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "はるは 花が きれいです。",
+     "romaji": "Haru wa hana ga kirei desu.",
+     "bn": "বসন্তে ফুল সুন্দর।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "マイムナさん、立ってください。",
+     "romaji": "Maimuna-san, tatte kudasai.",
+     "bn": "মাইমুনা, দাঁড়াও।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "2025年に 日本へ 来ました。",
+     "romaji": "Nisennijuugonen ni Nihon e kimashita.",
+     "bn": "২০২৫ সালে জাপানে এসেছি।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "今年は 日本語の しけんが あります。",
+     "romaji": "Kotoshi wa Nihongo no shiken ga arimasu.",
+     "bn": "এই বছর জাপানি পরীক্ষা আছে।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "駅の 東に 大きい 店が あります。",
+     "romaji": "Eki no higashi ni ookii mise ga arimasu.",
+     "bn": "স্টেশনের পূর্বে একটা বড় দোকান আছে।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "学校の 西に こうえんが あります。",
+     "romaji": "Gakkou no nishi ni kouen ga arimasu.",
+     "bn": "স্কুলের পশ্চিমে একটা পার্ক আছে।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "南の 国は あついです。",
+     "romaji": "Minami no kuni wa atsui desu.",
+     "bn": "দক্ষিণের দেশ গরম।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "北の 山は さむいです。",
+     "romaji": "Kita no yama wa samui desu.",
+     "bn": "উত্তরের পাহাড় ঠান্ডা।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "外は 雨です。",
+     "romaji": "Soto wa ame desu.",
+     "bn": "বাইরে বৃষ্টি।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "白い 車を 買いました。",
+     "romaji": "Shiroi kuruma o kaimashita.",
+     "bn": "একটা সাদা গাড়ি কিনেছি।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "この 道は 車が 多いです。",
+     "romaji": "Kono michi wa kuruma ga ooi desu.",
+     "bn": "এই রাস্তায় গাড়ি বেশি।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "犬の 耳は 長いです。目も 口も 大きいです。",
+     "romaji": "Inu no mimi wa nagai desu. Me mo kuchi mo ookii desu.",
+     "bn": "কুকুরটার কান লম্বা। চোখ আর মুখও বড়।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "足が いたいです。",
+     "romaji": "Ashi ga itai desu.",
+     "bn": "পায়ে ব্যথা।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "空が きれいです。川で 魚を 見ました。",
+     "romaji": "Sora ga kirei desu. Kawa de sakana o mimashita.",
+     "bn": "আকাশ সুন্দর। নদীতে মাছ দেখলাম।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "イムランさん、あしたは しけんですね。きのう 何時間 べんきょうしましたか。",
+     "romaji": "Imuran-san, ashita wa shiken desu ne. Kinou nanjikan benkyou shimashita ka.",
+     "bn": "ইমরান, কাল তো পরীক্ষা। গতকাল কত ঘণ্টা পড়েছ?"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "三時間 べんきょうしました。かんじの もんだいは もう だいじょうぶだと 思います。",
+     "romaji": "Sanjikan benkyou shimashita. Kanji no mondai wa mou daijoubu da to omoimasu.",
+     "bn": "তিন ঘণ্টা পড়েছি। মনে হয় কানজির প্রশ্নে এখন আর সমস্যা নেই।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "わたしは 日本語を 聞くことが まだ むずかしいです。",
+     "romaji": "Watashi wa Nihongo o kiku koto ga mada muzukashii desu.",
+     "bn": "আমার কাছে জাপানি শুনে বোঝা এখনো কঠিন।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "毎日 ニュースを 聞いてください。あしたは えんぴつと けしゴムを わすれないでください。",
+     "romaji": "Mainichi nyuusu o kiite kudasai. Ashita wa enpitsu to keshigomu o wasurenaide kudasai.",
+     "bn": "রোজ খবর শুনবে। কাল পেনসিল আর রাবার ভুলবে না।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "はい、がんばります。",
+     "romaji": "Hai, ganbarimasu.",
+     "bn": "জি, মন দিয়ে করব।"
+    }
+   ]
+  },
+  {
+   "group": "২০.১ ব্যাকরণ এক নজরে",
+   "items": [
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "今 3時半です。",
+     "romaji": "Ima sanjihan desu.",
+     "bn": "এখন সাড়ে তিনটা।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "わたしは 学生です。",
+     "romaji": "Watashi wa gakusei desu.",
+     "bn": "আমি ছাত্র।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "この 本は わたしのです。",
+     "romaji": "Kono hon wa watashi no desu.",
+     "bn": "এই বইটা আমার।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "店の 前に 犬が います。",
+     "romaji": "Mise no mae ni inu ga imasu.",
+     "bn": "দোকানের সামনে একটা কুকুর আছে।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "毎日 7時に おきます。",
+     "romaji": "Mainichi shichiji ni okimasu.",
+     "bn": "প্রতিদিন সাতটায় উঠি।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "友だちと 電車で 学校へ 行きます。",
+     "romaji": "Tomodachi to densha de gakkou e ikimasu.",
+     "bn": "বন্ধুর সাথে ট্রেনে স্কুলে যাই।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "きのうは さむかったです。",
+     "romaji": "Kinou wa samukatta desu.",
+     "bn": "গতকাল ঠান্ডা ছিল।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "いっしょに 行きませんか。",
+     "romaji": "Issho ni ikimasen ka.",
+     "bn": "একসাথে যাবেন?"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "ここに 名前を 書いてください。",
+     "romaji": "Koko ni namae o kaite kudasai.",
+     "bn": "এখানে নাম লিখুন।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "しゃしんを とっても いいですか。",
+     "romaji": "Shashin o totte mo ii desu ka.",
+     "bn": "ছবি তুলতে পারি?"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "毎日 べんきょうしなければ なりません。",
+     "romaji": "Mainichi benkyou shinakereba narimasen.",
+     "bn": "প্রতিদিন পড়তে হবে।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "ふじさんに のぼったことが あります。",
+     "romaji": "Fuji-san ni nobotta koto ga arimasu.",
+     "bn": "আমি ফুজি পাহাড়ে উঠেছি।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "電車は バスより 高いです。",
+     "romaji": "Densha wa basu yori takai desu.",
+     "bn": "ট্রেন বাসের চেয়ে দামি।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "雨が ふっていますから、うちに います。",
+     "romaji": "Ame ga futte imasu kara, uchi ni imasu.",
+     "bn": "বৃষ্টি হচ্ছে, তাই বাসায় আছি।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "あした 行く？",
+     "romaji": "Ashita iku?",
+     "bn": "কাল যাবে?"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "あしたは 雨でしょう。",
+     "romaji": "Ashita wa ame deshou.",
+     "bn": "কাল বৃষ্টি হবে।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "日本語を 話すことが できます。",
+     "romaji": "Nihongo o hanasu koto ga dekimasu.",
+     "bn": "জাপানি বলতে পারি।"
+    }
+   ]
+  },
+  {
+   "group": "২০.৪ নমুনা প্রশ্ন",
+   "items": [
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "あの 川は とても 長いです。",
+     "romaji": "Ano kawa wa totemo nagai desu.",
+     "bn": "ওই নদীটা খুব লম্বা।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "耳が いたいです。",
+     "romaji": "Mimi ga itai desu.",
+     "bn": "কানে ব্যথা।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "この 店は 人が 多いです。",
+     "romaji": "Kono mise wa hito ga ooi desu.",
+     "bn": "এই দোকানে অনেক লোক।"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "この 本は 高くないです。",
+     "romaji": "Kono hon wa takakunai desu.",
+     "bn": "এই বইটা দামি না।"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "この 本は 安いです。",
+     "romaji": "Kono hon wa yasui desu.",
+     "bn": "এই বইটা সস্তা।"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "わたしは 日本語が できます。",
+     "romaji": "Watashi wa Nihongo ga dekimasu.",
+     "bn": "আমি জাপানি পারি।"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "わたしの しゅみは 本を 読む ことです。",
+     "romaji": "Watashi no shumi wa hon o yomu koto desu.",
+     "bn": "আমার শখ বই পড়া।"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "あしたは しけんです。えんぴつと けしゴムを わすれないでください。",
+     "romaji": "Ashita wa shiken desu. Enpitsu to keshigomu o wasurenaide kudasai.",
+     "bn": "কাল পরীক্ষা। পেনসিল আর রাবার ভুলবে না।"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "日本語が じょうずですね。",
+     "romaji": "Nihongo ga jouzu desu ne.",
+     "bn": "তোমার জাপানি তো খুব ভালো!"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "いいえ、まだ へたです。",
+     "romaji": "Iie, mada heta desu.",
+     "bn": "না না, এখনো কাঁচা।"
+    }
+   ]
+  },
+  {
+   "group": "২০.৮ পড়ার নমুনা",
+   "items": [
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "わたしは 2025年に 日本へ 来ました。",
+     "romaji": "Watashi wa nisennijuugonen ni Nihon e kimashita.",
+     "bn": "আমি ২০২৫ সালে জাপানে এসেছি।"
+    },
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "わたしの 学校は 駅の 東に あります。",
+     "romaji": "Watashi no gakkou wa eki no higashi ni arimasu.",
+     "bn": "আমার স্কুল স্টেশনের পূর্বে।"
+    },
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "学校の 前の 道は 長いです。",
+     "romaji": "Gakkou no mae no michi wa nagai desu.",
+     "bn": "স্কুলের সামনের রাস্তাটা লম্বা।"
+    },
+    {
+     "no": 51,
+     "file": "051.mp3",
+     "jp": "はるは 道に 白い 花が 多いです。とても きれいです。",
+     "romaji": "Haru wa michi ni shiroi hana ga ooi desu. Totemo kirei desu.",
+     "bn": "বসন্তে রাস্তায় অনেক সাদা ফুল থাকে। খুব সুন্দর।"
+    },
+    {
+     "no": 52,
+     "file": "052.mp3",
+     "jp": "学校の 北に 大きい 川が あります。",
+     "romaji": "Gakkou no kita ni ookii kawa ga arimasu.",
+     "bn": "স্কুলের উত্তরে একটা বড় নদী আছে।"
+    },
+    {
+     "no": 53,
+     "file": "053.mp3",
+     "jp": "週まつは 友だちと 川へ 行きます。そこで しゃしんを とります。",
+     "romaji": "Shuumatsu wa tomodachi to kawa e ikimasu. Soko de shashin o torimasu.",
+     "bn": "সপ্তাহান্তে বন্ধুদের সাথে নদীতে যাই। সেখানে ছবি তুলি।"
+    },
+    {
+     "no": 54,
+     "file": "054.mp3",
+     "jp": "空も 川も きれいです。",
+     "romaji": "Sora mo kawa mo kirei desu.",
+     "bn": "আকাশ আর নদী দুটোই সুন্দর।"
+    },
+    {
+     "no": 55,
+     "file": "055.mp3",
+     "jp": "来週、日本語の しけんが あります。",
+     "romaji": "Raishuu, Nihongo no shiken ga arimasu.",
+     "bn": "আগামী সপ্তাহে জাপানি পরীক্ষা।"
+    },
+    {
+     "no": 56,
+     "file": "056.mp3",
+     "jp": "今は 毎日 3時間 べんきょうしています。",
+     "romaji": "Ima wa mainichi sanjikan benkyou shite imasu.",
+     "bn": "এখন রোজ ৩ ঘণ্টা পড়ছি।"
+    },
+    {
+     "no": 57,
+     "file": "057.mp3",
+     "jp": "かんじの もんだいは だいじょうぶですが、聞く もんだいは まだ むずかしいと 思います。",
+     "romaji": "Kanji no mondai wa daijoubu desu ga, kiku mondai wa mada muzukashii to omoimasu.",
+     "bn": "কানজির প্রশ্নে সমস্যা নেই, কিন্তু মনে হয় শোনার প্রশ্ন এখনো কঠিন।"
+    },
+    {
+     "no": 58,
+     "file": "058.mp3",
+     "jp": "がんばります。",
+     "romaji": "Ganbarimasu.",
+     "bn": "মন দিয়ে চেষ্টা করব।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 59,
+     "file": "059.mp3",
+     "jp": "東、西、南、北。",
+     "romaji": "Higashi, nishi, minami, kita.",
+     "bn": "পূর্ব; পশ্চিম; দক্ষিণ; উত্তর"
+    },
+    {
+     "no": 60,
+     "file": "060.mp3",
+     "jp": "目、口、耳、足。",
+     "romaji": "Me, kuchi, mimi, ashi.",
+     "bn": "চোখ; মুখ; কান; পা"
+    },
+    {
+     "no": 61,
+     "file": "061.mp3",
+     "jp": "空、川、道、花。",
+     "romaji": "Sora, kawa, michi, hana.",
+     "bn": "আকাশ; নদী; রাস্তা; ফুল"
+    },
+    {
+     "no": 62,
+     "file": "062.mp3",
+     "jp": "もんだい、こたえ、えんぴつ、けしゴム。",
+     "romaji": "Mondai, kotae, enpitsu, keshigomu.",
+     "bn": "প্রশ্ন; উত্তর; পেনসিল; রাবার"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "今年 কীভাবে পড়বে?",
+   "options": [
+    "いまとし",
+    "こんねん",
+    "ことし",
+    "いまねん"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 2,
+   "question": "「そらが きれいです。」 そら-র কানজি কোনটা?",
+   "options": [
+    "川",
+    "空",
+    "道",
+    "足"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "「わたしは ピアノ（　） できます。」",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 4,
+   "question": "「日本語が じょうずですね。」 শুনলে সবচেয়ে ভালো উত্তর কোনটা?",
+   "options": [
+    "はい、じょうずです。",
+    "いいえ、まだ へたです。",
+    "がんばってください。",
+    "はい、がんばります。"
+   ],
+   "answer": 1,
+   "explain": "(ক) অহংকারী শোনায়; (গ) আর (ঘ) প্রশংসার জবাব নয়"
+  },
+  {
+   "no": 5,
+   "question": "JLPT N5-এর ব্যাকরণ আর পড়ার অংশে উত্তর দেওয়ার সময় কত?",
+   "options": [
+    "২০ মিনিট",
+    "৩০ মিনিট",
+    "৪০ মিনিট",
+    "৬০ মিনিট"
+   ],
+   "answer": 2,
+   "explain": "শব্দ ২০ মিনিট, শোনা ৩০ মিনিট"
+  }
+ ]
+}

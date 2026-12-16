@@ -1,0 +1,429 @@
+{
+ "level": "n5",
+ "chapter": "10",
+ "label": "অধ্যায় ১০",
+ "title": "কী করতে চাও? — たい, ほしい, 〜ませんか, 〜ましょう",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১০",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "ファイサルさん、にちようびに いっしょに うみへ いきませんか。",
+     "romaji": "Faisaru-san, nichiyoubi ni issho ni umi e ikimasen ka.",
+     "bn": "ফয়সাল ভাই, রবিবার একসাথে সমুদ্রে যাবেন?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "にちようびは ちょっと…。",
+     "romaji": "Nichiyoubi wa chotto…",
+     "bn": "রবিবার একটু সমস্যা আছে…।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "ざんねんですね。じゃ、どようびは どうですか。",
+     "romaji": "Zannen desu ne. Ja, doyoubi wa dou desu ka.",
+     "bn": "আফসোস। তাহলে শনিবার কেমন?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "ええ、どようびは いいですね。わたしも うみで およぎたいです。",
+     "romaji": "Ee, doyoubi wa ii desu ne. Watashi mo umi de oyogitai desu.",
+     "bn": "হ্যাঁ, শনিবার হলে দারুণ। আমিও সমুদ্রে সাঁতার কাটতে চাই।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "じゃ、どようびに いきましょう。",
+     "romaji": "Ja, doyoubi ni ikimashou.",
+     "bn": "তাহলে শনিবার যাই চলুন।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "はい、いっしょに いきましょう。",
+     "romaji": "Hai, issho ni ikimashou.",
+     "bn": "হ্যাঁ, একসাথে যাই চলুন।"
+    }
+   ]
+  },
+  {
+   "group": "১০.১ 〜たいです",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "みずが のみたいです。",
+     "romaji": "Mizu ga nomitai desu.",
+     "bn": "পানি খেতে চাই।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "えいがを みたいです。",
+     "romaji": "Eiga o mitai desu.",
+     "bn": "সিনেমা দেখতে চাই।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "にほんで りょこうしたいです。",
+     "romaji": "Nihon de ryokou shitai desu.",
+     "bn": "জাপানে ঘুরে বেড়াতে চাই।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "しゅうまつは うちで やすみたいです。",
+     "romaji": "Shuumatsu wa uchi de yasumitai desu.",
+     "bn": "সপ্তাহান্তে বাসায় বিশ্রাম নিতে চাই।"
+    }
+   ]
+  },
+  {
+   "group": "১০.২ たい-র রূপ",
+   "items": [
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "きょうは べんきょうしたくないです。",
+     "romaji": "Kyou wa benkyou shitakunai desu.",
+     "bn": "আজ পড়তে ইচ্ছে করছে না।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "きのう えいがを みたかったです。",
+     "romaji": "Kinou eiga o mitakatta desu.",
+     "bn": "গতকাল সিনেমা দেখতে চেয়েছিলাম।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "あさごはんは たべたくなかったです。",
+     "romaji": "Asagohan wa tabetakunakatta desu.",
+     "bn": "সকালের নাস্তা খেতে ইচ্ছে করেনি।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "やまへ いきたいです。うみへは いきたくないです。",
+     "romaji": "Yama e ikitai desu. Umi e wa ikitakunai desu.",
+     "bn": "পাহাড়ে যেতে চাই। সমুদ্রে যেতে চাই না।"
+    }
+   ]
+  },
+  {
+   "group": "১০.৩ প্রশ্ন",
+   "items": [
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "しゅうまつ、なにを したいですか。",
+     "romaji": "Shuumatsu, nani o shitai desu ka.",
+     "bn": "সপ্তাহান্তে কী করতে চাও?"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "どこへ いきたいですか。",
+     "romaji": "Doko e ikitai desu ka.",
+     "bn": "কোথায় যেতে চাও?"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "だれと えいがを みたいですか。",
+     "romaji": "Dare to eiga o mitai desu ka.",
+     "bn": "কার সাথে সিনেমা দেখতে চাও?"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "ひるごはんは なにが たべたいですか。",
+     "romaji": "Hirugohan wa nani ga tabetai desu ka.",
+     "bn": "দুপুরে কী খেতে চাও?"
+    }
+   ]
+  },
+  {
+   "group": "১০.৪ ほしいです",
+   "items": [
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "あたらしい カメラが ほしいです。",
+     "romaji": "Atarashii kamera ga hoshii desu.",
+     "bn": "নতুন একটা ক্যামেরা চাই।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "くつが ほしいです。",
+     "romaji": "Kutsu ga hoshii desu.",
+     "bn": "জুতা চাই।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "なにが ほしいですか。",
+     "romaji": "Nani ga hoshii desu ka.",
+     "bn": "কী চাও?"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "くるまは ほしくないです。",
+     "romaji": "Kuruma wa hoshikunai desu.",
+     "bn": "গাড়ি চাই না।"
+    }
+   ]
+  },
+  {
+   "group": "১০.৫ 〜ませんか",
+   "items": [
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "いっしょに ひるごはんを たべませんか。",
+     "romaji": "Issho ni hirugohan o tabemasen ka.",
+     "bn": "একসাথে দুপুরের খাবার খাবে?"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "どようびに えいがを みませんか。",
+     "romaji": "Doyoubi ni eiga o mimasen ka.",
+     "bn": "শনিবার সিনেমা দেখবে?"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "しゅうまつ、いっしょに かいものを しませんか。",
+     "romaji": "Shuumatsu, issho ni kaimono o shimasen ka.",
+     "bn": "সপ্তাহান্তে একসাথে কেনাকাটা করবে?"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "なにか のみませんか。",
+     "romaji": "Nanika nomimasen ka.",
+     "bn": "কিছু খাবে? (পানীয়)"
+    }
+   ]
+  },
+  {
+   "group": "১০.৬ 〜ましょう",
+   "items": [
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "じゃ、いきましょう。",
+     "romaji": "Ja, ikimashou.",
+     "bn": "তাহলে চলো যাই।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "いっしょに りょうりを つくりましょう。",
+     "romaji": "Issho ni ryouri o tsukurimashou.",
+     "bn": "চলো একসাথে রান্না করি।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "こうえんで あそびましょう。",
+     "romaji": "Kouen de asobimashou.",
+     "bn": "চলো পার্কে খেলি / ঘুরি।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "ちょっと やすみましょう。",
+     "romaji": "Chotto yasumimashou.",
+     "bn": "চলো একটু বিশ্রাম নিই।"
+    }
+   ]
+  },
+  {
+   "group": "১০.৭ উত্তর",
+   "items": [
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "ええ、いいですね。",
+     "romaji": "Ee, ii desu ne.",
+     "bn": "হ্যাঁ, দারুণ তো!"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "ぜひ いきたいです。",
+     "romaji": "Zehi ikitai desu.",
+     "bn": "অবশ্যই যেতে চাই।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "きょう、いっしょに かいものを しませんか。",
+     "romaji": "Kyou, issho ni kaimono o shimasen ka.",
+     "bn": "আজ একসাথে কেনাকাটা করবে?"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "きょうは ちょっと…。",
+     "romaji": "Kyou wa chotto…",
+     "bn": "আজ একটু সমস্যা আছে…।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "ざんねんですね。じゃ、こんど いっしょに しましょう。",
+     "romaji": "Zannen desu ne. Ja, kondo issho ni shimashou.",
+     "bn": "আফসোস। তাহলে পরের বার একসাথে করি।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "ええ、ぜひ。",
+     "romaji": "Ee, zehi.",
+     "bn": "হ্যাঁ, অবশ্যই।"
+    }
+   ]
+  },
+  {
+   "group": "১০.১১ ইমরানের পরিকল্পনা",
+   "items": [
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "らいしゅうの どようびは やすみです。",
+     "romaji": "Raishuu no doyoubi wa yasumi desu.",
+     "bn": "পরের সপ্তাহের শনিবার ছুটি।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "わたしは ともだちと やまへ いきたいです。",
+     "romaji": "Watashi wa tomodachi to yama e ikitai desu.",
+     "bn": "আমি বন্ধুদের সাথে পাহাড়ে যেতে চাই।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "やまで ひるごはんを たべたいです。",
+     "romaji": "Yama de hirugohan o tabetai desu.",
+     "bn": "পাহাড়ে দুপুরের খাবার খেতে চাই।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "あたらしい くつが ほしいです。",
+     "romaji": "Atarashii kutsu ga hoshii desu.",
+     "bn": "নতুন জুতা চাই।"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "マイムナさん、いっしょに やまへ いきませんか。",
+     "romaji": "Maimuna-san, issho ni yama e ikimasen ka.",
+     "bn": "মাইমুনা, একসাথে পাহাড়ে যাবে?"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "たべたいです、たべたくないです、たべたかったです、たべたくなかったです",
+     "romaji": "tabetai desu, tabetakunai desu, tabetakatta desu, tabetakunakatta desu",
+     "bn": "খেতে চাই; খেতে চাই না; খেতে চেয়েছিলাম; খেতে ইচ্ছে করেনি"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "ほしいです、ほしくないです、ほしかったです、ほしくなかったです",
+     "romaji": "hoshii desu, hoshikunai desu, hoshikatta desu, hoshikunakatta desu",
+     "bn": "(জিনিস) চাই; চাই না; চেয়েছিলাম; চাইনি"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "たべます、たべませんか、たべましょう、たべましょうか",
+     "romaji": "tabemasu, tabemasen ka, tabemashou, tabemashou ka",
+     "bn": "খাই; খাবে? (ডাকছি); চলো খাই; খাব কি?"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "\"পাহাড়ে যেতে চাই\" কোনটা?",
+   "options": [
+    "やまへ いきますたいです。",
+    "やまへ いきたいです。",
+    "やまへ いきたいでした。",
+    "やまを いきたいです。"
+   ],
+   "answer": 1,
+   "explain": "(ক)-তে ます কাটা হয়নি, (গ)-তে でした ভুল, (ঘ)-তে যাওয়ার সাথে を ভুল"
+  },
+  {
+   "no": 2,
+   "question": "কোনটা নরম আমন্ত্রণ?",
+   "options": [
+    "いっしょに たべますか。",
+    "いっしょに たべませんか。",
+    "いっしょに たべたいです。",
+    "いっしょに たべました。"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "\"ক্যামেরা চাই\" কোনটা?",
+   "options": [
+    "カメラが ほしいです。",
+    "カメラを ほしいです。",
+    "カメラが ほしいでした。",
+    "カメラが ほしたいです。"
+   ],
+   "answer": 0,
+   "explain": ""
+  },
+  {
+   "no": 4,
+   "question": "বন্ধু বলল 「いっしょに かいものを しませんか。」 সবচেয়ে ভদ্র \"না\" কোনটা?",
+   "options": [
+    "いいえ、しません。",
+    "ちょっと…。",
+    "ええ、いいですね。",
+    "ぜひ。"
+   ],
+   "answer": 1,
+   "explain": "(ক) ব্যাকরণে ঠিক, কিন্তু খুব কড়া শোনায়; (গ) আর (ঘ) হ্যাঁ-বোধক"
+  },
+  {
+   "no": 5,
+   "question": "たべたい-র অতীত না-বোধক রূপ কোনটা?",
+   "options": [
+    "たべたくないでした",
+    "たべたいくなかったです",
+    "たべたくなかったです",
+    "たべませんでしたい"
+   ],
+   "answer": 2,
+   "explain": ""
+  }
+ ]
+}

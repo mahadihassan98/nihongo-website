@@ -1,0 +1,501 @@
+{
+ "level": "n5",
+ "chapter": "17",
+ "label": "অধ্যায় ১৭",
+ "title": "বন্ধুদের ভাষা — সাধারণ রূপ (普通形（ふつうけい）)",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৭",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "午前 9時に おきます。",
+     "romaji": "Gozen kuji ni okimasu.",
+     "bn": "সকাল নয়টায় উঠি।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "午後は 学校が ありません。",
+     "romaji": "Gogo wa gakkou ga arimasen.",
+     "bn": "বিকেলে স্কুল নেই।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "後で 読みます。",
+     "romaji": "Ato de yomimasu.",
+     "bn": "পরে পড়ব।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "雨が ふっています。",
+     "romaji": "Ame ga futte imasu.",
+     "bn": "বৃষ্টি হচ্ছে।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "日本の なつは 長いです。",
+     "romaji": "Nihon no natsu wa nagai desu.",
+     "bn": "জাপানের গ্রীষ্ম লম্বা।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "えきで 友だちに 会いました。",
+     "romaji": "Eki de tomodachi ni aimashita.",
+     "bn": "স্টেশনে বন্ধুর সাথে দেখা হলো।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "くつを 買いました。",
+     "romaji": "Kutsu o kaimashita.",
+     "bn": "জুতা কিনেছি।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "コーヒーを 飲みます。",
+     "romaji": "Koohii o nomimasu.",
+     "bn": "কফি খাই।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "日本語の CDを 聞きます。",
+     "romaji": "Nihongo no shiidii o kikimasu.",
+     "bn": "জাপানি ভাষার সিডি শুনি।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "この 本は 千円です。",
+     "romaji": "Kono hon wa sen'en desu.",
+     "bn": "এই বইটার দাম এক হাজার ইয়েন।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "この ペンは 百円です。",
+     "romaji": "Kono pen wa hyakuen desu.",
+     "bn": "এই কলমটার দাম একশো ইয়েন।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "先生の 後ろに 名前が あります。",
+     "romaji": "Sensei no ushiro ni namae ga arimasu.",
+     "bn": "শিক্ষকের পেছনে নাম লেখা আছে।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "イムラン、きのう 何 した？",
+     "romaji": "Imuran, kinou nani shita?",
+     "bn": "ইমরান, কাল কী করলে?"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "友だちと えいがを 見た。おもしろかった。",
+     "romaji": "Tomodachi to eiga o mita. Omoshirokatta.",
+     "bn": "বন্ধুর সাথে সিনেমা দেখেছি। মজার ছিল।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "いいね。わたしは うちに いた。ちょっと つまらなかった。",
+     "romaji": "Ii ne. Watashi wa uchi ni ita. Chotto tsumaranakatta.",
+     "bn": "বাহ। আমি বাসায় ছিলাম। একটু বোরিং লেগেছে।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "じゃ、こんど いっしょに 行く？",
+     "romaji": "Ja, kondo issho ni iku?",
+     "bn": "তাহলে পরের বার একসাথে যাবে?"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "うん、行く。",
+     "romaji": "Un, iku.",
+     "bn": "হ্যাঁ, যাব।"
+    }
+   ]
+  },
+  {
+   "group": "১৭.১ অভিধান রূপ",
+   "items": [
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "飲む、読む、行く、聞く、買う、会う、話す、まつ、あそぶ、かえる。",
+     "romaji": "Nomu, yomu, iku, kiku, kau, au, hanasu, matsu, asobu, kaeru.",
+     "bn": "পান করি; পড়ি; যাই; শুনি; কিনি; দেখা করি; কথা বলি; অপেক্ষা করি; খেলি; ফিরি (অভিধান রূপ)"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "食べる、ねる、見る、おきる、いる。",
+     "romaji": "Taberu, neru, miru, okiru, iru.",
+     "bn": "খাই; ঘুমাই; দেখি; ঘুম থেকে উঠি; আছি (অভিধান রূপ)"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "する、来る。",
+     "romaji": "Suru, kuru.",
+     "bn": "করি; আসি (অভিধান রূপ)"
+    }
+   ]
+  },
+  {
+   "group": "১৭.২ ক্রিয়ার চার রূপ",
+   "items": [
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "飲む、飲まない、飲んだ、飲まなかった。",
+     "romaji": "Nomu, nomanai, nonda, nomanakatta.",
+     "bn": "পান করি, পান করি না, পান করলাম, পান করিনি (সাধারণ রূপের চার রূপ)"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "来る、来ない、来た、来なかった。",
+     "romaji": "Kuru, konai, kita, konakatta.",
+     "bn": "আসি, আসি না, এলাম, আসিনি (সাধারণ রূপের চার রূপ)"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "毎日 コーヒーを 飲む。",
+     "romaji": "Mainichi koohii o nomu.",
+     "bn": "প্রতিদিন কফি খাই।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "きのうは 学校へ 行かなかった。",
+     "romaji": "Kinou wa gakkou e ikanakatta.",
+     "bn": "গতকাল স্কুলে যাইনি।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "ははは 毎ばん テレビを 見る。",
+     "romaji": "Haha wa maiban terebi o miru.",
+     "bn": "মা প্রতি রাতে টিভি দেখেন।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "先生の 名前、しっている？",
+     "romaji": "Sensei no namae, shitte iru?",
+     "bn": "স্যারের নাম জানো?"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "ううん、しらない。",
+     "romaji": "Uun, shiranai.",
+     "bn": "না, জানি না।"
+    }
+   ]
+  },
+  {
+   "group": "১৭.৩–১৭.৪ বিশেষণ আর নামবাচক",
+   "items": [
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "この 本は おもしろい。",
+     "romaji": "Kono hon wa omoshiroi.",
+     "bn": "এই বইটা মজার।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "きのうの りょこうは たのしかった。",
+     "romaji": "Kinou no ryokou wa tanoshikatta.",
+     "bn": "গতকালের ভ্রমণ আনন্দের ছিল।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "しけんは むずかしくなかった。",
+     "romaji": "Shiken wa muzukashikunakatta.",
+     "bn": "পরীক্ষা কঠিন ছিল না।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "ちちは 先生だ。",
+     "romaji": "Chichi wa sensei da.",
+     "bn": "আমার বাবা শিক্ষক।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "きのうは 雨だった。",
+     "romaji": "Kinou wa ame datta.",
+     "bn": "গতকাল বৃষ্টি ছিল।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "あの こうえんは しずかじゃない。",
+     "romaji": "Ano kouen wa shizuka ja nai.",
+     "bn": "ওই পার্কটা শান্ত না।"
+    }
+   ]
+  },
+  {
+   "group": "১৭.৫ বন্ধুদের সাথে",
+   "items": [
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "あした 行く？",
+     "romaji": "Ashita iku?",
+     "bn": "কাল যাবে?"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "コーヒー、飲む？",
+     "romaji": "Koohii, nomu?",
+     "bn": "কফি খাবে?"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "しゅくだい、した？",
+     "romaji": "Shukudai, shita?",
+     "bn": "বাড়ির কাজ করেছ?"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "うん、行く。",
+     "romaji": "Un, iku.",
+     "bn": "হ্যাঁ, যাব।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "ううん、行かない。",
+     "romaji": "Uun, ikanai.",
+     "bn": "না, যাব না।"
+    }
+   ]
+  },
+  {
+   "group": "১৭.৬ ので・から",
+   "items": [
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "雨が ふるので、きょうは 行かない。",
+     "romaji": "Ame ga furu node, kyou wa ikanai.",
+     "bn": "বৃষ্টি হবে, তাই আজ যাব না।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "あした しけんが あるから、べんきょうする。",
+     "romaji": "Ashita shiken ga aru kara, benkyou suru.",
+     "bn": "কাল পরীক্ষা আছে, তাই পড়ব।"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "きのう ねなかったので、つかれました。",
+     "romaji": "Kinou nenakatta node, tsukaremashita.",
+     "bn": "গতকাল ঘুমাইনি, তাই ক্লান্ত লাগছে।"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "どうして 休みましたか。",
+     "romaji": "Doushite yasumimashita ka.",
+     "bn": "কেন অনুপস্থিত ছিলে?"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "かぜを ひいたからです。",
+     "romaji": "Kaze o hiita kara desu.",
+     "bn": "সর্দি লেগেছিল বলে।"
+    }
+   ]
+  },
+  {
+   "group": "১৭.৯ ইমরানের ডায়েরি",
+   "items": [
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "きょうは 午前 10時に おきた。",
+     "romaji": "Kyou wa gozen juuji ni okita.",
+     "bn": "আজ সকাল দশটায় উঠলাম।"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "午後、えきの 前で たなかさんに 会った。",
+     "romaji": "Gogo, eki no mae de tanaka-san ni atta.",
+     "bn": "বিকেলে স্টেশনের সামনে তানাকার সাথে দেখা হলো।"
+    },
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "いっしょに 千円の 本を 買った。",
+     "romaji": "Issho ni sen'en no hon o katta.",
+     "bn": "একসাথে এক হাজার ইয়েনের একটা বই কিনলাম।"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "いっしょに コーヒーも 飲んだ。",
+     "romaji": "Issho ni koohii mo nonda.",
+     "bn": "একসাথে কফিও খেলাম।"
+    },
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "ばん、バングラデシュの ははと 電話で 話した。",
+     "romaji": "Ban, Banguradeshu no haha to denwa de hanashita.",
+     "bn": "রাতে বাংলাদেশে মায়ের সাথে ফোনে কথা বললাম।"
+    },
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "ちちも あにも げん気だった。",
+     "romaji": "Chichi mo ani mo genki datta.",
+     "bn": "বাবা আর বড় ভাই দুজনেই ভালো আছেন।"
+    },
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "いもうとは 毎日 日本語を べんきょうしている。",
+     "romaji": "Imouto wa mainichi Nihongo o benkyou shite iru.",
+     "bn": "ছোট বোন প্রতিদিন জাপানি পড়ছে।"
+    },
+    {
+     "no": 51,
+     "file": "051.mp3",
+     "jp": "はやく みんなに 会いたい。",
+     "romaji": "Hayaku minna ni aitai.",
+     "bn": "তাড়াতাড়ি সবার সাথে দেখা করতে ইচ্ছে করছে।"
+    },
+    {
+     "no": 52,
+     "file": "052.mp3",
+     "jp": "あしたは 学校が ないので、ゆっくり ねる。",
+     "romaji": "Ashita wa gakkou ga nai node, yukkuri neru.",
+     "bn": "কাল স্কুল নেই, তাই আরাম করে ঘুমাব।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 53,
+     "file": "053.mp3",
+     "jp": "ちち、はは、あに、あね、おとうと、いもうと。",
+     "romaji": "Chichi, haha, ani, ane, otouto, imouto.",
+     "bn": "(আমার) বাবা; (আমার) মা; (আমার) বড় ভাই; (আমার) বড় বোন; (আমার) ছোট ভাই; (আমার) ছোট বোন"
+    },
+    {
+     "no": 54,
+     "file": "054.mp3",
+     "jp": "おとうさん、おかあさん。",
+     "romaji": "Otousan, okaasan.",
+     "bn": "(অন্যের) বাবা; (অন্যের) মা"
+    },
+    {
+     "no": 55,
+     "file": "055.mp3",
+     "jp": "百、千、百円、千円。",
+     "romaji": "Hyaku, sen, hyakuen, sen'en.",
+     "bn": "একশো; এক হাজার; একশো ইয়েন; এক হাজার ইয়েন"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "かえります-এর ない-রূপ কোনটা?",
+   "options": [
+    "かえない",
+    "かえらない",
+    "かえりない",
+    "かえるない"
+   ],
+   "answer": 1,
+   "explain": "かえります দল ১"
+  },
+  {
+   "no": 2,
+   "question": "来ます-এর ない-রূপ কীভাবে পড়বে?",
+   "options": [
+    "きない",
+    "くない",
+    "こない",
+    "らない"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "শিক্ষককে কাল আসবেন কি না জিজ্ঞেস করবে। সবচেয়ে ভালো বাক্য কোনটা?",
+   "options": [
+    "あした 来る？",
+    "あした 来ますか。",
+    "あした 来た？",
+    "あした 来ない。"
+   ],
+   "answer": 1,
+   "explain": "(ক) আর (গ) বন্ধুদের রূপ, শিক্ষকের সাথে অভদ্র; (গ) অতীতও; (ঘ) প্রশ্নই নয়"
+  },
+  {
+   "no": 4,
+   "question": "\"ওই দোকানটা শান্ত ছিল\" (সাধারণ রূপে): 「あの みせは しずか（　）。」",
+   "options": [
+    "だった",
+    "かった",
+    "でした",
+    "だ"
+   ],
+   "answer": 0,
+   "explain": "な-বিশেষণের অতীত"
+  },
+  {
+   "no": 5,
+   "question": "শিক্ষকের সাথে কথায় ইমরানের মায়ের কথা বলতে কোনটা ঠিক?",
+   "options": [
+    "イムランさんの はは",
+    "イムランさんの おかあさん",
+    "イムランさんの あね",
+    "イムランさんの ちち"
+   ],
+   "answer": 1,
+   "explain": "অন্যের মা; はは শুধু নিজের মা"
+  }
+ ]
+}

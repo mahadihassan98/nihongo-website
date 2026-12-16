@@ -1,0 +1,366 @@
+{
+ "level": "n5",
+ "chapter": "07",
+ "label": "অধ্যায় ৭",
+ "title": "ক্রিয়া পরিচিতি — ます／ません／ました／ませんでした, を আর সময়ের に",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৭",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "ファイサルさん、あさ なにを たべましたか。",
+     "romaji": "Faisaru-san, asa nani o tabemashita ka.",
+     "bn": "ফয়সাল ভাই, সকালে কী খেয়েছেন?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "パンを たべました。",
+     "romaji": "Pan o tabemashita.",
+     "bn": "পাউরুটি খেয়েছি।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "コーヒーも のみましたか。",
+     "romaji": "Koohii mo nomimashita ka.",
+     "bn": "কফিও খেয়েছেন?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "いいえ、のみませんでした。おちゃを のみました。",
+     "romaji": "Iie, nomimasen deshita. Ocha o nomimashita.",
+     "bn": "না, খাইনি। চা খেয়েছি।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "きのう なんじに ねましたか。",
+     "romaji": "Kinou nanji ni nemashita ka.",
+     "bn": "কাল কটায় ঘুমিয়েছেন?"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "じゅうにじに ねました。ろくじに おきました。",
+     "romaji": "Juuniji ni nemashita. Rokuji ni okimashita.",
+     "bn": "বারোটায় ঘুমিয়েছি। ছটায় উঠেছি।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "まいあさ パンを たべます。",
+     "romaji": "Maiasa pan o tabemasu.",
+     "bn": "প্রতিদিন সকালে পাউরুটি খাই।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "まいばん テレビを みます。",
+     "romaji": "Maiban terebi o mimasu.",
+     "bn": "প্রতি রাতে টিভি দেখি।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "あした にほんごを べんきょうします。",
+     "romaji": "Ashita Nihongo o benkyou shimasu.",
+     "bn": "কাল জাপানি পড়ব।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "わたしは まいにち しんぶんを よみます。",
+     "romaji": "Watashi wa mainichi shinbun o yomimasu.",
+     "bn": "আমি প্রতিদিন সংবাদপত্র পড়ি।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "コーヒーを のみません。",
+     "romaji": "Koohii o nomimasen.",
+     "bn": "কফি খাই না।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "よる ごはんを たべません。",
+     "romaji": "Yoru gohan o tabemasen.",
+     "bn": "রাতে ভাত খাই না।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "きのう パンを かいました。",
+     "romaji": "Kinou pan o kaimashita.",
+     "bn": "গতকাল পাউরুটি কিনেছি।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "きのう おんがくを ききました。",
+     "romaji": "Kinou ongaku o kikimashita.",
+     "bn": "গতকাল গান শুনেছি।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "なまえを かきました。",
+     "romaji": "Namae o kakimashita.",
+     "bn": "নাম লিখেছি।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "きのう しんぶんを よみませんでした。",
+     "romaji": "Kinou shinbun o yomimasen deshita.",
+     "bn": "গতকাল সংবাদপত্র পড়িনি।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "きのう べんきょうしませんでした。",
+     "romaji": "Kinou benkyou shimasen deshita.",
+     "bn": "গতকাল পড়াশোনা করিনি।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "きのう ここに ねこが いました。",
+     "romaji": "Kinou koko ni neko ga imashita.",
+     "bn": "গতকাল এখানে একটা বিড়াল ছিল।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "わたしは みずを のみます。",
+     "romaji": "Watashi wa mizu o nomimasu.",
+     "bn": "আমি পানি পান করি।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "イムランさんは おんがくを ききます。",
+     "romaji": "Imuran-san wa ongaku o kikimasu.",
+     "bn": "ইমরান গান শোনেন।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "マイムナさんは ほんを よみます。",
+     "romaji": "Maimuna-san wa hon o yomimasu.",
+     "bn": "মাইমুনা বই পড়েন।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "かさを かいました。",
+     "romaji": "Kasa o kaimashita.",
+     "bn": "ছাতা কিনেছি।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "なにを のみますか。",
+     "romaji": "Nani o nomimasu ka.",
+     "bn": "কী পান করবেন?"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "おちゃを のみます。みずも のみます。",
+     "romaji": "Ocha o nomimasu. Mizu mo nomimasu.",
+     "bn": "চা পান করি। পানিও পান করি।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "ろくじに おきます。",
+     "romaji": "Rokuji ni okimasu.",
+     "bn": "ছটায় উঠি।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "じゅういちじに ねます。",
+     "romaji": "Juuichiji ni nemasu.",
+     "bn": "এগারোটায় ঘুমাই।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "にちようびに おんがくを ききます。",
+     "romaji": "Nichiyoubi ni ongaku o kikimasu.",
+     "bn": "রবিবারে গান শুনি।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "あした しんぶんを かいます。",
+     "romaji": "Ashita shinbun o kaimasu.",
+     "bn": "কাল সংবাদপত্র কিনব।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "なんじに おきますか。",
+     "romaji": "Nanji ni okimasu ka.",
+     "bn": "কটায় ওঠেন?"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "なんようびに べんきょうしますか。",
+     "romaji": "Nan'youbi ni benkyou shimasu ka.",
+     "bn": "কোন বারে পড়াশোনা করেন?"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "わたしは まいあさ ろくじに おきます。",
+     "romaji": "Watashi wa maiasa rokuji ni okimasu.",
+     "bn": "আমি প্রতিদিন সকালে ছটায় উঠি।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "ひる にほんごを べんきょうします。",
+     "romaji": "Hiru Nihongo o benkyou shimasu.",
+     "bn": "দুপুরে জাপানি পড়ি।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "よる おんがくを ききます。",
+     "romaji": "Yoru ongaku o kikimasu.",
+     "bn": "রাতে গান শুনি।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "きのう くじに おきました。",
+     "romaji": "Kinou kuji ni okimashita.",
+     "bn": "গতকাল নটায় উঠেছি।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "あさ ごはんを たべませんでした。",
+     "romaji": "Asa gohan o tabemasen deshita.",
+     "bn": "সকালের নাস্তা খাইনি।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "ひる テレビを みました。",
+     "romaji": "Hiru terebi o mimashita.",
+     "bn": "দুপুরে টিভি দেখেছি।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "きのう なにを かいましたか。",
+     "romaji": "Kinou nani o kaimashita ka.",
+     "bn": "গতকাল কী কিনেছেন?"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "たべます、たべません、たべました、たべませんでした",
+     "romaji": "tabemasu, tabemasen, tabemashita, tabemasen deshita",
+     "bn": "খাই; খাই না; খেয়েছি; খাইনি"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "のみます、のみません、のみました、のみませんでした",
+     "romaji": "nomimasu, nomimasen, nomimashita, nomimasen deshita",
+     "bn": "পান করি; পান করি না; পান করেছি; পান করিনি"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "べんきょうします、べんきょうしません、べんきょうしました、べんきょうしませんでした",
+     "romaji": "benkyou shimasu, benkyou shimasen, benkyou shimashita, benkyou shimasen deshita",
+     "bn": "পড়াশোনা করি; পড়াশোনা করি না; পড়াশোনা করেছি; পড়াশোনা করিনি"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "おちゃを（　）。 (চা পান করি।)",
+   "options": [
+    "たべます",
+    "のみます",
+    "みます",
+    "よみます"
+   ],
+   "answer": 1,
+   "explain": "চা পানীয়"
+  },
+  {
+   "no": 2,
+   "question": "よみます-এর \"করিনি\" রূপ কোনটা?",
+   "options": [
+    "よみません",
+    "よみました",
+    "よみませんでした",
+    "よみありません"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "কোন বাক্যটা সঠিক? (কাল পড়াশোনা করব।)",
+   "options": [
+    "あしたに べんきょうします。",
+    "あした べんきょうします。",
+    "あしたを べんきょうします。",
+    "べんきょうします あした。"
+   ],
+   "answer": 1,
+   "explain": "(ক)-তে অপ্রয়োজনীয় に, (গ)-তে ভুল を, (ঘ)-তে ক্রিয়া শেষে নেই"
+  },
+  {
+   "no": 4,
+   "question": "\"পাউরুটি কিনেছি\" জাপানিতে কোনটা?",
+   "options": [
+    "パンを かいました。",
+    "パンが かいました。",
+    "パンを かいます。",
+    "パンに かいました。"
+   ],
+   "answer": 0,
+   "explain": "(গ) বর্তমান রূপ, (খ) আর (ঘ)-তে ভুল চিহ্ন"
+  },
+  {
+   "no": 5,
+   "question": "「を」 কীভাবে উচ্চারণ করবে?",
+   "options": [
+    "wo",
+    "o",
+    "wa",
+    "e"
+   ],
+   "answer": 1,
+   "explain": ""
+  }
+ ]
+}

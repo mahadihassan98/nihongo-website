@@ -1,0 +1,522 @@
+{
+ "level": "n5",
+ "chapter": "19",
+ "label": "অধ্যায় ১৯",
+ "title": "শখ আর দক্ষতা — できます, 〜ことが できます",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৯",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "きょうは 時間が ありません。",
+     "romaji": "Kyou wa jikan ga arimasen.",
+     "bn": "আজ সময় নেই।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "先生は 「すわってください」と 言いました。",
+     "romaji": "Sensei wa \"suwatte kudasai\" to iimashita.",
+     "bn": "স্যার বললেন, \"বসো।\""
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "あしたは はれだと 思います。",
+     "romaji": "Ashita wa hare da to omoimasu.",
+     "bn": "মনে হয় কাল রোদ থাকবে।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "日本語が 少し わかります。",
+     "romaji": "Nihongo ga sukoshi wakarimasu.",
+     "bn": "জাপানি একটু বুঝি।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "先週、しけんが ありました。",
+     "romaji": "Senshuu, shiken ga arimashita.",
+     "bn": "গত সপ্তাহে পরীক্ষা ছিল।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "来週、大学へ 行きます。",
+     "romaji": "Raishuu, daigaku e ikimasu.",
+     "bn": "আগামী সপ্তাহে বিশ্ববিদ্যালয়ে যাব।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "週まつは うちで 休みます。",
+     "romaji": "Shuumatsu wa uchi de yasumimasu.",
+     "bn": "সপ্তাহান্তে বাসায় বিশ্রাম নিই।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "マイムナさんの 国は バングラデシュです。",
+     "romaji": "Maimuna-san no kuni wa Banguradeshu desu.",
+     "bn": "মাইমুনার দেশ বাংলাদেশ।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "手が いたいです。",
+     "romaji": "Te ga itai desu.",
+     "bn": "হাতে ব্যথা।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "店で 魚を 買いました。",
+     "romaji": "Mise de sakana o kaimashita.",
+     "bn": "দোকানে মাছ কিনলাম।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "肉は あまり 食べません。",
+     "romaji": "Niku wa amari tabemasen.",
+     "bn": "মাংস তেমন খাই না।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "犬が すきです。",
+     "romaji": "Inu ga suki desu.",
+     "bn": "কুকুর ভালোবাসি।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "マイムナさん、しゅみは 何ですか。",
+     "romaji": "Maimuna-san, shumi wa nani desu ka.",
+     "bn": "মাইমুনা, তোমার শখ কী?"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "えを かくことです。週まつは こうえんで かきます。",
+     "romaji": "E o kaku koto desu. Shuumatsu wa kouen de kakimasu.",
+     "bn": "ছবি আঁকা। সপ্তাহান্তে পার্কে আঁকি।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "イムランさんは スポーツが できますか。",
+     "romaji": "Imuran-san wa supootsu ga dekimasu ka.",
+     "bn": "ইমরান, তুমি খেলাধুলা পারো?"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "クリケットが できます。でも、サッカーは ぜんぜん できません。",
+     "romaji": "Kuriketto ga dekimasu. Demo, sakkaa wa zenzen dekimasen.",
+     "bn": "ক্রিকেট পারি। কিন্তু ফুটবল একদম পারি না।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "わたしは スポーツは あまり できませんが、車の うんてんが できます。",
+     "romaji": "Watashi wa supootsu wa amari dekimasen ga, kuruma no unten ga dekimasu.",
+     "bn": "আমি খেলাধুলা তেমন পারি না, তবে গাড়ি চালাতে পারি।"
+    }
+   ]
+  },
+  {
+   "group": "১৯.০ が できます",
+   "items": [
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "日本語が できます。",
+     "romaji": "Nihongo ga dekimasu.",
+     "bn": "জাপানি পারি।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "えいごが よく できます。",
+     "romaji": "Eigo ga yoku dekimasu.",
+     "bn": "ইংরেজি ভালো পারি।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "ピアノは あまり できません。",
+     "romaji": "Piano wa amari dekimasen.",
+     "bn": "পিয়ানো তেমন পারি না।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "何が できますか。",
+     "romaji": "Nani ga dekimasu ka.",
+     "bn": "কী কী পারো?"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "はい、少し できます。",
+     "romaji": "Hai, sukoshi dekimasu.",
+     "bn": "জি, একটু পারি।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "いいえ、まだ できません。",
+     "romaji": "Iie, mada dekimasen.",
+     "bn": "না, এখনো পারি না।"
+    }
+   ]
+  },
+  {
+   "group": "১৯.১ ことが できます",
+   "items": [
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "わたしは およぐことが できます。",
+     "romaji": "Watashi wa oyogu koto ga dekimasu.",
+     "bn": "আমি সাঁতার কাটতে পারি।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "ひらがなを 書くことが できます。",
+     "romaji": "Hiragana o kaku koto ga dekimasu.",
+     "bn": "হিরাগানা লিখতে পারি।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "かんじを 少し 読むことが できます。",
+     "romaji": "Kanji o sukoshi yomu koto ga dekimasu.",
+     "bn": "কানজি একটু পড়তে পারি।"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "じてん車に のることが できます。",
+     "romaji": "Jitensha ni noru koto ga dekimasu.",
+     "bn": "সাইকেল চালাতে পারি।"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "この 店で 魚と 肉を 買うことが できます。",
+     "romaji": "Kono mise de sakana to niku o kau koto ga dekimasu.",
+     "bn": "এই দোকানে মাছ আর মাংস কেনা যায়।"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "としょかんで 本を 読むことが できます。",
+     "romaji": "Toshokan de hon o yomu koto ga dekimasu.",
+     "bn": "লাইব্রেরিতে বই পড়া যায়।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "かんじは まだ 書くことが できません。",
+     "romaji": "Kanji wa mada kaku koto ga dekimasen.",
+     "bn": "কানজি এখনো লিখতে পারি না।"
+    }
+   ]
+  },
+  {
+   "group": "১৯.২ শখ",
+   "items": [
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "しゅみは 本を 読むことです。",
+     "romaji": "Shumi wa hon o yomu koto desu.",
+     "bn": "আমার শখ বই পড়া।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "しゅみは しゃしんを とることです。",
+     "romaji": "Shumi wa shashin o toru koto desu.",
+     "bn": "আমার শখ ছবি তোলা।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "しゅみは サッカーです。",
+     "romaji": "Shumi wa sakkaa desu.",
+     "bn": "আমার শখ ফুটবল।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "えを かくことが すきです。",
+     "romaji": "E o kaku koto ga suki desu.",
+     "bn": "ছবি আঁকতে ভালোবাসি।"
+    }
+   ]
+  },
+  {
+   "group": "১৯.৩–১৯.৪ じょうず・へた, のります",
+   "items": [
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "マイムナさんは えが じょうずです。",
+     "romaji": "Maimuna-san wa e ga jouzu desu.",
+     "bn": "মাইমুনা ছবি আঁকায় দক্ষ।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "わたしは うたが へたです。",
+     "romaji": "Watashi wa uta ga heta desu.",
+     "bn": "আমি গানে কাঁচা।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "日本語が じょうずですね。",
+     "romaji": "Nihongo ga jouzu desu ne.",
+     "bn": "তোমার জাপানি তো খুব ভালো!"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "いいえ、まだ へたです。",
+     "romaji": "Iie, mada heta desu.",
+     "bn": "না না, এখনো কাঁচা।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "毎日 電車に のります。",
+     "romaji": "Mainichi densha ni norimasu.",
+     "bn": "প্রতিদিন ট্রেনে চড়ি।"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "父は 毎日 車を うんてんします。",
+     "romaji": "Chichi wa mainichi kuruma o unten shimasu.",
+     "bn": "বাবা প্রতিদিন গাড়ি চালান।"
+    }
+   ]
+  },
+  {
+   "group": "১৯.৫ ইন্টারভিউ",
+   "items": [
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "しゅみは 何ですか。",
+     "romaji": "Shumi wa nani desu ka.",
+     "bn": "তোমার শখ কী?"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "日本語で 何が できますか。",
+     "romaji": "Nihongo de nani ga dekimasu ka.",
+     "bn": "জাপানিতে কী কী পারো?"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "かんじは どうですか。",
+     "romaji": "Kanji wa dou desu ka.",
+     "bn": "কানজি কেমন পারো?"
+    },
+    {
+     "no": 44,
+     "file": "044.mp3",
+     "jp": "スポーツは できますか。",
+     "romaji": "Supootsu wa dekimasu ka.",
+     "bn": "খেলাধুলা পারো?"
+    },
+    {
+     "no": 45,
+     "file": "045.mp3",
+     "jp": "どうして 日本へ 行きたいですか。",
+     "romaji": "Doushite Nihon e ikitai desu ka.",
+     "bn": "কেন জাপানে যেতে চাও?"
+    }
+   ]
+  },
+  {
+   "group": "১৯.৭ ফয়সালের পরিচয়",
+   "items": [
+    {
+     "no": 46,
+     "file": "046.mp3",
+     "jp": "はじめまして。ファイサルと 言います。",
+     "romaji": "Hajimemashite. Faisaru to iimasu.",
+     "bn": "প্রথম দেখায় ভালো লাগল। আমার নাম ফয়সাল।"
+    },
+    {
+     "no": 47,
+     "file": "047.mp3",
+     "jp": "バングラデシュから 来ました。",
+     "romaji": "Banguradeshu kara kimashita.",
+     "bn": "বাংলাদেশ থেকে এসেছি।"
+    },
+    {
+     "no": 48,
+     "file": "048.mp3",
+     "jp": "かぞくは 四人です。",
+     "romaji": "Kazoku wa yonin desu.",
+     "bn": "পরিবারে চারজন।"
+    },
+    {
+     "no": 49,
+     "file": "049.mp3",
+     "jp": "しゅみは 車の うんてんと しゃしんを とることです。",
+     "romaji": "Shumi wa kuruma no unten to shashin o toru koto desu.",
+     "bn": "আমার শখ গাড়ি চালানো আর ছবি তোলা।"
+    },
+    {
+     "no": 50,
+     "file": "050.mp3",
+     "jp": "スポーツは クリケットが 少し できます。",
+     "romaji": "Supootsu wa kuriketto ga sukoshi dekimasu.",
+     "bn": "খেলাধুলার মধ্যে ক্রিকেট একটু পারি।"
+    },
+    {
+     "no": 51,
+     "file": "051.mp3",
+     "jp": "ひらがなと カタカナを 書くことが できます。",
+     "romaji": "Hiragana to katakana o kaku koto ga dekimasu.",
+     "bn": "হিরাগানা আর কাতাকানা লিখতে পারি।"
+    },
+    {
+     "no": 52,
+     "file": "052.mp3",
+     "jp": "かんじは 少し 読むことが できます。",
+     "romaji": "Kanji wa sukoshi yomu koto ga dekimasu.",
+     "bn": "কানজি একটু পড়তে পারি।"
+    },
+    {
+     "no": 53,
+     "file": "053.mp3",
+     "jp": "日本語は まだ へたですが、毎日 べんきょうしています。",
+     "romaji": "Nihongo wa mada heta desu ga, mainichi benkyou shite imasu.",
+     "bn": "জাপানি এখনো কাঁচা, তবে প্রতিদিন পড়ছি।"
+    },
+    {
+     "no": 54,
+     "file": "054.mp3",
+     "jp": "日本で 車の しごとを したいと 思います。",
+     "romaji": "Nihon de kuruma no shigoto o shitai to omoimasu.",
+     "bn": "জাপানে গাড়ির কাজ করতে চাই বলে মনে করি।"
+    },
+    {
+     "no": 55,
+     "file": "055.mp3",
+     "jp": "どうぞ よろしく おねがいします。",
+     "romaji": "Douzo yoroshiku onegaishimasu.",
+     "bn": "সবার সাথে পরিচিত হয়ে ভালো লাগল।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 56,
+     "file": "056.mp3",
+     "jp": "スポーツ、サッカー、クリケット、ピアノ、ゲーム、まんが。",
+     "romaji": "Supootsu, sakkaa, kuriketto, piano, geemu, manga.",
+     "bn": "খেলাধুলা; ফুটবল; ক্রিকেট; পিয়ানো; গেম; মাঙ্গা"
+    },
+    {
+     "no": 57,
+     "file": "057.mp3",
+     "jp": "ひらがな、カタカナ、かんじ、えいご。",
+     "romaji": "Hiragana, katakana, kanji, eigo.",
+     "bn": "হিরাগানা; কাতাকানা; কানজি; ইংরেজি ভাষা"
+    },
+    {
+     "no": 58,
+     "file": "058.mp3",
+     "jp": "先週、来週、週まつ。",
+     "romaji": "Senshuu, raishuu, shuumatsu.",
+     "bn": "গত সপ্তাহ; আগামী সপ্তাহ; সপ্তাহান্ত"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "「わたしは カタカナを 読む（　） できます。」",
+   "options": [
+    "が",
+    "ことを",
+    "ことが",
+    "ことに"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 2,
+   "question": "来週 কীভাবে পড়বে?",
+   "options": [
+    "きしゅう",
+    "くしゅう",
+    "こしゅう",
+    "らいしゅう"
+   ],
+   "answer": 3,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "জাপানি বন্ধু বলল 「日本語が じょうずですね。」 সবচেয়ে ভালো উত্তর কোনটা?",
+   "options": [
+    "はい、じょうずです。",
+    "いいえ、まだ へたです。",
+    "はい、へたです。",
+    "いいえ、じょうずです。"
+   ],
+   "answer": 1,
+   "explain": "(ক) অহংকারী শোনায়; (গ) আর (ঘ)-তে হ্যাঁ/না আর কথার মিল নেই"
+  },
+  {
+   "no": 4,
+   "question": "\"আমি সাইকেল চালাতে পারি\": 「じてん車（　） のることが できます。」",
+   "options": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 5,
+   "question": "শখের প্রশ্নের উত্তর হিসেবে কোনটা ঠিক?",
+   "options": [
+    "しゅみは えを かきます。",
+    "しゅみは えを かくことです。",
+    "しゅみは えを かくです。",
+    "しゅみは えを かきますことです。"
+   ],
+   "answer": 1,
+   "explain": ""
+  }
+ ]
+}

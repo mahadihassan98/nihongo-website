@@ -1,0 +1,387 @@
+{
+ "level": "n5",
+ "chapter": "09",
+ "label": "অধ্যায় ৯",
+ "title": "কেমন? — い-বিশেষণ আর な-বিশেষণ",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ৯",
+ "audio": [
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "マイムナさん、にちようびの レストランは どうでしたか。",
+     "romaji": "Maimuna-san, nichiyoubi no resutoran wa dou deshita ka.",
+     "bn": "মাইমুনা, রবিবারের রেস্তোরাঁ কেমন ছিল?"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "とても おいしかったです。",
+     "romaji": "Totemo oishikatta desu.",
+     "bn": "খুব সুস্বাদু ছিল।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "たかかったですか。",
+     "romaji": "Takakatta desu ka.",
+     "bn": "দাম বেশি ছিল?"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "いいえ、あまり たかくなかったです。",
+     "romaji": "Iie, amari takakunakatta desu.",
+     "bn": "না, তেমন বেশি ছিল না।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "どんな レストランですか。",
+     "romaji": "Donna resutoran desu ka.",
+     "bn": "কেমন রেস্তোরাঁ?"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "ちいさい レストランです。とても しずかでした。",
+     "romaji": "Chiisai resutoran desu. Totemo shizuka deshita.",
+     "bn": "ছোট রেস্তোরাঁ। খুব শান্ত ছিল।"
+    }
+   ]
+  },
+  {
+   "group": "উদাহরণ বাক্য",
+   "items": [
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "この パンは やすいです。",
+     "romaji": "Kono pan wa yasui desu.",
+     "bn": "এই পাউরুটিটা সস্তা।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "この かさは あたらしくないです。",
+     "romaji": "Kono kasa wa atarashikunai desu.",
+     "bn": "এই ছাতাটা নতুন না।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "きのう さむかったです。",
+     "romaji": "Kinou samukatta desu.",
+     "bn": "গতকাল ঠান্ডা ছিল।"
+    },
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "あの レストランは おいしくなかったです。",
+     "romaji": "Ano resutoran wa oishikunakatta desu.",
+     "bn": "ওই রেস্তোরাঁটা সুস্বাদু ছিল না।"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "この ほんは いいです。",
+     "romaji": "Kono hon wa ii desu.",
+     "bn": "এই বইটা ভালো।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "てんきは よくないです。",
+     "romaji": "Tenki wa yokunai desu.",
+     "bn": "আবহাওয়া ভালো না।"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "きのうの てんきは よかったです。",
+     "romaji": "Kinou no tenki wa yokatta desu.",
+     "bn": "গতকালের আবহাওয়া ভালো ছিল।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "きのう にちようびでした。",
+     "romaji": "Kinou nichiyoubi deshita.",
+     "bn": "গতকাল রবিবার ছিল।"
+    },
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "この まちは にぎやかです。",
+     "romaji": "Kono machi wa nigiyaka desu.",
+     "bn": "এই শহরটা জমজমাট।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "としょかんは しずかではありません。",
+     "romaji": "Toshokan wa shizuka dewa arimasen.",
+     "bn": "লাইব্রেরিটা শান্ত না।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "こうえんは きれいでした。",
+     "romaji": "Kouen wa kirei deshita.",
+     "bn": "পার্কটা সুন্দর ছিল।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "あの へやは きれいではありませんでした。",
+     "romaji": "Ano heya wa kirei dewa arimasen deshita.",
+     "bn": "ওই ঘরটা পরিষ্কার ছিল না।"
+    },
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "あたらしい くるまを かいました。",
+     "romaji": "Atarashii kuruma o kaimashita.",
+     "bn": "নতুন গাড়ি কিনেছি।"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "ここは しずかな こうえんです。",
+     "romaji": "Koko wa shizukana kouen desu.",
+     "bn": "এটা একটা শান্ত পার্ক।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "ちいさい ねこが います。",
+     "romaji": "Chiisai neko ga imasu.",
+     "bn": "একটা ছোট বিড়াল আছে।"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "マイムナさんは げんきな ひとです。",
+     "romaji": "Maimuna-san wa genkina hito desu.",
+     "bn": "মাইমুনা একজন প্রাণবন্ত মানুষ।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "この まちは とても にぎやかです。",
+     "romaji": "Kono machi wa totemo nigiyaka desu.",
+     "bn": "এই শহরটা খুব জমজমাট।"
+    },
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "きのう とても あつかったです。",
+     "romaji": "Kinou totemo atsukatta desu.",
+     "bn": "গতকাল খুব গরম ছিল।"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "あの えきは あまり おおきくないです。",
+     "romaji": "Ano eki wa amari ookikunai desu.",
+     "bn": "ওই স্টেশনটা তেমন বড় না।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "にほんごは どうですか。",
+     "romaji": "Nihongo wa dou desu ka.",
+     "bn": "জাপানি ভাষা কেমন লাগছে?"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "てんきは どうでしたか。",
+     "romaji": "Tenki wa dou deshita ka.",
+     "bn": "আবহাওয়া কেমন ছিল?"
+    },
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "どんな まちですか。",
+     "romaji": "Donna machi desu ka.",
+     "bn": "কেমন শহর?"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "にぎやかな まちです。",
+     "romaji": "Nigiyakana machi desu.",
+     "bn": "জমজমাট শহর।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "わたしは ねこが すきです。",
+     "romaji": "Watashi wa neko ga suki desu.",
+     "bn": "আমি বিড়াল পছন্দ করি।"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "ファイサルさんは コーヒーが きらいです。",
+     "romaji": "Faisaru-san wa koohii ga kirai desu.",
+     "bn": "ফয়সাল কফি পছন্দ করেন না।"
+    },
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "おんがくが とても すきです。",
+     "romaji": "Ongaku ga totemo suki desu.",
+     "bn": "গান খুব পছন্দ।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "なにが すきですか。",
+     "romaji": "Nani ga suki desu ka.",
+     "bn": "কী পছন্দ করেন?"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "わたしの まちは ちいさい まちです。",
+     "romaji": "Watashi no machi wa chiisai machi desu.",
+     "bn": "আমার শহরটা ছোট শহর।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "わたしの へやは ふるいです。やすい へやです。",
+     "romaji": "Watashi no heya wa furui desu. Yasui heya desu.",
+     "bn": "আমার ঘরটা পুরোনো। সস্তা ঘর।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "さむいですか。",
+     "romaji": "Samui desu ka.",
+     "bn": "ঠান্ডা লাগছে?"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "その かさは たかいですか。",
+     "romaji": "Sono kasa wa takai desu ka.",
+     "bn": "ওই ছাতাটা কি দামি?"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "いいえ、たかくないです。やすいです。",
+     "romaji": "Iie, takakunai desu. Yasui desu.",
+     "bn": "না, দামি না। সস্তা।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "コーヒーが すきですか。",
+     "romaji": "Koohii ga suki desu ka.",
+     "bn": "কফি পছন্দ করেন?"
+    },
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "はい、とても すきです。",
+     "romaji": "Hai, totemo suki desu.",
+     "bn": "জি, খুব পছন্দ।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "たかいです、たかくないです、たかかったです、たかくなかったです",
+     "romaji": "takai desu, takakunai desu, takakatta desu, takakunakatta desu",
+     "bn": "দামি; দামি না; দামি ছিল; দামি ছিল না"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "いいです、よくないです、よかったです、よくなかったです",
+     "romaji": "ii desu, yokunai desu, yokatta desu, yokunakatta desu",
+     "bn": "ভালো; ভালো না; ভালো ছিল; ভালো ছিল না"
+    },
+    {
+     "no": 43,
+     "file": "043.mp3",
+     "jp": "しずかです、しずかではありません、しずかでした、しずかではありませんでした",
+     "romaji": "shizuka desu, shizuka dewa arimasen, shizuka deshita, shizuka dewa arimasen deshita",
+     "bn": "শান্ত; শান্ত না; শান্ত ছিল; শান্ত ছিল না"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "\"সুস্বাদু ছিল\" কোনটা?",
+   "options": [
+    "おいしいでした",
+    "おいしかったです",
+    "おいしくです",
+    "おいしいかったです"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 2,
+   "question": "\"সুন্দর ঘর\" কোনটা?",
+   "options": [
+    "きれい へや",
+    "きれいな へや",
+    "きれいい へや",
+    "きれくて へや"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "いい-র \"ভালো না\" রূপ কোনটা?",
+   "options": [
+    "いくないです",
+    "いいではありません",
+    "よくないです",
+    "よいないです"
+   ],
+   "answer": 2,
+   "explain": ""
+  },
+  {
+   "no": 4,
+   "question": "あまり-র সাথে কোন বাক্যটা সঠিক?",
+   "options": [
+    "あまり たかいです。",
+    "あまり たかくないです。",
+    "あまり たかかったです。",
+    "あまり たかいでした。"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 5,
+   "question": "「どんな まちですか」 প্রশ্নের সবচেয়ে ভালো উত্তর কোনটা?",
+   "options": [
+    "しずかです。",
+    "しずかな まちです。",
+    "しずか まちです。",
+    "しずかでした まちです。"
+   ],
+   "answer": 1,
+   "explain": "どんな-র উত্তরে বিশেষণ + নাম; (ক) どう-র উত্তরের মতো, (গ)-তে な নেই, (ঘ) ভুল গঠন"
+  }
+ ]
+}

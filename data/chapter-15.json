@@ -1,0 +1,405 @@
+{
+ "level": "n5",
+ "chapter": "15",
+ "label": "অধ্যায় ১৫",
+ "title": "\"কোনটা বেশি?\" — 〜より, 〜のほうが, いちばん",
+ "source": "বই: জাপানি ভাষা N5, অধ্যায় ১৫",
+ "audio": [
+  {
+   "group": "কানজিতে পড়ার অনুশীলন",
+   "items": [
+    {
+     "no": 1,
+     "file": "001.mp3",
+     "jp": "この かばんは 大きいです。",
+     "romaji": "Kono kaban wa ookii desu.",
+     "bn": "এই ব্যাগটা বড়।"
+    },
+    {
+     "no": 2,
+     "file": "002.mp3",
+     "jp": "あの ねこは 小さいです。",
+     "romaji": "Ano neko wa chiisai desu.",
+     "bn": "ওই বিড়ালটা ছোট।"
+    },
+    {
+     "no": 3,
+     "file": "003.mp3",
+     "jp": "この くるまは 高いです。",
+     "romaji": "Kono kuruma wa takai desu.",
+     "bn": "এই গাড়িটা দামি।"
+    },
+    {
+     "no": 4,
+     "file": "004.mp3",
+     "jp": "この パンは 安いです。",
+     "romaji": "Kono pan wa yasui desu.",
+     "bn": "এই পাউরুটিটা সস্তা।"
+    },
+    {
+     "no": 5,
+     "file": "005.mp3",
+     "jp": "新しい くつを かいました。",
+     "romaji": "Atarashii kutsu o kaimashita.",
+     "bn": "নতুন জুতা কিনেছি।"
+    },
+    {
+     "no": 6,
+     "file": "006.mp3",
+     "jp": "あの うちは 古いです。",
+     "romaji": "Ano uchi wa furui desu.",
+     "bn": "ওই বাড়িটা পুরোনো।"
+    },
+    {
+     "no": 7,
+     "file": "007.mp3",
+     "jp": "かばんの 中に 本が あります。",
+     "romaji": "Kaban no naka ni hon ga arimasu.",
+     "bn": "ব্যাগের ভেতরে বই আছে।"
+    },
+    {
+     "no": 8,
+     "file": "008.mp3",
+     "jp": "えきの 前に 男の 人が います。",
+     "romaji": "Eki no mae ni otoko no hito ga imasu.",
+     "bn": "স্টেশনের সামনে একজন পুরুষ আছেন।"
+    },
+    {
+     "no": 9,
+     "file": "009.mp3",
+     "jp": "女の 人は 大学の 先生です。",
+     "romaji": "Onna no hito wa daigaku no sensei desu.",
+     "bn": "মহিলাটি বিশ্ববিদ্যালয়ের শিক্ষক।"
+    }
+   ]
+  },
+  {
+   "group": "সংলাপ",
+   "items": [
+    {
+     "no": 10,
+     "file": "010.mp3",
+     "jp": "マイムナさん、きせつの 中で いつが いちばん すきですか。",
+     "romaji": "Maimuna-san, kisetsu no naka de itsu ga ichiban suki desu ka.",
+     "bn": "মাইমুনা, ঋতুগুলোর মধ্যে কোনটা সবচেয়ে পছন্দ?"
+    },
+    {
+     "no": 11,
+     "file": "011.mp3",
+     "jp": "はるが いちばん すきです。",
+     "romaji": "Haru ga ichiban suki desu.",
+     "bn": "বসন্ত সবচেয়ে পছন্দ।"
+    },
+    {
+     "no": 12,
+     "file": "012.mp3",
+     "jp": "じゃ、なつと ふゆと どちらが すきですか。",
+     "romaji": "Ja, natsu to fuyu to dochira ga suki desu ka.",
+     "bn": "তাহলে গ্রীষ্ম আর শীতের মধ্যে কোনটা বেশি পছন্দ?"
+    },
+    {
+     "no": 13,
+     "file": "013.mp3",
+     "jp": "ふゆの ほうが すきです。バングラデシュの なつは 日本の なつより ながいです。",
+     "romaji": "Fuyu no hou ga suki desu. Banguradeshu no natsu wa Nihon no natsu yori nagai desu.",
+     "bn": "শীতটাই বেশি পছন্দ। বাংলাদেশের গ্রীষ্ম জাপানের গ্রীষ্মের চেয়ে লম্বা।"
+    },
+    {
+     "no": 14,
+     "file": "014.mp3",
+     "jp": "わたしは あきが いちばん すきです。",
+     "romaji": "Watashi wa aki ga ichiban suki desu.",
+     "bn": "আমার শরৎ সবচেয়ে পছন্দ।"
+    }
+   ]
+  },
+  {
+   "group": "১৫.১ より",
+   "items": [
+    {
+     "no": 15,
+     "file": "015.mp3",
+     "jp": "ひこうきは でんしゃより はやいです。",
+     "romaji": "Hikouki wa densha yori hayai desu.",
+     "bn": "প্লেন ট্রেনের চেয়ে দ্রুত।"
+    },
+    {
+     "no": 16,
+     "file": "016.mp3",
+     "jp": "この 本は あの 本より 高いです。",
+     "romaji": "Kono hon wa ano hon yori takai desu.",
+     "bn": "এই বইটা ওই বইয়ের চেয়ে দামি।"
+    },
+    {
+     "no": 17,
+     "file": "017.mp3",
+     "jp": "えきは にほんごがっこうより ちかいです。",
+     "romaji": "Eki wa Nihongogakkou yori chikai desu.",
+     "bn": "স্টেশন ভাষা স্কুলের চেয়ে কাছে।"
+    },
+    {
+     "no": 18,
+     "file": "018.mp3",
+     "jp": "きょうは きのうより さむいです。",
+     "romaji": "Kyou wa kinou yori samui desu.",
+     "bn": "আজ গতকালের চেয়ে ঠান্ডা।"
+    }
+   ]
+  },
+  {
+   "group": "১৫.২ どちら・ほうが",
+   "items": [
+    {
+     "no": 19,
+     "file": "019.mp3",
+     "jp": "でんしゃと バスと どちらが はやいですか。",
+     "romaji": "Densha to basu to dochira ga hayai desu ka.",
+     "bn": "ট্রেন আর বাসের মধ্যে কোনটা দ্রুত?"
+    },
+    {
+     "no": 20,
+     "file": "020.mp3",
+     "jp": "でんしゃの ほうが はやいです。",
+     "romaji": "Densha no hou ga hayai desu.",
+     "bn": "ট্রেনটাই দ্রুত।"
+    },
+    {
+     "no": 21,
+     "file": "021.mp3",
+     "jp": "にくと さかなと どちらが すきですか。",
+     "romaji": "Niku to sakana to dochira ga suki desu ka.",
+     "bn": "মাংস আর মাছের মধ্যে কোনটা বেশি পছন্দ?"
+    },
+    {
+     "no": 22,
+     "file": "022.mp3",
+     "jp": "さかなの ほうが すきです。",
+     "romaji": "Sakana no hou ga suki desu.",
+     "bn": "মাছটাই বেশি পছন্দ।"
+    },
+    {
+     "no": 23,
+     "file": "023.mp3",
+     "jp": "バスより でんしゃの ほうが はやいです。",
+     "romaji": "Basu yori densha no hou ga hayai desu.",
+     "bn": "বাসের চেয়ে ট্রেনটাই দ্রুত।"
+    }
+   ]
+  },
+  {
+   "group": "১৫.৩ いちばん",
+   "items": [
+    {
+     "no": 24,
+     "file": "024.mp3",
+     "jp": "くだものの 中で 何が いちばん すきですか。",
+     "romaji": "Kudamono no naka de nani ga ichiban suki desu ka.",
+     "bn": "ফলের মধ্যে কোনটা সবচেয়ে পছন্দ?"
+    },
+    {
+     "no": 25,
+     "file": "025.mp3",
+     "jp": "マンゴーが いちばん すきです。",
+     "romaji": "Mangoo ga ichiban suki desu.",
+     "bn": "আম সবচেয়ে পছন্দ।"
+    },
+    {
+     "no": 26,
+     "file": "026.mp3",
+     "jp": "この かばんと その かばんと あの かばんの 中で どれが いちばん 安いですか。",
+     "romaji": "Kono kaban to sono kaban to ano kaban no naka de dore ga ichiban yasui desu ka.",
+     "bn": "এই ব্যাগ, সেই ব্যাগ আর ওই ব্যাগের মধ্যে কোনটা সবচেয়ে সস্তা?"
+    },
+    {
+     "no": 27,
+     "file": "027.mp3",
+     "jp": "日本で いちばん 高い 山は ふじさんです。",
+     "romaji": "Nihon de ichiban takai yama wa fuji-san desu.",
+     "bn": "জাপানের সবচেয়ে উঁচু পাহাড় ফুজি পাহাড়।"
+    }
+   ]
+  },
+  {
+   "group": "১৫.৪ もっと・いつ",
+   "items": [
+    {
+     "no": 28,
+     "file": "028.mp3",
+     "jp": "もっと 安い かばんは ありませんか。",
+     "romaji": "Motto yasui kaban wa arimasen ka.",
+     "bn": "আরও সস্তা ব্যাগ নেই?"
+    },
+    {
+     "no": 29,
+     "file": "029.mp3",
+     "jp": "もっと ゆっくり 話してください。",
+     "romaji": "Motto yukkuri hanashite kudasai.",
+     "bn": "আরও আস্তে বলুন।"
+    },
+    {
+     "no": 30,
+     "file": "030.mp3",
+     "jp": "しけんは いつですか。",
+     "romaji": "Shiken wa itsu desu ka.",
+     "bn": "পরীক্ষা কবে?"
+    },
+    {
+     "no": 31,
+     "file": "031.mp3",
+     "jp": "いつ 日本へ 来ましたか。",
+     "romaji": "Itsu Nihon e kimashita ka.",
+     "bn": "কবে জাপানে এসেছেন?"
+    }
+   ]
+  },
+  {
+   "group": "১৫.৭ ইমরানের লেখা",
+   "items": [
+    {
+     "no": 32,
+     "file": "032.mp3",
+     "jp": "バングラデシュは 日本より 小さいです。",
+     "romaji": "Banguradeshu wa Nihon yori chiisai desu.",
+     "bn": "বাংলাদেশ জাপানের চেয়ে ছোট।"
+    },
+    {
+     "no": 33,
+     "file": "033.mp3",
+     "jp": "日本の ふゆは バングラデシュの ふゆより さむいです。",
+     "romaji": "Nihon no fuyu wa Banguradeshu no fuyu yori samui desu.",
+     "bn": "জাপানের শীত বাংলাদেশের শীতের চেয়ে ঠান্ডা।"
+    },
+    {
+     "no": 34,
+     "file": "034.mp3",
+     "jp": "バングラデシュの なつは 日本の なつより ながいです。",
+     "romaji": "Banguradeshu no natsu wa Nihon no natsu yori nagai desu.",
+     "bn": "বাংলাদেশের গ্রীষ্ম জাপানের গ্রীষ্মের চেয়ে লম্বা।"
+    },
+    {
+     "no": 35,
+     "file": "035.mp3",
+     "jp": "くだものの 中で マンゴーが いちばん すきです。",
+     "romaji": "Kudamono no naka de mangoo ga ichiban suki desu.",
+     "bn": "ফলের মধ্যে আম সবচেয়ে পছন্দ।"
+    },
+    {
+     "no": 36,
+     "file": "036.mp3",
+     "jp": "バングラデシュの マンゴーは 日本の マンゴーより 安いです。",
+     "romaji": "Banguradeshu no mangoo wa Nihon no mangoo yori yasui desu.",
+     "bn": "বাংলাদেশের আম জাপানের আমের চেয়ে সস্তা।"
+    },
+    {
+     "no": 37,
+     "file": "037.mp3",
+     "jp": "日本で いちばん ゆうめいな 山は ふじさんです。",
+     "romaji": "Nihon de ichiban yuumeina yama wa fuji-san desu.",
+     "bn": "জাপানের সবচেয়ে বিখ্যাত পাহাড় ফুজি পাহাড়।"
+    },
+    {
+     "no": 38,
+     "file": "038.mp3",
+     "jp": "わたしの うちは にほんごがっこうより とおいです。",
+     "romaji": "Watashi no uchi wa Nihongogakkou yori tooi desu.",
+     "bn": "আমার বাসা ভাষা স্কুলের চেয়ে দূরে।"
+    },
+    {
+     "no": 39,
+     "file": "039.mp3",
+     "jp": "もっと ちかい うちに すみたいです。",
+     "romaji": "Motto chikai uchi ni sumitai desu.",
+     "bn": "আরও কাছের বাসায় থাকতে চাই।"
+    }
+   ]
+  },
+  {
+   "group": "রেফারেন্স তালিকা (আলাদা audio ফাইল হিসেবে)",
+   "items": [
+    {
+     "no": 40,
+     "file": "040.mp3",
+     "jp": "はる、なつ、あき、ふゆ。",
+     "romaji": "Haru, natsu, aki, fuyu.",
+     "bn": "বসন্ত; গ্রীষ্ম; শরৎ; শীত"
+    },
+    {
+     "no": 41,
+     "file": "041.mp3",
+     "jp": "ながい、みじかい。はやい、おそい。ちかい、とおい。むずかしい、やさしい。",
+     "romaji": "Nagai, mijikai. Hayai, osoi. Chikai, tooi. Muzukashii, yasashii.",
+     "bn": "লম্বা, ছোট/খাটো; দ্রুত, ধীর; কাছে, দূরে; কঠিন, সহজ"
+    },
+    {
+     "no": 42,
+     "file": "042.mp3",
+     "jp": "大きい、小さい。高い、安い。新しい、古い。",
+     "romaji": "Ookii, chiisai. Takai, yasui. Atarashii, furui.",
+     "bn": "বড়, ছোট; দামি, সস্তা; নতুন, পুরোনো"
+    }
+   ]
+  }
+ ],
+ "mcq": [
+  {
+   "no": 1,
+   "question": "「Aは Bより 大きいです。」 কোনটা বড়?",
+   "options": [
+    "A",
+    "B",
+    "দুটো সমান",
+    "বোঝা যায় না"
+   ],
+   "answer": 0,
+   "explain": "より-র আগের B হারে"
+  },
+  {
+   "no": 2,
+   "question": "শুধু দুটো জিনিসের তুলনার প্রশ্নে কোন শব্দ বসে?",
+   "options": [
+    "どれ",
+    "どちら",
+    "何",
+    "だれ"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "no": 3,
+   "question": "「きせつの 中で（　）が いちばん すきですか。」",
+   "options": [
+    "どこ",
+    "だれ",
+    "いつ",
+    "どちら"
+   ],
+   "answer": 2,
+   "explain": "ঋতু সময়ের ব্যাপার"
+  },
+  {
+   "no": 4,
+   "question": "「でんしゃと バスと どちらが はやいですか。」 প্রশ্নের সবচেয়ে ভালো উত্তর কোনটা?",
+   "options": [
+    "でんしゃの ほうが はやいです。",
+    "でんしゃが いちばん はやいです。",
+    "でんしゃより はやいです。",
+    "でんしゃは はやくないです。"
+   ],
+   "answer": 0,
+   "explain": "(খ) দুটোর তুলনায় いちばん ভুল; (গ) \"…-র চেয়ে দ্রুত\", কার চেয়ে বোঝা যায় না; (ঘ) প্রশ্নের উত্তর নয়"
+  },
+  {
+   "no": 5,
+   "question": "\"বিখ্যাত পাহাড়\" কোনটা?",
+   "options": [
+    "ゆうめい 山",
+    "ゆうめいな 山",
+    "ゆうめいの 山",
+    "ゆうめいい 山"
+   ],
+   "answer": 1,
+   "explain": "な-বিশেষণ"
+  }
+ ]
+}
