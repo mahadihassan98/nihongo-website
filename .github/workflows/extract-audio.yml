@@ -1,0 +1,61 @@
+name: Extract audio archive
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract audio archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL "https://github.com/mahadihassan98/nihongo-website/releases/download/audio-temp-2026-12-16/n5-audio.zip" -o /tmp/n5-audio.zip
+          ls -lh /tmp/n5-audio.zip
+          rm -rf /tmp/audio-extract && mkdir -p /tmp/audio-extract
+          unzip -q /tmp/n5-audio.zip -d /tmp/audio-extract
+          src=/tmp/audio-extract
+          if [ ! -d "$src/audio" ] && [ ! -d "$src/n5" ]; then
+            count=$(find "$src" -mindepth 1 -maxdepth 1 -type d | wc -l)
+            files=$(find "$src" -mindepth 1 -maxdepth 1 -type f | wc -l)
+            if [ "$count" -eq 1 ] && [ "$files" -eq 0 ]; then
+              inner=$(find "$src" -mindepth 1 -maxdepth 1 -type d)
+              if [ -d "$inner/audio" ] || [ -d "$inner/n5" ]; then src="$inner"; fi
+            fi
+          fi
+          mkdir -p audio
+          if [ -d "$src/audio" ]; then
+            cp -a "$src/audio"/. ./audio/
+          elif [ -d "$src/n5" ]; then
+            mkdir -p audio/n5
+            cp -a "$src/n5"/. ./audio/n5/
+          else
+            echo "Unexpected archive structure:"; find "$src" -maxdepth 3 | head -n 100; exit 1
+          fi
+          rm -rf audio/__MACOSX __MACOSX
+          find audio -name .DS_Store -delete
+          test -f audio/n5/chapter-01/001.mp3
+          test -f audio/n5/chapter-20/062.mp3
+          total=$(find audio -type f -name '*.mp3' | wc -l)
+          echo "Total MP3 files in repo audio/: $total"
+          test "$total" -eq 927
+          rm -f .github/workflows/extract-audio.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+      - name: Commit extracted audio
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Add 927 N5 audio MP3 files"
+          git push
+      - name: Delete temporary release and tag
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete audio-temp-2026-12-16 --yes --cleanup-tag --repo mahadihassan98/nihongo-website || echo "Release cleanup needs manual deletion"
